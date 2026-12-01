@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T02:42:33.753Z",
-  "articleCount": 35,
+  "generatedAt": "2026-12-01T10:11:03.203Z",
+  "articleCount": 72,
   "articles": [
     {
       "id": "2313628d-8157-4248-8922-9ee67339b70b",
@@ -665,6 +665,718 @@
       "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=306223",
       "collectedAt": "2026-11-30T02:39:14.417Z",
       "bodySnippet": "\r\n<img alt=\"성동원 한국수출입은행 해외경제연구소 선임연구원\" src=\"https://cdn.todayenergy.kr/news/photo/202611/306223_179557_5725.jpg\" />\r\n성동원 한국수출입은행 해외경제연구소 선임연구원\r\n\r\n\r\n\r\n[투데이에너지]&nbsp;2026년 2월 28일 발발한 미국과 이란 간 중동 전쟁은 국제 에너지 시장에 에너지 안보가 얼마나 중요한지를 다시 한번 일깨워줬다. 대표적인 사례로 호르무즈 해협을 통한 원유와 액화천연가스(LNG) 수송이 차질을 빚으면서 국제 에너지 가격이 급등했다. 이에 주요 수입국들은 대체 공급원 확보에 나섰다. 이번 사태는 지정학적 위험이 단기간의 가격 변동을 넘어 에너지 공급망 전반의 불안정으로 확산될 수 있음을 보여주었다.\r\n\r\n특히 주목할 점은 글로벌 에너지 수급 여건과 공급 안정성이 반드시 일치하지 않는다는 사실이다. 중장기적으로 미국 등 비중동 지역의 원유&middot;LNG 공급 확대가 예상되더라도 특정 지역의 생산 시설이나 주요 해상 수송로가 차단될 경우 공급 차질이 발생할 수 있다.&nbsp;실제로 올해 중동 지역의 LNG 수출 감소분은 북미와 아프리카 등의 공급 증가로 일부 상쇄됐다. 다만 국제 가스 시장의 수급 불안과 가격 변동성은 여전히 지속되고 있다.\r\n\r\n한국은 에너지 수입 의존도가 높고 중동산 원유에 대한 의존도가 상당히 취약한 실정이다. 그동안 원유&middot;LNG 도입선 다변화와 전략 비축 확대 등을 통해 공급 안정성을 높여왔으나 최근의 시장 변화는 기존 대응 체계에 대한 재점검을 요구하고 있다. 앞으로의 에너지 안보 전략은 단순히 공급국을 늘리는데 그치지 않고 위기 발생 시 필요한 에너지를 얼마나 신속하고 안정적으로 확보할 수 있는지에 초점을 맞춰야 한다. 이를 위해서는 우선 에너지 도입 구조의 유연성을 높일 필요가 있다.&nbsp;\r\n\r\n원유는 중동 이외 지역으로 도입선을 다변화하고 대체 원유의 조달 역량을 강화하는 한편 LNG는 장기계약을 통한 안정적인 물량 확보와 함께 도착지 변경이 가능한 계약 및 현물시장 조달 역량을 적절히 활용할 필요가 있다. 또한 해외 에너지 개발사업과 국내 도입 계약의 연계를 강화해야 한다. 해외 생산사업에 대한 지분 투자와 장기 구매계약은 공급 안정성을 높이는 수단이 될 수 있다.\r\n\r\n다만 해외자원개발은 대규모 투자와 장기간의 자금 회수가 수반되는 만큼 사업의 경제성과 공급망 안정화 효과를 함께 고려하고 공적 금융을 통한 합리적인 위험 분담 체계를 마련할 필요가 있다. 마지막으로 비축과 위기 대응 체계의 실효성을 높여야 한다. 충분한 비축 물량을 확보하는 것뿐 아니라 실제 공급 차질 발생 시 비축유 방출, 대체 물량 조달, 수요 관리 등이 유기적으로 작동할 수 있도록 대응 체계를 정비해야 한다.\r\n\r\n에너지 전환이 진행되더라도 석유와 천연가스는 상당 기간 우리 경제를 비롯해&nbsp;산업을 뒷받침하는 주요 에너지원으로 남을 것이다. 따라서 탄소중립을 향한 전환 노력과 기존 에너지의 안정적인 확보는 상충하는 과제가 아니라 함께 추진해야 할 과제다. 이제 에너지 안보의 핵심은 평상시 저렴한 에너지를 조달하는데 그치지 않고 위기 상황에서도 공급을 유지하고 충격을 최소화할 수 있는 역량을 갖추는데 있다. 공급선 다변화를 넘어 공급망 회복력을 강화해야 할 시점이다.\r\n\r\n※ 본란의 내용은 본지 편집 방향과 일치하지 않을 수 있습니다."
+    },
+    {
+      "id": "033bc3d4-38cd-43b9-821f-43def1cc7087",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "‘너무 빠르고 과도한가’ 혹은 ‘획기적인 계획인가’?: 영국 BESS 기업들, LDES 상한 및 하한 제도 논의",
+      "titleOriginal": "‘Too much, too fast’ or a ‘landmark’ scheme?: UK BESS firms debate LDES cap-and-floor",
+      "summary": "영국 BESS 소유 운영사인 Field, Zenobē, Gore Street Capital LDES가 최근 패널 토론에서 정부의 장기 에너지 저장(LDES) 상한 및 하한 제도에 대해 논의했습니다. 이들은 이 제도가 ‘너무 빠르고 과도하다’는 비판을 받는지, 아니면 ‘획기적인’ 계획인지에 대해 상반된 의견을 제시했습니다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T15:57:40.000Z",
+      "originalUrl": "https://www.energy-storage.news/too-much-too-fast-or-a-landmark-scheme-uk-bess-firms-debate-ldes-cap-and-floor/",
+      "collectedAt": "2026-12-01T09:47:11.764Z",
+      "bodySnippet": "UK BESS owner-operators Field, Zenobē and Gore Street Capital LDES discussed the government’s LDES cap-and-floor at a recent panel discussion."
+    },
+    {
+      "id": "5ff414e8-37a8-4a4b-b1dc-861b216469f5",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "'파도가 곧 밀려올 것': 2026년 미국 BESS 배치, 12개 이상 주에서 500MWh 돌파",
+      "titleOriginal": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
+      "summary": "벤치마크 미네랄 인텔리전스(Benchmark Mineral Intelligence)의 피트 틸로슨(Pete Tillotson)에 따르면, 에너지 저장장치는 전력망 유연성을 제공하는 가장 저렴하고 빠르며 신뢰할 수 있는 방법입니다. 미국에서는 2026년까지 12개 이상의 주에서 배터리 에너지 저장 시스템(BESS) 배치가 총 500MWh를 넘어설 것으로 전망됩니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T11:03:54.000Z",
+      "originalUrl": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026/",
+      "collectedAt": "2026-12-01T09:47:16.187Z",
+      "bodySnippet": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence."
+    },
+    {
+      "id": "c8f816cd-08e5-4e17-ac3a-f0b215be82fc",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "2.5GWh 케랑(Kerang) BESS, 호주 EPBC법 환경 영향 평가 의뢰 주도",
+      "titleOriginal": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
+      "summary": "최근 일주일 동안 호주에서 에너지 저장 장치(BESS)를 포함한 7개의 재생 에너지 프로젝트가 EPBC법에 따른 환경 영향 평가 절차에 진입했습니다. 특히 2.5GWh 규모의 케랑(Kerang) BESS 프로젝트가 이번 신청 건들을 주도하며 호주의 에너지 저장 인프라 확장을 이끌고 있습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T09:53:48.000Z",
+      "originalUrl": "https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia/",
+      "collectedAt": "2026-12-01T09:47:21.250Z",
+      "bodySnippet": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week."
+    },
+    {
+      "id": "acf005c5-e46d-460f-bcb9-ab65629b1f40",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "스페인 최고의 배터리 부지에는 이미 태양광 발전소가 들어서 있다",
+      "titleOriginal": "The best battery site in Spain already has a solar plant on it",
+      "summary": "개발사 Capflex Energía의 이그나시오 로페즈 마틴은 스페인에서 이미 계통에 연결된 태양광 발전소가 배터리 에너지 저장 시스템(BESS)을 배치하기 위한 최적의 기회라고 분석했습니다. 그는 기존 태양광 부지를 활용함으로써 효율적인 에너지 저장 인프라를 구축할 수 있다고 강조했습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T09:40:49.000Z",
+      "originalUrl": "https://www.energy-storage.news/the-best-battery-site-in-spain-already-has-a-solar-plant-on-it/",
+      "collectedAt": "2026-12-01T09:47:22.448Z",
+      "bodySnippet": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía."
+    },
+    {
+      "id": "0719855e-916c-48e9-aedc-f9a3fcb09aa5",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "마하라슈트라주, 2GW/4GWh 규모 BESS 조달 요금 승인",
+      "titleOriginal": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
+      "summary": "인도 마하라슈트라 전기규제위원회(MERC)는 마하라슈트라 전력공사(MSEDCL)가 추진하는 2,000MW/4,000MWh 규모의 독립형 에너지 저장 장치(BESS) 조달에 관한 요금을 승인했습니다. 이번 결정은 대규모 저장 설비 구축을 통해 전력망 안정성을 강화하려는 전략적 조치입니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T08:30:00.000Z",
+      "originalUrl": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement/",
+      "collectedAt": "2026-12-01T09:47:26.229Z",
+      "bodySnippet": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity."
+    },
+    {
+      "id": "3b94f631-e57d-4655-81f4-283bb823664f",
+      "source": "BloombergNEF",
+      "sourceId": "bnef",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "청정에너지 공급망 차트팩",
+      "titleOriginal": "Clean Energy Supply Chain Chartpack",
+      "summary": "본 자료집은 청정에너지 기술 공급망이 겪고 있는 변화를 분석합니다. 이러한 변화는 무역 체제의 전환, 현지화 정책, 재료 제약 및 급격한 기술 발전 등 다양한 요인에 의해 주도되고 있습니다.",
+      "topics": [
+        "시장·가격 동향",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T11:06:29.000Z",
+      "originalUrl": "https://about.bnef.com/insights/clean-energy/clean-energy-supply-chain-chartpack/",
+      "collectedAt": "2026-12-01T09:48:42.549Z",
+      "bodySnippet": "Clean energy technology supply chains are being reshaped by shifting trade regimes, localization policies, material constraints and rapid technological change."
+    },
+    {
+      "id": "793ea428-74cf-435d-bca7-5d4f39a79a5f",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "풍력 발전 특허: 밍양 | 베스타스 | 인비전 | 지멘스 가메사",
+      "titleOriginal": "Wind power patents: Mingyang | Vestas | Envision | Siemens Gamesa",
+      "summary": "Windpower Monthly는 지난주 부여 및 신청된 최신 풍력 발전 기술 특허를 정리했습니다. 이 기사는 밍양, 베스타스, 인비전, 지멘스 가메사 등 주요 풍력 터빈 제조업체의 특허 동향을 다룹니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T10:45:53.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1976439/wind-power-patents-mingyang-vestas-envision-siemens-gamesa",
+      "collectedAt": "2026-12-01T09:48:48.113Z",
+      "bodySnippet": "Windpower Monthly rounds up the latest patents for wind power technology granted and applied for in the last week."
+    },
+    {
+      "id": "132c2332-7db5-4293-9711-1ecd45e2ee41",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "폴란드 우치시, SMR 배치 고려",
+      "titleOriginal": "Polish city of Łódź to consider SMR deployment",
+      "summary": "폴란드 중부 도시 우치시가 오를렌 신토스 그린 에너지와 최대 4기의 BWRX-300 소형모듈형원자로(SMR) 배치 잠재력 평가를 위한 의향서에 서명했습니다. 이는 우치시의 미래 에너지 공급원 도입을 구체적으로 검토하려는 움직임을 보여줍니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T14:54:47.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
+      "collectedAt": "2026-12-01T09:48:53.538Z",
+      "bodySnippet": "The City of Ł&oacute;dź has signed a letter of intent with Orlen Synthos Green Energy to assess the potential deployment of up to four BWRX-300 small modular reactors in the city in central Poland.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "eda1b3eb-d29d-4d55-b89c-467de4fdfcd0",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "브루스 C 프로젝트의 이정표 제출",
+      "titleOriginal": "Milestone submissions for Bruce C project",
+      "summary": "브루스 파워(Bruce Power)는 온타리오에 최대 4,800 MW의 신규 원자력 발전 용량을 건설하기 위한 브루스 C 프로젝트의 사업 영향 평가서와 부지 준비 허가 신청서를 제출했습니다. 이는 연방 통합 영향 평가 과정의 다음 단계입니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T15:18:35.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/milestone-submissions-for-bruce-c-project",
+      "collectedAt": "2026-12-01T09:49:00.268Z",
+      "bodySnippet": "Bruce Power has submitted a Project Impact Statement and Licence to Prepare Site Application for the Bruce C project, the next step in the federally integrated Impact Assessment process to build up to 4,800 MW of new nuclear capacity at the site in Ontario.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "367c011c-0e63-4857-8736-fe386cb6cc3b",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "팔리세이즈 원자력 발전소, 재가동 준비 위해 콜드 셧다운 돌입",
+      "titleOriginal": "Palisades enters cold shutdown on road to restart",
+      "summary": "Holtec International은 연료 장전 및 원자로 헤드 재조립을 마친 팔리세이즈 원자력 발전소가 현재 콜드 셧다운 상태에 들어갔다고 발표했습니다. 이는 발전소의 재가동을 위한 준비 과정의 일환입니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T15:51:43.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+      "collectedAt": "2026-12-01T09:49:08.394Z",
+      "bodySnippet": "With fuel loading completed and the reactor head reassembled, the Palisades Nuclear Power Plant is now in Cold Shutdown, Holtec International has announced.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "551246d7-6b13-4cfd-baa3-3c41adb57edd",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "타이완, 원자력 에너지 복귀에 찬성표 던져",
+      "titleOriginal": "Taiwan votes in favour of return to nuclear energy",
+      "summary": "국민투표 예비 결과에 따르면, 타이완 유권자들이 원자력 발전 사용에 찬성하고 정부의 원전 단계적 폐지 정책을 중단하는 데 지지 의사를 표명했다. 이는 타이완의 에너지 정책에 중대한 변화를 가져올 것으로 예상된다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T16:27:06.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+      "collectedAt": "2026-12-01T09:49:14.010Z",
+      "bodySnippet": "Taiwanese voters have backed the use of nuclear power and an end to the government&#39;s nuclear phase-out policy, preliminary results of a national referendum indicate.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "3d6c196a-69f9-4527-984d-0a015c156323",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "테멜린 1호기, 웨스팅하우스 핵연료로 전환",
+      "titleOriginal": "Temelín's first unit switching to Westinghouse fuel",
+      "summary": "체코 테멜린 원자력 발전소 1호기의 연료 재장전에 웨스팅하우스 핵연료 66개가 포함되었다. 이는 테멜린 1호기가 웨스팅하우스 핵연료로 전환했음을 의미한다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T09:52:58.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/temelins-first-unit-switching-to-westinghouse-fuel",
+      "collectedAt": "2026-12-01T09:49:20.140Z",
+      "bodySnippet": "Sixty-six Westinghouse fuel assemblies have been included in the refuelling of the first unit at the Czech Republic&#39;s Temel&iacute;n Nuclear Power Plant.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "6f813422-abd3-4512-8c86-753cb5ca7c8c",
+      "source": "Carbon Brief",
+      "sourceId": "carbon-brief",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "질의응답: 스페인의 우파 승리가 기후 및 에너지 정책에 미치는 의미는?",
+      "titleOriginal": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+      "summary": "카본브릿(Carbon Brief)은 페드로 산체스 총리의 중도 좌파 정부를 대신할 우파 정당의 집권이 스페인의 기후 변화 대응과 에너지 정책에 어떤 영향을 미칠지 분석했습니다. 이번 선거 결과에 따른 향후 에너지 전환 정책의 변화 가능성과 관련 규제 방향성을 중점적으로 다루고 있습니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T16:53:56.000Z",
+      "originalUrl": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "collectedAt": "2026-12-01T09:49:27.164Z",
+      "bodySnippet": "<p>After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by&#8230;</p>\n<p>The post <a href=\"https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy\">Q&amp;A: What does right-wing victory in Spain mean for climate and energy?</a> appeared first on <a href=\"https://www.carbonbrief.org\">Carbon Brief</a>.</p>\n"
+    },
+    {
+      "id": "324c6ab1-bc67-48c6-98de-27df1adf3f36",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "서버에서 랙으로: 에이전트형 AI가 데이터 센터를 어떻게 변화시키는가",
+      "titleOriginal": "From servers to racks: how agentic AI is reshaping data centers",
+      "summary": "에이전트형 AI의 도입으로 인해 데이터 센터의 물리적 설계가 서버 단위에서 랙 단위로 급격히 재편되고 있습니다. 이러한 변화 속에서 인프라에 대한 대규모 투자가 실제 AI 성능의 신뢰성으로 이어질 수 있도록 효율적인 전력 관리와 운영 최적화 전략이 핵심 과제로 부상하고 있습니다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T17:00:54.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/",
+      "collectedAt": "2026-12-01T09:50:00.009Z",
+      "bodySnippet": "<p data-block-key=\"1khgk\">Infrastructure investments must translate into reliable AI performance</p>"
+    },
+    {
+      "id": "2ba13e4d-10a8-4a00-a79f-16df64f8be7d",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "Latos, 영국 컴브리아에 1억 2천만 파운드 규모 AI 데이터 센터 제안",
+      "titleOriginal": "Latos proposes £120m AI data center in Cumbria, UK",
+      "summary": "Latos는 영국 컴브리아 지역에 1억 2천만 파운드 규모의 AI 데이터 센터 설립을 제안했습니다. 이번 프로젝트는 영국 전역에 총 40개의 데이터 센터 네트워크를 구축하려는 Latos의 장기 계획 중 일부입니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T17:00:53.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk/",
+      "collectedAt": "2026-12-01T09:50:10.202Z",
+      "bodySnippet": "<p data-block-key=\"ccckh\">Part of plan for network of 40 data centers in Britain</p>"
+    },
+    {
+      "id": "c21417a9-37ab-4ec1-93b6-c55ce2213d20",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "Core Scientific, 10억 달러 이상의 신용 약정 체결",
+      "titleOriginal": "Core Scientific closes $1 billion+ credit agreement",
+      "summary": "암호화폐 채굴 및 데이터 센터 기업인 Core Scientific이 데이터 센터 확장을 위해 10억 달러 이상의 대규모 신용 약정을 체결했습니다. 이번 자금 조달은 급증하는 전력 수요를 충족하기 위한 데이터 센터 인프라 구축에 집중적으로 투입될 예정입니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T16:38:29.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "collectedAt": "2026-12-01T09:50:14.614Z",
+      "bodySnippet": "<p data-block-key=\"j4myq\">New financing to fuel company's data center build-out</p>"
+    },
+    {
+      "id": "327cee93-a937-4f37-a180-d375682b8819",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "영국 왓포드 내 아크(Ark)의 20억 파운드 규모 데이터센터 프로젝트, 당국에 의해 거부",
+      "titleOriginal": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
+      "summary": "영국 왓포드 지역 당국이 아크(Ark) 사가 추진하던 20억 파운드 규모의 대규모 데이터센터 건설 계획을 최종 거부했습니다. 이번 결정은 해당 부지 인근에 거주하는 여행자 공동체(traveler community)에 미칠 잠재적 영향에 대한 우려가 크게 작용한 결과입니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T16:37:07.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/",
+      "collectedAt": "2026-12-01T09:50:20.167Z",
+      "bodySnippet": "<p data-block-key=\"5fkt0\">Concerns about impact on local traveler community</p>"
+    },
+    {
+      "id": "f8a4fe6f-a50b-46ca-a0ad-16d2f668da80",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "호주 뉴캐슬 외곽에 300MW급 데이터 센터 및 에너지 캠퍼스 조성 제안",
+      "titleOriginal": "300MW data center and energy campus proposed outside Newcastle, Australia",
+      "summary": "에너지 개발 공사(EDC)와 CABP는 호주 뉴캐슬 외곽에 300MW 규모의 데이터 센터와 에너지 캠퍼스를 결합한 '헌터 호라이즌 파크'를 제안했습니다. 이 프로젝트는 데이터 센터의 전력 수요를 에너지 인프라와 통합적으로 운영하는 것을 목표로 합니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T14:30:30.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/",
+      "collectedAt": "2026-12-01T09:50:27.853Z",
+      "bodySnippet": "<p data-block-key=\"n5kbt\">Hunter Horizon Park proposed by Energy Development Corporation and CABP</p>"
+    },
+    {
+      "id": "daed1a24-a5be-4cca-916c-28f7ca8a9a5d",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "미국 에너지정보청(EIA), 데이터센터 에너지 사용량 보고 의무화 위한 협의 착수",
+      "titleOriginal": "EIA opens consultation on mandatory data center energy reporting in US market",
+      "summary": "미국 에너지정보청(EIA)은 전력 소비가 많은 1MW 이상의 데이터센터를 대상으로 에너지 사용량 보고를 의무화하기 위한 의견 수렴 절차를 시작했습니다. 이번 조치는 데이터센터의 급격한 전력 수요 증가에 대응하여 정확한 에너지 소비 데이터를 확보하고 관련 정책을 마련하기 위한 목적입니다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T12:50:34.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+      "collectedAt": "2026-12-01T09:50:48.831Z",
+      "bodySnippet": "<p data-block-key=\"iwdpr\">Would apply to data centers with a capacity of 1MW or more</p>"
+    },
+    {
+      "id": "e1f01863-eb84-4920-a7b1-f36fa7bdda72",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "SK에코플랜트-효성중공업, AI 데이터센터 전력 시스템 개발 위한 MOU 체결",
+      "titleOriginal": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "summary": "SK에코플랜트와 효성중공업이 AI 데이터센터의 효율적인 전력 공급을 위해 800VDC 배전 기술 개발을 골자로 하는 업무협약을 체결했습니다. 양사는 이번 협력을 통해 데이터센터 전력 계통의 안정성과 에너지 효율을 높이는 기술 솔루션을 공동으로 구축할 예정입니다.",
+      "topics": [
+        "전력 인프라",
+        "운영 최적화"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-11-30T12:19:30.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+      "collectedAt": "2026-12-01T09:50:58.964Z",
+      "bodySnippet": "<p data-block-key=\"06ac0\">Will cover 800VDC distribution technologies</p>"
+    },
+    {
+      "id": "3f56ff69-cbcc-49e7-92ae-b273cd95c0cc",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "도미니언과 넥스트에라, 버지니아 규제 당국에 합병 최종안 제시",
+      "titleOriginal": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+      "summary": "도미니언 에너지와 넥스트에라는 버지니아주 기업위원회(SCC)가 제시한 57개 조건 중 50개에 합의하며 최종 합병안을 제출했습니다. 다만, 도미니언 측은 이사회의 과반수를 독립적인 인사로 구성하라는 요구는 지나치다며 수용을 거부했습니다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T16:37:21.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+      "collectedAt": "2026-12-01T09:51:09.225Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/KP-NZsE3EojMbciTvTHP9YO7oY_yJgVY9INp39Hf1ug/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjI0OTEyMTA4X1JPQ05hbnAuanBn.webp\"/></div></figure><p>Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That &ldquo;overshoots the mark,&rdquo; he said.</p>"
+    },
+    {
+      "id": "6975fd38-448e-45ed-aa8b-ee1522b44b99",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "SPP, 신규 콜로라도 회원사 합류 및 228억 달러 규모 송전 계획 발표",
+      "titleOriginal": "SPP expands with new Colorado member, $22.8B transmission plan",
+      "summary": "미국 전력망 운영사인 Southwest Power Pool(SPP)은 2026 통합 송전 계획을 통해 2035년까지 전력 수요가 90% 증가할 것으로 전망했습니다. 이를 대응하기 위해 SPP는 새로운 콜로라도 회원사를 확보하고 228억 달러 규모의 대규모 송전망 구축 계획을 발표했습니다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-11-30T13:38:18.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853/",
+      "collectedAt": "2026-12-01T09:51:14.021Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/-Vk5dpPHqtPII6jdaqDg-YyHcbdqvbuwSXHXXKdoxbM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS93b2xmY3JlZWsuanBn.webp\"/></div></figure><p>Peak electricity demand in the Southwest Power Pool&rsquo;s territory could grow 90% by 2035, according to the grid operator&rsquo;s&nbsp;2026 Integrated Transmission Plan.</p>"
+    },
+    {
+      "id": "f9c4671e-e962-4bea-858a-21c05dd3adcc",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "FERC Order 1920이 송전 계획을 위한 공통 언어를 요구하는 이유",
+      "titleOriginal": "Why FERC Order 1920 demands a common language for transmission planning",
+      "summary": "미국 연방에너지규제위원회(FERC)의 Order 1920은 송전 계획 수립을 단순한 기술적 과업에서 고도의 규제 준수 의무로 격상시켰습니다. 이에 따라 전력망 확장을 위한 효율적인 의사소통과 표준화된 기준 마련이 핵심적인 정책적 과제로 부상했습니다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "originalUrl": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
+      "collectedAt": "2026-12-01T09:51:14.863Z",
+      "bodySnippet": "<p>FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.</p>"
+    },
+    {
+      "id": "77a4f2c4-49f1-42d2-b001-e7df74bb04f4",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "파이프라인에서 전력으로: 어떤 데이터 센터 프로젝트가 건설될 것인가?",
+      "titleOriginal": "From pipeline to power: What will determine which data center projects get built?",
+      "summary": "본 기사는 단순히 데이터 센터의 예정 용량을 넘어, 실제 전력 공급 확보 능력이 프로젝트의 성패를 결정짓는 핵심 요소임을 분석합니다. 전력 유틸리티와 대규모 부하 소비자가 직면한 전력망 제약 환경 속에서 프로젝트 건설을 결정짓는 주요 요인들을 다룹니다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "originalUrl": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+      "collectedAt": "2026-12-01T09:51:26.280Z",
+      "bodySnippet": "<p>Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.</p>"
+    },
+    {
+      "id": "dde5384b-0592-4208-a913-4e07cdbb57d2",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[철도 에너지 전환, 현장에서 길을 찾다] ⑦·끝 “전철화 넘어 재생전력 확대로…전력 조달·열차 운행 함께 바꿔야”",
+      "titleOriginal": null,
+      "summary": "본 기사는 철도의 탄소중립을 위해 단순 전철화를 넘어 재생에너지 전력 조달 및 회생에너지 활용 확대의 필요성을 강조한다. 전문가들은 열차 운행과 전력 공급의 통합 관리, 그리고 이를 뒷받침할 정산 체계 및 기관 간 투자비·편익 배분 마련을 핵심 과제로 제시했다.",
+      "topics": [
+        "ESG·탄소중립",
+        "전력 인프라"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-11-30T21:17:02.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=375451",
+      "collectedAt": "2026-12-01T09:56:58.960Z",
+      "bodySnippet": "전기로 달리는 철도는 대표적인 친환경 교통수단이다. 그러나 전철화만으로 탄소중립이 완성되지는 않는다. 사용하는 전력을 어떻게 생산하고, 제동할 때 회수한 전기를 얼마나 다시 쓰며, 열차의 전력수요를 어떻게 조정하느냐에 따라 탄소배출과 운영비는 달라진다.본지는 시리즈를 마무리하며 정호성 한국철도기술연구원 전기신호본부장, 김재원 철도연 전철전력연구실장, 박영 국립한밭대 전기시스템공학과 교수, 김성중 충북대 전기공학부 교수에게 과제와 해법을 물었다.전문가들은 재생전력 조달과 회생에너지 활용을 확대하고 열차 운행과 전력 공급을 통합적으로 관리해야 한다고 제언했다. 이를 뒷받침할 계량·정산체계와 기관 간 투자비·편익 배분도 주요 과제로 꼽았다.◆전철화 다음은 전력의 탈탄소화…장기 조달전략 필요김재원 실장과 정호성 본부장은 국내 철도가 전철화로 탄소저감 기반을 확보했지만, 사용 전력의 재생에너지 전환은 추가로 추진해야 한다고 진단했다. 대부분의 전력을 한전 계통에서 공급받아 전력 사용에 따른 탄소배출이 국가 전원구성의 영향을 받기 때문이다.정 본부장은 “전철화가 곧 탄소중립을 의미하는 것은 아니다”며 “재생에너지 연계와 회생에너지 재활용뿐 아니라 차량·시설물의 제작부터"
+    },
+    {
+      "id": "733b35ef-6b0e-490c-aba6-a0e8577933fc",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "모닥불에너지, 가파도에 히트펌프 모니터링 플랫폼 ‘모닥히트’ 도입",
+      "titleOriginal": null,
+      "summary": "모닥불에너지가 한국에너지공단의 '가파도 RE100마을 조성사업' 일환으로 가파도 내 76kW 규모 히트펌프 5대에 '모닥히트' 모니터링 플랫폼을 적용했다. 이를 통해 도서지역 재생에너지 설비의 실시간 에너지 데이터 기반 운영 및 관리 효율성을 높일 것으로 기대된다.",
+      "topics": [
+        "에너지원",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T18:40:47.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=375496",
+      "collectedAt": "2026-12-01T09:57:09.558Z",
+      "bodySnippet": "히트펌프 에너지서비스 기업 모닥불에너지가 제주 가파도에 히트펌프 모니터링 플랫폼을 도입하고 실시간 에너지 데이터 기반의 설비 운영·관리에 나선다.모닥불에너지(대표 이창섭)는 자체 개발한 히트펌프 모니터링 플랫폼 ‘모닥히트’를 출시하고 가파도 RE100마을에 설치된 총 난방능력 76kW 규모의 공기열 히트펌프 5대에 적용했다고 밝혔다.한국에너지공단의 ‘가파도 RE100마을 조성사업’은 경로당과 어촌계 사무소, 치안센터에 히트펌프와 태양광 설비를 구축해 도서지역의 재생에너지 전환을 지원하는 사업이다.모닥불에너지는 이번 사업의 에너지전문"
+    },
+    {
+      "id": "b372ebd7-b719-4861-9e23-78addc929d91",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "순환자원 활용 시멘트 안전성 연구 결과 차이…객관적 검증 필요성 제기",
+      "titleOriginal": null,
+      "summary": "[에너지데일리 조남준 기자 ]폐기물 등 순환자원을 활용한 시멘트의 환경안전성을 둘러싸고 정부의 정기 모니터링 결과와 최근 학술대회에서 소개된 연구 결과 간 차이가 제기되면서 객관적인 비교 검증의 필요성이 부상하고 있다. 시민사회단체는 연구별 시험방법과 분석 대상, 검출한계 등 세부 자료의 공개를 요청하는 한편 관계기관과 연구진이 참여하는 공개토론을 제안했다",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T17:58:53.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205637",
+      "collectedAt": "2026-12-01T10:02:29.572Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ]폐기물 등 순환자원을 활용한 시멘트의 환경안전성을 둘러싸고 정부의 정기 모니터링 결과와 최근 학술대회에서 소개된 연구 결과 간 차이가 제기되면서 객관적인 비교 검증의 필요성이 부상하고 있다. 시민사회단체는 연구별 시험방법과 분석 대상, 검출한계 등 세부 자료의 공개를 요청하는 한편 관계기관과 연구진이 참여하는 공개토론을 제안했다. 시멘트환경문제해결범국민대책위원회(위원장 홍순명·이하 범대위)는 최근 순환자원 활용 시멘트의 환경안전성에 관한 학술대회 발표 내용과 국립환경과학원의 기존 조사 결과를 비교하며 연"
+    },
+    {
+      "id": "cf689711-b300-4963-8c9f-2cc73dda6f48",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "카타르 LNG 수출 전쟁 이후 최대…호르무즈 리스크에 공급 정상화는 요원",
+      "titleOriginal": null,
+      "summary": "호르무즈 해협의 지정학적 리스크 속에서도 카타르의 LNG 수출량이 전쟁 발발 후 최대 수준으로 회복되었으나, 여전히 전쟁 이전의 절반 수준에 머물러 공급 불확실성이 지속되고 있습니다. 이에 따라 한국을 비롯한 아시아 수입국들은 에너지 안보를 강화하고 LNG 도입선 다변화를 서둘러야 할 상황입니다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T17:43:07.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205658",
+      "collectedAt": "2026-12-01T10:02:49.634Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ] 호르무즈 해협의 해상운송 불안과 에너지 생산시설 피해에도 카타르의 액화천연가스(LNG) 수출이 이란 전쟁 발발 이후 가장 높은 수준으로 회복되고 있다.그러나 수출 물량이 여전히 전쟁 이전의 절반 수준에 머물고 주요 생산시설의 복구에도 상당한 시간이 소요될 것으로 예상되면서 글로벌 LNG 시장의 공급 불확실성은 당분간 지속될 전망이다. 특히 카타르산 LNG에 대한 의존도가 높은 한국 등 아시아 수입국의 에너지 안보와 도입선 다변화 필요성이 더욱 커지고 있다.한국가스연맹이 30일 제공한 일일가스동향에 따르"
+    },
+    {
+      "id": "2ae12b17-7cf7-456b-a4ab-48e4228d290f",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[초점] 전기사업 설비용량 10% 이하 변경 ‘허가제→신고제’…인허가 통합관리체계 구축",
+      "titleOriginal": null,
+      "summary": "전기사업자가 설비용량을 10% 이하로 변경할 경우 기존 허가제에서 신고제로 절차가 간소화된다. 또한, 발전사업 인허가부터 전력거래까지 관련 정보를 통합 관리하는 시스템을 구축하여 전기사업자의 행정 부담을 완화하고 전력산업 관리 효율성을 높일 예정이다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-11-30T17:25:15.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205656",
+      "collectedAt": "2026-12-01T10:02:52.872Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자 ] 전기사업자가 허가받은 설비용량을 10% 이하 범위에서 변경할 경우 별도의 변경허가 없이 신고를 통해 처리할 수 있도록 인허가 제도가 개편된다.여러 기관에 분산된 발전사업 인허가와 전력계통 연계, 전력거래 관련 정보를 하나의 시스템으로 통합하는 방안도 추진된다. 전기사업자의 행정적 부담을 줄이고 사업 추진의 예측 가능성을 높이는 동시에 데이터 기반의 전력산업 관리체계를 구축한다는 점에서 재생에너지 보급과 전력망 운영 효율화에도 영향을 미칠 것으로 전망된다.기후에너지환경부(장관 김성환)는 30일 이 같은"
+    },
+    {
+      "id": "dc741f60-cd9d-458e-b729-f5b1ce1dccdb",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "두산에너빌리티, 고양창릉복합발전소 건설공사 수주",
+      "titleOriginal": null,
+      "summary": "두산에너빌리티가 한국남부발전과 약 5,400억 원 규모의 고양창릉복합발전소 EPC 건설공사 계약을 체결했다. 이번 사업은 하동 석탄화력발전소 4호기를 대체하기 위한 것으로, 두산에너빌리티는 가스터빈 공급부터 시공 및 장기 서비스까지 발전소 전반을 수행한다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T17:24:53.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205657",
+      "collectedAt": "2026-12-01T10:03:09.026Z",
+      "bodySnippet": "[에너지데일리 변국영 기자 ] 두산에너빌리티가 경기도 고양시에 가스복합발전소를 짓는다.두산에너빌리티는 한국남부발전과 고양창릉복합발전소 건설공사 계약을 체결했다다. SNT와 컨소시엄을 구성해 수주했으며 두산에너빌리티의 계약금액은 약 5400억원이다.이번 사업에서 두산에너빌리티는 설계·조달·시공을 일괄 수행하는 EPC 역무를 맡았다. 두산에너빌리티는 지난 2월 발전소에 들어갈 가스터빈과 발전기 공급계약을, 5월에는 장기 서비스 계약을 한국남부발전과 맺었다.고양창릉복합발전소는 한국남부발전의 하동 석탄화력발전소 4호기를 대체하는 사업이다."
+    },
+    {
+      "id": "0a48c217-ad57-423c-a92f-d10728179939",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "원자력시설 방호체계 설계·건설 단계부터 적용…원전 안보 규제 강화",
+      "titleOriginal": null,
+      "summary": "원자력안전위원회가 '원자력시설 등의 방호 및 방사능 방재 대책법 시행규칙'을 개정하여 물리적 방호 책임을 설계 및 건설 단계까지 확대한다. 이를 통해 원전 전주기에 걸친 사전 예방적 안보 규제 체계를 구축하고, 향후 신규 원전 및 SMR 개발 시 방호 요건 반영을 의무화한다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T17:20:05.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205655",
+      "collectedAt": "2026-12-01T10:03:13.876Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자 ] 원자력시설에 대한 물리적방호 책임이 기존 원자력사업자 중심에서 표준설계인가와 건설허가 신청자 등으로 확대되면서 국내 원자력 안보 규제체계가 설계·건설·운영 전주기를 아우르는 사전 예방 중심으로 전환된다.원전 설계 초기부터 물리적방호 요건을 반영하도록 제도화함으로써 원자력시설의 안보 대응 역량을 높이는 동시에 신규 원전과 소형모듈원자로(SMR) 개발 및 인허가 과정에도 영향을 미칠 것으로 전망된다.원자력안전위원회(위원장 최원호)는 30일 ‘원자력시설 등의 방호 및 방사능 방재 대책법 시행규칙 일부개정령안"
+    },
+    {
+      "id": "c29d25db-c5f5-4a60-ad6f-1057be9bfdf6",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "SH·기계설비건설협회 서울시회, AI 기반 공공주택 기계설비 혁신 맞손",
+      "titleOriginal": null,
+      "summary": "SH와 대한기계설비건설협회 서울특별시회가 AI 및 스마트 기술을 활용해 공공주택 기계설비의 시공 품질과 안전관리를 강화하는 협약을 체결했다. 이번 협력을 통해 기계설비 분야의 디지털 전환을 촉진하고, 공공주택의 에너지 효율을 높여 주거복지 향상에 기여할 전망이다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-11-30T17:13:58.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205654",
+      "collectedAt": "2026-12-01T10:03:18.159Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ] 서울주택도시개발공사(SH)와 대한기계설비건설협회 서울특별시회가 인공지능(AI)과 스마트 기술을 활용한 공공주택 기계설비의 시공 품질 향상과 안전관리 고도화에 나선다. 공공주택 개발·관리기관과 기계설비 전문건설업계의 협력을 통해 건설산업의 디지털 전환을 촉진하고 에너지 효율 향상과 주거복지 확대에도 기여할 것으로 기대된다.서울주택도시개발공사와 대한기계설비건설협회 서울특별시회는 30일 SH 본사에서 황상하 SH 사장과 류성목 대한기계설비건설협회 서울특별시회장 등이 참석한 가운데 기술혁신과 동반성장을 위한"
+    },
+    {
+      "id": "83e6b9a0-29a7-49f0-8633-2caddf033344",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 두산컨소와 고양창릉복합 일괄 설치조건부 구매계약 체결",
+      "titleOriginal": null,
+      "summary": "한국남부발전이 고양창릉 공공주택지구 내 500MW급 LNG 열병합 발전소를 건설하기 위해 두산 컨소시엄과 일괄 설치조건부 구매계약을 체결했다. 이번 사업은 노후 석탄화력인 하동화력 4호기를 LNG 발전소로 대체하여 3기 신도시의 열 공급과 수도권 전력 수요에 대응하기 위한 저탄소 에너지 전환 프로젝트다.",
+      "topics": [
+        "시장·가격 동향",
+        "에너지원"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-11-30T17:08:29.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=205652",
+      "collectedAt": "2026-12-01T10:03:48.230Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 한국남부발전(사장 김준동)은 3기 신도시의 안정적열공급과 수도권 전력수요 대응을 위해 추진 중인 고양창릉복합 건설사업의 ‘발전소 일괄 설치조건부 구매’ 계약을 두산 컨소시엄(두산에너빌리티·SNT에너지)과 체결했다고 30일 밝혔다.고양창릉복합 건설사업은 저탄소 에너지전환 정책에 발맞춰 기존 노후 석탄화력인 하동화력 4호기를 500MW급 LNG 열병합 발전소(전력·난방열 공급)로 대체건설하는 프로젝트이며, 신규 발전소는 경기도 고양시 덕양구 용두동 고양창릉 공공주택지구 일원에 들어선다.남부발전은 사업 효율성"
+    },
+    {
+      "id": "0a143a86-8762-4ed0-b0a2-143889e41c38",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "튀르키예 실무진 KEPIC 개발·운영 노하우 공유",
+      "titleOriginal": null,
+      "summary": "튀르키예 아큐유 원전 실무진이 방한하여 4일간 KEPIC(전력산업기술기준) 개발·운영 체계 및 원자력 품질보증 교육을 수료했습니다. 이번 프로그램은 한국의 원전 기자재 국산화 및 공급망 노하우를 공유하고, i-SMR 기술 견학을 통해 양국 간 원전 협력을 강화하기 위해 마련되었습니다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T22:08:44.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71615",
+      "collectedAt": "2026-12-01T10:08:21.265Z",
+      "bodySnippet": "【에너지타임즈】 러시아에 이어 두번째 원전사업자 선정을 앞둔 튀르키예 실무진이 KEPIC 개발과 운영 노하우를 공유했습니다.지난 23일부터 26일까지 전기산업연합회는 튀르키예 아큐유 원전 기자재 국산화와 공급망 그리고 인허가를 담당하는 실무진을 초청한 가운데 KEPIC 기술교육과 현장 견학 프로그램을 운영했습니다이들은 원자력안전 법령과 함께 KEPIC 개발·운영체계, 인증제도, 원자력 품질보증 등 KEPIC 교육과정을 수료했습니다.그리고 한수원 중앙연구원과 한전원자력연료를 방문해 i-SMR 스마트넷제로시티 관제센터와 경수로 핵연료"
+    },
+    {
+      "id": "1d4d900d-3344-497d-83e8-ea151b477bea",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전기산업연합회, 튀르키예와 KEPIC 국제협력 확대",
+      "titleOriginal": null,
+      "summary": "대한전기산업연합회가 튀르키예 에너지자원부 실무진을 초청해 KEPIC 기술교육과 현장 견학을 진행했다. 이번 교류는 튀르키예의 차기 원전 사업자 선정과 관련하여 한국형 전력산업기술기준(KEPIC)의 개발 및 운영 노하우를 공유하고 국제 협력을 확대하기 위해 마련되었다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-11-30T19:00:41.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71614",
+      "collectedAt": "2026-12-01T10:08:26.464Z",
+      "bodySnippet": "러시아에 이어 두 번째 원전사업자 선정을 앞두고 있는 튀르키예 실무진이 방한해 KEPIC 개발·운영 노하우 공유했다. 대한전기산업연합회(회장 김동철)는 튀르키예와 KEPIC 개발‧운영 노하우를 공유하기 위해 튀르키예 에너지자원부 등 실무진 4명을 초청한 가운데 지난 23일부터 26일까지 KEPIC 기술교육과 산업현장 견학 프로그램을 운영했다."
+    },
+    {
+      "id": "25f0a2e1-2379-4c6b-beb8-2210d3a0fabc",
+      "source": "에너지경제신문",
+      "sourceId": "ekn",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "시민들 SMR 도입에 71%가 찬성…내 집 근처 설치엔 46%만 동의",
+      "titleOriginal": null,
+      "summary": "한국과학기술연구원 등 공동 연구진의 설문조사 결과, 소형모듈원자로(SMR)의 국가적 도입에는 국민 71.3%가 찬성했으나 거주지 인근 설치 동의율은 45.9%에 그쳤다. 연구 결과 성별, 연령, 교육 수준 및 위험·편익 인식이 지역 수용성에 유의미한 영향을 미치는 것으로 나타났다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T15:50:00.000Z",
+      "originalUrl": "https://www.ekn.kr/web/view.php?key=20261130023535814",
+      "collectedAt": "2026-12-01T10:09:34.506Z",
+      "bodySnippet": "국가 차원 지지와 지역 수용성 간 격차\n남성·고령층일수록 수용도 높게 나타나\nKIST·포스텍 시민 2000명 대상 설문 ▲시민 대부분이 SMR 도입에 찬성하지만 자기가 거주하는 지역에 SMR을 설치하는 것을 지지하는 시민은 절반 이하인 것으로 조사됐다. (자료=인공지능 생성 이미지) 국가 차원의 소형모듈원자로(SMR) 도입에 찬성하는 국민은 10명 중 7명에 달하지만, 자신의 거주지 인근 건설에 동의하는 비율은 절반에도 못 미치는 것으로 나타났다. 에너지 정책 차원의 원전 확대 지지와 실제 지역 내 시설 수용 사이에 상당한 간극이 있다는 분석이다. 한국과학기술연구원(KIST) 기술정책연구소 김필서 연구원과 포항공대(POSTECH) 사회데이터과학연구소 김병제 연구원 등은 최근 이 같은 내용을 담은 논문을 최근 국제 학술지 '원자력에너지 발전 (Progress in Nuclear Energy)'에 발표했다. SMR은 발전 용량 300MW(메가와트) 이하의 소형 원자로로, 주요 설비를 모듈화해 공장에서 제작한 뒤 현장에서 조립·설치하는 원전이다. 기존 대형 원전보다 크기가 작고 건설 방식을 단순화할 수 있고, 일부 설계에는 자연순환 등 피동형 안전시스템이 적용된다. 전력 생산 외에 산업용 열 공급 등에도 활용할 수 있지만, 경제성과 안전성, 사용후핵연료 처리 등은 여전히 검증 과제로 남아 있다. ◇ 국가 도입 찬성 중 35.6%는 거주지 인근엔 불수용 연구진은 2025년 10월 국내 20~69세 성인 2000명을 대상으로 온라인 설문조사를 실시했다. 조사 결과, 국가 차원의 SMR 도입에 찬성한 응답자는 1426명(71.3%), 반대는 574명(28.7%)이었다. 그러나 국가 차원 도입에 찬성한 1426명에게 거주지 인근 건설 수용 여부를 추가로 물었더니 918명만 찬성하고 508명은 반대했다. 국가 차원의 SMR 도입을 지지한 사람 중 35.6%(508명)가 자신의 거주지 인근 건설에는 반대한 셈이다. 거주지 인근 건설까지 포함하면 전체 응답자 기준으로 SMR 수용자는 918명(45.9%), 비수용자는 1082명(54.1%)으로 집계됐다. 국가적 에너지 공급 안정성과 원전 도입 필요성에 대한 판단이 지역 내 시설 수용으로 이어지지는 않는다는 의미다. 연구진은 SMR이 기존 대형 원전보다 작은 부지와 단순화된 설계로 입지 선택 폭을 넓힐 수 있다는 기대를 받고 있지만, 기술적 입지 유연성이 지역 수용성을 보장하지는 않는다고 분석했다. ◇ 여성·고령층·원자력 지식에 따라 수용성 차이 연구진은 SMR 수용성에 영향을 미치는 요인을 로지스틱 회귀분석으로 살펴봤다. 국가 차원의 도입 수용성과 거주지 인근 건설 수용성을 각각 분석하고, 위험·편익 인식을 추가하기 전과 후를 비교했다. 성별 차이가 뚜렷했다. 위험·편익 인식을 포함한 최종 모형에서 여성은 남성보다 국가 차원의 SMR 도입을 받아들일 가능성이 27% 낮았다. 거주지 인근 건설 수용 가능성은 남성보다 42.1% 낮았다. 연령도 수용성과 양의 관계를 나타냈다. 연구팀은 연령 단계를 20~29세에서 60~69세까지 10년 단위로 구분했다. 연령 단계가 한 단계 증가할 때 국가 차원 도입 수용 가능성은 1.129배, 지역 수용 가능성은 1.244배 높아졌다. 원자력 관련 지식 점수는 지역 수용성과 유의한 관계를 보였다. 지식 점수가 한 단계 높아질 때 거주지 인근 건설 수용 가능성은 1.212배 높아졌다. 반면 국가 차원 도입 수용 가능성은 1.035배로 통계적으로 유의하지 않았다. SMR을 이전에 들어본 적이 있는 응답자는 국가 도입 수용 가능성이 1.5배, 지역 수용 가능성이 1.474배 높았다. ◇ 교육 수준 높을수록 지역 건설 수용 가능성은 33.3% 감소 교육 수준은 국가 차원의 SMR 도입 수용성과 유의한 관계가 없었지만, 거주지 인근 건설 수용성과는 뚜렷한 부정적 관계를 나타냈다. 최종 지역 수용성 모형에서 교육 수준이 한 단계 높아질 때 SMR 건설을 거주지 인근에서 받아들일 가능성은 0.667배로 낮아졌다. 약 33.3% 감소한 것이다. 반면 국가 차원 도입 수용성 가능성은 0.959로 유의하지 않았다. 연구진은 이 결과가 원치 않는 시설이 지역에 들어서는 것을 거부하는 님비(NIMBY) 현상과 관련될 가능성이 있다고 분석했다. 교육 수준이 높은 응답자가 위험 정보를 더 적극적으로 평가하거나 시설로 인한 지역적 부담을 더 민감하게 고려할 수 있다는 설명이다. 다만 교육 수준과 지역 수용성의 관계만으로 고학력층의 반대 이유를 단정할 수는 없다고 덧붙였다. ◇ 위험보다 편익 크다고 판단하면 수용 가능성 2.63배 이번 연구의 핵심 결과는 SMR의 비교 위험·편익 인식이 수용성에 미치는 영향이다. 응답자들은 SMR의 위험과 편익을 비교해 위험이 훨씬 크다고 생각하는 경우 -5점, 위험과 편익이 비슷하다고 생각하는 경우 0점, 편익이 훨씬 크다고 생각하는 경우 +5점으로 평가했다. 이 지표가 한 단계 증가할 때 국가 차원의 SMR 도입 수용 가능성은 2.633배 높아졌다. 거주지 인근 건설 수용 가능성도 2.018배 증가했다. 두 결과 모두 통계적으로 매우 유의했다(p<0.001). 연구진은 위험보다 편익이 크다고 인식할수록 SMR 도입과 지역 건설을 모두 받아들일 가능성이 높아진다고 해석했다. ◇ 정치 성향에 따른 차이, 위험·편익 인식 차이 때문 정치적 성향과 현 정부 지지 여부에 따라 SMR에 대한 수용성도 차이를 보였다. 진보 성향일수록, 현 정부를 지지할수록 SMR에 대한 수용성이 낮은 경향이 나타났다. 하지만 SMR의 위험성과 기대 편익을 함께 고려하자 정치 성향과 정부 지지 여부의 영향은 크게 줄었다. 이는 SMR에 대한 찬반이 정치적 입장 자체보다 안전성, 산업 성장, 지역경제 발전, 재생에너지 보완 등 기술에 대한 기대와 우려에 상당 부분 좌우될 수 있음을 보여준다. 편익에 대한 평가에서도 정치 성향별 차이가 나타났다. 보수층은 중도층과 진보층보다 5개 편익 항목 모두에서 SMR에 대한 기대가 높았다. 현 정부 비지지층 역시 중립층보다 모든 항목에서 높은 점수를 줬다. 특히 지역 발전과 산업 성장에 대한"
+    },
+    {
+      "id": "c07a611d-7105-4b46-84de-a7b12e2931d9",
+      "source": "에너지경제신문",
+      "sourceId": "ekn",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "“태양광株 어쩌나”…2030년까지 성장 전망 ‘먹구름’ [머니+]",
+      "titleOriginal": null,
+      "summary": "블룸버그NEF는 글로벌 태양광 신규 설치량 전망치를 기존 649GW에서 556GW로 대폭 하향하며 성장세 둔화를 예고했습니다. 중국의 공급 과잉과 전력 판매가격 하락, 주요 시장의 포화 상태가 맞물리면서 국내외 태양광 관련주의 주가 급락과 장기적인 시장 침체가 우려되고 있습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": null,
+      "publishedAt": "2026-11-30T15:22:00.000Z",
+      "originalUrl": "https://www.ekn.kr/web/view.php?key=20261130028106607",
+      "collectedAt": "2026-12-01T10:09:39.419Z",
+      "bodySnippet": "올해 글로벌 태양광 신규 설치량 649→556GW\n세계 최대 시장 中에서는 37% 급감 전망\n\n“지금껏 경험하지 못한 영역”…장기 전망도 암울\n국내외 태양광株 고점 대비 반토막 올해부터 2030년까지 글로벌 태양광 시장의 성장세가 당초 예상보다 크게 둔화할 것이란 전망이 제기됐다. 올해 고공행진을 이어가다가 고점 대비 반토막 이하로 추락한 국내 주요 태양광 관련주들의 주가 향방에도 관심이 쏠린다. 30일 블룸버그 산하 에너지 전문 시장조사업체 블룸버그NEF(BNEF)가 발표한 최신 태양광 시장 전망 보고서에 따르면 올해 전 세계 태양광 발전설비 신규 설치량은 약 556기가와트(GW)에 그칠 것으로 예상됐다. 이는 지난 8월 제시한 전망치인 649GW를 크게 밑도는 수준이다. 특히 중국의 올해 태양광 발전설비 신규 설치량은 243GW에 그칠 것으로 전망됐다. 이는 기존 전망치 대비, 작년 대비 각각 22%, 37% 급감한 수치다. 국제에너지기구(IEA)도 이달 초 중국의 재생에너지 발전설비 확대 전망치를 대폭 하향 조정했다. IEA는 올해부터 2030년까지 중국의 재생에너지 발전설비 증가량 전망치를 지난해 보고서에서 제시한 수치보다 약 116GW(5%) 낮췄다. 하향 조정분의 대부분은 태양광 발전 부문에서 비롯됐다. 중국에서는 수년간 이어진 대규모 투자에 힘입어 태양광이 최대 발전원으로 자리 잡았다. 그러나 중국 정부가 지난해 풍력 및 태양광 발전사업자들이 생산한 전력을 시장에서 판매하도록 하는 새로운 규정을 마련하면서 전력 판매가격이 급격히 하락했다. 특히 태양광 발전 부문의 가격 하락세가 두드러졌다. 블룸버그는 “이번 대폭적인 하향 조정은 BNEF를 비롯한 대부분의 전문가들이 20년 가까이 태양광 발전설비 증가 속도를 크게 과소평가해온 끝에 이뤄졌다\"고 짚었다. 그만큼 이번 전망치 하향 조정이 이례적이라는 의미다. BNEF 보고서는 “2026년은 그동안의 전망이 지나치게 낙관적이었음이 드러나는 해\"라며 “주요 시장에서는 발전 출력제한 증가와 전력시장에서의 태양광 발전 전력 가격 하락, 이에 대응해 발전설비 확충 속도를 늦추는 정책 등이 나타나면서 포화 상태에 이르고 있다\"고 지적했다. 이어 “이는 지금껏 경험하지 못한 영역\"이라고 강조했다. 이러한 여파는 장기간 지속될 것으로 전망됐다. BNEF는 오는 2030년 글로벌 태양광 발전설비 신규 설치량 전망치를 지난해 중반 제시했던 가장 낙관적인 전망치보다 200GW 이상 낮췄다. 글로벌 태양광 시장에 대한 비관적인 전망이 제기되면서 국내 태양광 관련주들의 주가 향방에도 관심이 쏠린다. 이란 전쟁 발발 이후 화석연료 가격 상승과 수급 불안이 현실화하자 한국을 비롯한 세계 각국은 재생에너지 확대를 에너지 안보 강화의 핵심 수단으로 내세웠다. 실제로 이재명 대통령은 지난 3월 “화석 에너지에 의존하면 미래가 매우 위험하다\"며 “대한민국은 전체적으로 재생에너지로 신속하게 전환해야 한다\"고 강조한 바 있다. 에너지 안보 차원에서 재생에너지 중심의 신속한 전환을 촉구한 것이다. 우르줄라 폰데어라이엔 유럽연합 집행위원장도 지난 4월 성명을 내고 “화석연료 의존에서 벗어날 수 있는 유일하고 지속 가능한 해법은 발전원을 재생에너지와 원자력으로 전환하고 경제 전반의 전기화에 최대한 속도를 내는 것\"이라고 강조했다. ▲올해 HD현대에너지솔루션(파란색), OCI홀딩스(녹색), 한화솔루션(주황색) 주가 상승률 추이(사진=트레이딩뷰) 이러한 흐름 속에 급등세를 보였던 국내 태양광 관련주들은 최근 상승분을 상당 부분 반납한 상태다. 대표적인 태양광 관련주인 OCI홀딩스는 지난 5월 26일 장중 41만4000원까지 치솟으며 역대 최고가를 경신했지만 현재는 18만3500원 수준으로 고꾸라졌다. 이란 전쟁 발발 직후인 지난 3월과 4월 각각 23%, 95% 급등했지만 당시 상승분을 상당 부분 반납한 셈이다. HD현대에너지솔루션 주가 역시 지난 5월 14일 장중 25만6000원까지 치솟았지만 현재는 7만7700원 수준으로 고점 대비 70%가량 폭락했다. 올해 한때 5만5000원에 육박했던 한화솔루션 주가도 현재 2만1550원 수준으로 추락해 지난해 4월 이후 최저 수준에 머물러 있다. 이러한 흐름은 국내 증시에만 국한되지 않는다. 글로벌 태양광 관련 기업들로 구성된 '인베스코 솔라 ETF'(티커명 TAN)는 지난 27일(현지시간) 37.05달러로 거래를 마쳤다. 올해 초 50달러 수준이었던 TAN 가격은 지난 5월 29일 73.93달러까지 치솟았지만 이후 내리막길을 걸으며 고점 대비 반토막이 났다. 연초 대비로도 26%가량 하락한 상태다. 이날 BNEF의 보고서는 이미 공급 과잉에 시달리는 글로벌 태양광 업계에 또 다른 부담으로 작용할 가능성이 있다. S&P글로벌의 수전 테일러 재생에너지 수석 애널리스트는 이달 초 진행한 한 웨비나 행사에서 “태양광 시장은 공급 과잉 상태로 공급업체들은 압박을 받고 있으며 가격은 낮고 이윤율은 마이너스\"라고 지적했다. 제시카 진 청정기술·공급망 부문 선임 애널리스트도 올해 글로벌 태양광 모듈 생산능력이 연간 신규 설치량의 두 배에 달할 것으로 예상된다며 공급 과잉의 심각성을 경고했다. <"
     }
   ]
 }
