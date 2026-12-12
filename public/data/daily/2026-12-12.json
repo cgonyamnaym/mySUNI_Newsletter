@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:01:19.212Z",
+  "articleCount": 8,
+  "articles": [
+    {
+      "id": "e4776aa5-8289-4378-93de-4b2200d672fe",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "수소 스트림: 레올룸, 스페인 200MW 수전해조에 EH2 선정",
+      "titleOriginal": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain ",
+      "summary": "레올룸이 스페인의 200MW 규모 수전해조 프로젝트를 위해 EH2를 선정했으며, 고출력 PEM 스택을 통해 비용을 절반으로 줄일 수 있을 것으로 기대된다. 한편, 로테르담 화재 사건은 수소 산업의 안전과 보안에 대한 의문을 제기하고 있다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+      "collectedAt": "2026-12-12T10:55:11.774Z",
+      "bodySnippet": "<p>According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/\">The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain </a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "7bcceb10-3233-4bf6-80b1-9d239278dcb1",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "그리스, 가계와 기업의 재생에너지 공유 허용 법안 통과",
+      "titleOriginal": "Greece passes law letting households, businesses share renewable power",
+      "summary": "그리스는 가계, 중소기업, 공공기관이 최대 6MW의 재생에너지 또는 저장 용량을 공동으로 사용할 수 있도록 허용하는 EU 에너지 공유 규정을 도입했습니다. 이번 법안 통과로 시민들과 기업들이 친환경 전력을 더욱 유연하게 공유하고 활용할 수 있는 제도적 기반이 마련되었습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/",
+      "collectedAt": "2026-12-12T10:55:14.516Z",
+      "bodySnippet": "<p>Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/\">Greece passes law letting households, businesses share renewable power</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "ccb1672e-715c-43d0-814e-980cbdff3ddf",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "애그레이디언스, AI 활용해 전 세계 284GW 규모 영농형 태양광 용량 매핑 및 웹 도구 출시",
+      "titleOriginal": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+      "summary": "영농형 태양광 컨설팅 기업 애그레이디언스가 인공지능(AI)을 활용해 전 세계 운영 및 계획 중인 영농형 태양광 용량을 284GW 규모로 파악하며 글로벌 데이터베이스를 대폭 확장했다. 이와 함께 회사는 영농형 태양광 개발자들을 위한 무료 프로젝트 스크리닝 웹 도구를 새롭게 선보였다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+      "collectedAt": "2026-12-12T10:55:18.261Z",
+      "bodySnippet": "<p>Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. </p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/\">AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "67f66e88-b659-4004-9a22-0821d2737fcc",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "프랑스, 태양광-ESS 하이브리드 프로젝트의 25MW 계통 연결 검토",
+      "titleOriginal": "France considers 25 MW grid connections for hybrid solar and storage",
+      "summary": "프랑스 에너지 규제 당국은 중압 배전망에 연결되는 태양광 및 배터리 하이브리드 프로젝트의 계통 연결 한도를 25MW로 상향하는 방안을 지지했습니다. 다만, 전력망으로 송전하는 주입 한도는 17MW로 유지될 예정입니다.",
+      "topics": [
+        "전력 인프라",
+        "에너지원"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-12T07:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+      "collectedAt": "2026-12-12T10:55:22.247Z",
+      "bodySnippet": "<p>France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/\">France considers 25 MW grid connections for hybrid solar and storage</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "fd5b51f5-3dd8-4fe3-b2fa-9cb6186cbc00",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "스페인, 722개 재생에너지 프로젝트에 5억 8,100만 유로 지원",
+      "titleOriginal": "Spain allocates €581 million to 722 renewable energy projects",
+      "summary": "스페인의 RENOINN 프로그램이 722개의 재생에너지 및 에너지저장 프로젝트에 5억 8,120만 유로(약 6억 2,790만 달러)를 지원했다. 이번 지원을 통해 1,500MW 이상의 발전 용량과 2,600MWh의 저장 용량이 확보될 예정이며, 이 중 절반 이상의 자금이 영농형 태양광(Agrivoltaics)에 배정되었다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
+      "collectedAt": "2026-12-12T10:55:50.982Z",
+      "bodySnippet": "<p>Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/\">Spain allocates €581 million to 722 renewable energy projects</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "681a599e-2e04-4b15-b8fe-be4ced85a310",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "트래커의 진화",
+      "titleOriginal": "Tracker evolution",
+      "summary": "태양광 트래커 제조업체들이 현장 조립 방식에서 공장 사전 조립 및 사전 제작 방식으로 전환하고 있습니다. 이러한 접근 방식은 공장에서 더 많은 제조 및 조립 작업을 수행하여 배포 과정을 더 간단하고 빠르게 만들어줍니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+      "collectedAt": "2026-12-12T10:55:51.866Z",
+      "bodySnippet": "<p>Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/12/tracker-evolution/\">Tracker evolution</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "53c005e9-bdad-4a10-ad44-19bc3865a48e",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "버려지는 열 자원으로…집단E 새로운 성장 좌표",
+      "titleOriginal": null,
+      "summary": "한국집단에너지협회는 집단에너지의 날 기념식을 개최하고, 400만 가구에 난방을 공급해 온 그동안의 성과를 바탕으로 열에너지 대전환을 선도할 것을 다짐했다. 집단에너지산업은 높은 에너지효율을 통해 국가 에너지 절감과 온실가스 감축에 기여하며 새로운 시대적 책무를 부여받고 있다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-12T13:59:03.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71760",
+      "collectedAt": "2026-12-12T10:59:52.989Z",
+      "bodySnippet": "오일쇼크란 에너지 위기 속에서 태동한 집단에너지산업. 높은 에너지효율을 기반으로 국가 에너지 절감과 온실가스 감축에 기여하는 한편 400만 가구에 난방을 공급하는 산업으로 성장한 가운데 그동안 구축해 온 열네트워크와 분산전원으로서 강점을 기반으로 열에너지 대전환을 선도해야 한다는 새로운 시대적 책무를 부여받고 있다. 한국집단에너지협회(회장 하동근)는 지난 11일 그랜드인터컨티넨탈 서울파르나스호텔(서울 강남구 소재)에서 집단에너지의 날을 맞아 기념식을 개최했다."
+    },
+    {
+      "id": "b3064997-e28b-4f52-9569-597b08c914f8",
+      "source": "에너지경제신문",
+      "sourceId": "ekn",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "AI 투자 불안에 구리값 급락…전기차·배터리 핵심광물 리튬·니켈은 상승 전망",
+      "titleOriginal": null,
+      "summary": "AI 투자 불확실성과 재고 증가로 전력망 핵심 원료인 구리 가격이 한 달 새 13% 가까이 급락한 반면, 전기차와 ESS 수요 확대에 힘입어 리튬과 니켈은 2028년까지 각각 73%, 37% 상승할 것으로 전망된다. 정부는 이러한 광물 가격 변동성에 대응해 광해광업공단 자본금 확대 및 자원안보기금 신설 등 자원안보 강화를 추진하고 있다.",
+      "topics": [
+        "전력 인프라",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "originalUrl": "https://www.ekn.kr/web/view.php?key=20261211026142126",
+      "collectedAt": "2026-12-12T11:00:19.323Z",
+      "bodySnippet": "국제 구리 가격 한 달 새 12.8% 하락…재고도 6.3% 증가\n광해광업공단, 구리 가격 2028년 톤당 1만1400달러 전망\n전기차·ESS 수요 확대 및 공급 조절에 리튬·니켈 상승 기대 ▲구리, 니켈, 리튬(왼쪽부터)의 모습. 이미지=챗지피티 인공지능(AI) 투자 불확실성이 커지면서 전력망과 데이터센터 구축에 필수적인 구리 가격이 최근 한 달 새 13% 가까이 급락했다. 중장기적으로도 구리 가격이 하락세를 이어갈 것으로 전망되는 반면 전기차·배터리 핵심광물인 리튬과 니켈은 상승세를 보일 것으로 예측됐다. 핵심광물별 가격 전망이 엇갈리면서 가격 변동에 대응해 필요한 자원을 안정적으로 확보하는 자원안보의 중요성이 커지고 있다. 12일 광해광업공단 한국자원정보서비스에 따르면 지난 10일 런던금속거래소(LME) 구리 현물가격은 톤당 1만2270달러로 지난달 10일(1만3992달러) 대비 12.3% 하락했다. 지난달 25일에는 톤당 1만1703달러까지 떨어졌다가 이후 소폭 반등했다. 구리는 전선과 변압기 등 전력기기의 핵심 원료로 AI 데이터센터 건설과 전력망 확충에 따른 수요 증가 기대감에 가격이 가파르게 상승해 왔다. 그러나 최근 AI 투자 과열 우려가 불거지고 미국의 금리 인상 가능성까지 제기되면서 투자심리가 위축된 것으로 분석된다. 재고 증가도 구리 가격 하락 압력을 높이고 있다. LME 구리 재고량은 지난달 10일 31만6625톤에서 이달 9일 33만6525톤으로 6.3% 증가했다. 광해광업공단은 중장기적으로도 구리 가격이 하락세를 이어갈 것으로 내다봤다. 공단의 중기 광물가격 전망에 따르면 올해 3분기 톤당 1만3700달러 수준이었던 구리 가격은 내년 1분기 1만2300달러 수준으로 떨어질 전망이다. 2028년 1분기에는 1만1400달러 수준까지 하락한 뒤 연말까지 비슷한 수준을 유지할 것으로 예측됐다. 공단은 광종별 수요와 공급, 광산 생산량, 주요국 경제성장률 및 통화정책 등을 종합적으로 반영해 주요 광물의 중장기 가격을 예측하고 있다. 반면 전기차와 배터리의 핵심 원료인 리튬과 니켈은 구리와 상반된 가격 흐름을 보일 것으로 전망됐다. 공단은 올해 3분기 대비 2028년 4분기 리튬과 니켈 가격이 각각 약 73%, 37% 상승할 것으로 내다봤다. 리튬은 전기차뿐 아니라 재생에너지 보급 확대에 따른 에너지저장장치(ESS) 시장 성장으로 수요가 늘어날 것으로 기대된다. 최근 보급이 확대되고 있는 리튬인산철(LFP) 배터리에도 리튬이 필수적으로 사용된다. 가격 하락에 따른 일부 광산의 생산 조정과 신규 광산 투자 위축 가능성도 중장기 가격 상승 요인으로 꼽힌다. 니켈은 세계 최대 생산국인 인도네시아의 채굴량 제한 등 공급 조절 정책이 주요 변수로 작용할 전망이다. 고성능 전기차에 사용되는 삼원계 배터리와 스테인리스강 수요도 가격 상승을 뒷받침할 요인으로 꼽힌다. 핵심광물별 가격 전망이 엇갈리면서 국내 에너지 관련 산업의 원자재 조달 부담에도 차이가 나타날 것으로 보인다. 구리 가격 하락은 전선·변압기 제조업체와 전력망 구축사업의 비용 부담을 완화할 수 있는 반면 리튬과 니켈 가격 상승은 배터리 제조업체의 원가 부담을 높이는 요인으로 작용할 수 있다. 정부는 국제 광물가격 변동과 공급망 불확실성에 대비해 자원안보 강화에 나서고 있다. 한국광해광업공단의 해외 직접투자 기능을 제한적으로 재개하고 법정자본금을 기존 3조원에서 5조원으로 확대하는 입법이 추진되고 있다. 자원안보기금 신설과 민관 공동투자 확대 등을 통해 핵심광물 확보에 필요한 재원을 마련한다는 구상이다. <"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-11T11:07:31.961Z",
-  "articleCount": 159,
+  "generatedAt": "2026-12-12T11:01:19.214Z",
+  "articleCount": 161,
   "articles": [
     {
       "id": "fbe9a7de-46ce-4621-8566-ff8f9f585995",
@@ -3072,6 +3072,46 @@
       "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71732",
       "collectedAt": "2026-12-11T11:05:52.509Z",
       "bodySnippet": "전국에서 활용되지 못하고 버려지는 열에너지와 열에너지 소비 현황을 한눈에 파악할 수 있게 된다. 한국에너지공단(이사장 최재관)은 전국 미활용열 발생량과 잠재량, 열에너지 소비 현황 등을 지도 기반으로 제공하는 열에너지 종합관리시스템(TEMS)을 10일 정식으로 오픈했다."
+    },
+    {
+      "id": "9fb78feb-6d6c-460e-8bc2-ba6b5d7e3db4",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "네레텍, 심해 기초구조물 첫 시험으로 '중요 이정표' 달성",
+      "titleOriginal": "Neretek reaches 'important milestone' with first test of deepwater foundation",
+      "summary": "해상풍력 기술 기업 네레텍이 BC90 심해 기초구조물에 대한 첫 수조 시험 캠페인을 완료했습니다. 초기 결과는 예측된 거동과 관찰된 거동 사이에 강한 일치함을 보여주었다고 회사는 밝혔습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-10T15:48:13.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977404/neretek-reaches-important-milestone-first-test-deepwater-foundation",
+      "collectedAt": "2026-12-12T10:56:19.743Z",
+      "bodySnippet": "Offshore wind technology company Neretek has completed the first tank testing campaign for its BC90 deepwater foundation and claimed that early results showed strong alignment between predicted and observed behaviour. "
+    },
+    {
+      "id": "3dccc13e-a681-424b-aafd-58a991ec6df6",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "뉴욕전력청(NYPA), 3.8GW 규모 신규 재생에너지 프로젝트 제안 (대부분 저장장치)",
+      "titleOriginal": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
+      "summary": "뉴욕전력청(NYPA)은 에너지 저장장치를 중심으로 한 3.8GW 규모의 신규 재생에너지 프로젝트를 제안했습니다. 하지만 NYPA는 조세 혜택 만료, 숙련 노동자 확보 경쟁, 공급망 문제 등 재생에너지 개발 과정에서 직면한 심각한 재정적 장애물과 도전 과제들을 언급했습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-10T16:59:31.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
+      "collectedAt": "2026-12-12T10:58:44.838Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/s_VSHJHmUU_K0ougl3k9uonA_1exksAl3i8YCpZJVBs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XeW9taW5nX3dpbmQuanBn.webp\"/></div></figure><p>Renewables development is facing &ldquo;significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,&rdquo; the power authority said.</p>"
     }
   ]
 }
