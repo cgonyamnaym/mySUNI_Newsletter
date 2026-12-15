@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T15:53:06.642Z",
+  "articleCount": 1,
+  "articles": [
+    {
+      "id": "60eb9863-43c0-4335-a101-b156e77a7f38",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "석유관리원, 석유통합관제센터 개소식 개최",
+      "titleOriginal": null,
+      "summary": "한국석유관리원이 석유정보 통합관리와 비상 대응체계 상시 가동을 위해 AX 기반 석유통합관제시스템을 구축하고 15일 개소식을 개최했다. 이번 센터 개소로 석유제품 수급의 모든 과정을 상시 모니터링할 수 있는 체계가 마련됐다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-16T00:05:01.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71814",
+      "collectedAt": "2026-12-15T15:46:10.227Z",
+      "bodySnippet": "한국석유관리원(이사장 최춘식)이 중동전쟁을 거치면서 확인된 석유정보 통합관리와 비상 대응체계 상시 가동 필요성에 따라 석유통합관제센터를 구축하고 15일 개소식을 개최했다. 앞서 석유관리원은 정부 지원을 받아 석유제품 수급 모든 과정을 모니터링할 수 있는 AX 기반 석유통합관제시스템을 구축한 바 있다."
+    }
+  ]
+}

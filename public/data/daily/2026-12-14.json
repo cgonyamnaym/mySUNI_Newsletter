@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:39:41.412Z",
-  "articleCount": 106,
+  "generatedAt": "2026-12-15T15:53:06.640Z",
+  "articleCount": 129,
   "articles": [
     {
       "id": "33b35360-4b54-425a-b1d0-65f6413c1c14",
@@ -2055,6 +2055,451 @@
       "originalUrl": "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10025045",
       "collectedAt": "2026-12-14T09:38:41.389Z",
       "bodySnippet": "보도자료 한국에너지공단, 2026년 산업계 에너지 절감 및 효율 향상 성과 한자리에... 성과공유회 개최 작성일 :2026-12-14 한국에너지공단, 2026년 산업계 에너지 절감 및 효율 향상 성과 한자리에... 성과공유회 개최 - 자발적 에너지효율 목표제 우수사업장 인증서 수여식 및 에너지절약기술 정보협력사업(ESP) 우수사례 포상 - 한국에너지공단(이사장 최재관 이하 ‘공단’)은 11일(금) 서울 프레지던트 호텔에서2026년 ‘자발적 에너지효율 목표제*’및 ‘에너지 절약기술 정보협력사업**’(ESP) 성과공유회를 개최했다. * 자발적 에너지효율 목표제 :산업 부문 에너지다소비사업장(에너지사용량 2,000toe 이상/연) 대상에너지원단위 개선 목표제를 도입, 에너지 효율향상 투자를 촉진하는 제도(‘26년 337개소 참여) ** 에너지 절약기술 정보협력사업(ESP, Energy Saving through Partnership) : 에너지다소비사업장대상 업종 간 협의체를 구성, 에너지 절감 기술 등을 공유하는 프로그램(8개 업종, 240개 회원사) 이번 행사는 한 해 동안 에너지 효율 향상에 기여한 ’자발적 에너지효율 목표제‘ 우수 사업장과 ’에너지 절약기술 정보협력사업‘ 우수 회원사의 성과를 격려하고, 산업 현장의 에너지 절감 및 효율 향상 우수사례를 공유하기 위해 마련됐다. 이날 성과공유회에는 ’자발적 에너지효율 목표제‘ 및 ’에너지 절약기술 정보협력사업‘ 각 회원사의 에너지 담당자들이 참여한 가운데 ▲사업 성과 공유 ▲우수 사업장, 우수 회원 포상 ▲우수 사례 발표 등이 진행되었다. 먼저, ’자발적 에너지효율 목표제‘ 분야 포상에서는 지난해 효율 개선 활동이우수했던 ㈜삼양패키징 광혜원공장 등 8개 사업장이 우수 사업장 인증서를 받았다. 이어, ’에너지 절약기술 정보협력사업‘ 분야 포상에는 에너지 절감 기술 확산에 기여한 ㈜대호특수강 충주공장 이성은 차장 등개인 8명과 한국서부발전(주) 태안발전본부 등 단체 9개 회원사가 우수 회원 및 우수 사례로 선정되었다. 특히, 이날 행사에서는 ㈜삼양패키징 광혜원공장, ㈜대호특수강 충주공장 및 한국서부발전㈜ 태안발전본부 등 3개 회원사가 에너지 절감 우수사례 발표를 통해 산업 현장의 에너지 혁신 성과를 공유했다. 공단 김회철 에너지효율본부 이사는 “에너지 효율 정책이 산업 현장의 실천과 긴밀하게 연결되어 실질적인 절감 성과로 이어지는 것이 무엇보다 중요하다”며, “공단은 앞으로도 에너지 효율 향상 정책과 기술 등을 적극 공유하고 다양한 지원사업을 통해 기업들의 실질적인 투자가 이행될 수 있도록 노력하겠다”라고 전했다. URL 복사하기 첨부파일 파일 아이콘[보도자료]한국에너지공단2026년산업계에너지절감및효율향상성과한자리에...성과공유회개최(최종).hwpx 파일 아이콘사진1.jpeg 파일 아이콘사진2.jpeg 파일 아이콘사진3.jpeg 이전글 한국에너지공단, 민간 안전진단기관 역량 강화 위한 기술 교류·소통의 장(場) 열어 다음글 한국에너지공단, 미활용열 정보를 한 곳에서.. 열에너지 종합관리시스템(TEMS) 오픈 목록으로"
+    },
+    {
+      "id": "337fcc7f-7631-4c8c-a1c6-665046c23a04",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "미 상무부, 배터리 수입에 대한 무역확장법 제232조 국가안보 조사 관련 의견 수렴 개시",
+      "titleOriginal": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
+      "summary": "미국 상무부가 한 달 이상 진행해온 배터리 수입에 대한 국가안보 조사와 관련하여 일반 대중의 의견 수렴을 시작했습니다. 이번 조사는 무역확장법 제232조에 근거하여 배터리 수입이 국가 안보에 미치는 영향을 평가하기 위한 목적입니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T12:00:12.000Z",
+      "originalUrl": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
+      "collectedAt": "2026-12-15T15:19:44.847Z",
+      "bodySnippet": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment."
+    },
+    {
+      "id": "23513b5b-bc78-4f56-a9fe-9f0e6d2427bb",
+      "source": "Energy Storage News",
+      "sourceId": "energy-storage",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "인도의 파이 케인 에너지, 배터리 저장 장치를 위한 더 안전한 솔루션으로 반고체 LFP 셀 제시",
+      "titleOriginal": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+      "summary": "파이 케인 에너지가 인도 에너지 저장 장치(BESS) 시장의 미래를 이끌어갈 안전한 대안으로 반고체 LFP 배터리를 제시했습니다. CEO 카필 케인은 반고체 LFP 셀이 기존 배터리 기술에 비해 향상된 안전성을 제공한다고 강조했습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T11:51:06.000Z",
+      "originalUrl": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+      "collectedAt": "2026-12-15T15:19:49.341Z",
+      "bodySnippet": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future."
+    },
+    {
+      "id": "f385a5d6-5cf7-48cf-9a56-36058f152863",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "Sif, 재정적 불확실성 속에서 7,000만 유로 규모 자금 조달 성공",
+      "titleOriginal": "Sif secures €70m in funding amid financial uncertainty",
+      "summary": "해상풍력 기초구조물 제조업체인 Sif가 재정적 불확실성을 겪고 있는 가운데 7,000만 유로의 자금 조달을 확보했습니다. 이번 자금은 회사의 재무 안정성을 높이고 관련 사업을 지속하는 데 기여할 것으로 보입니다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-14T12:07:34.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977619/sif-secures-%E2%82%AC70m-funding-amid-financial-uncertainty",
+      "collectedAt": "2026-12-15T15:21:54.409Z",
+      "bodySnippet": "Sif secures €70m in funding amid financial uncertainty"
+    },
+    {
+      "id": "7c5ccd9c-e353-4caa-9d09-237de7325aba",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "미 펜타곤, 100여 곳 이상의 미국 풍력 발전소 사업 허용",
+      "titleOriginal": "Pentagon makes way for more than 100 US wind farms to advance",
+      "summary": "미국 국방부(펜타곤)가 국가 안보 문제로 중단되었던 100여 곳 이상의 육상 풍력 발전소 건설 사업을 최종 승인했습니다. 이번 조치로 그동안 답보 상태에 있던 다수의 재생에너지 발전 프로젝트가 다시 추진될 수 있는 기반이 마련되었습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T10:57:41.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977610/pentagon-makes-100-us-wind-farms-advance",
+      "collectedAt": "2026-12-15T15:22:00.816Z",
+      "bodySnippet": "The Pentagon has now cleared the way for more than 100 onshore wind farms to proceed after they were stalled on national security grounds, new court filings show.\r\n"
+    },
+    {
+      "id": "8ac13259-95ee-47e7-ae5e-7b98fcb2c6dc",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "EU 최고 법원, 재생에너지 강제 출력 제한 시 보상해야 한다고 판결",
+      "titleOriginal": "Top EU court rules renewables must be compensated for forced output cuts",
+      "summary": "유럽연합 사법재판소(CJEU)는 풍력 발전 등 재생에너지 프로젝트가 시장 요인이 아닌 이유로 그리드 운영자에 의해 출력을 줄이도록 지시받을 경우 보상을 받을 자격이 있다고 판결했습니다. 이번 판결은 재생에너지 사업자들의 권익을 보호하고 전력망 운영에 대한 새로운 규제 기준을 제시합니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T10:32:00.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977602/top-eu-court-rules-renewables-compensated-forced-output-cuts",
+      "collectedAt": "2026-12-15T15:22:04.041Z",
+      "bodySnippet": "The Court of Justice of the European Union (CJEU) has ruled that wind farms and other renewables projects are entitled to compensation when grid operators order them to reduce output for reasons not related to the market."
+    },
+    {
+      "id": "12e68387-10a0-493a-9810-a5e23ec18b74",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "중국 2GW 풍력 발전 단지서 노동자 압사 사고 발생",
+      "titleOriginal": "Worker crushed to death at 2GW Chinese wind farm",
+      "summary": "중국 칭하이성 북동부의 2GW 하이시 풍력 발전 클러스터 건설 현장에서 노동자가 사망하는 사고가 발생했습니다. 공식 조사 결과 양중 작업, 도급업체 관리, 사고 보고 과정에서 심각한 과실이 있었던 것으로 드러났습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T09:36:22.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977577/worker-crushed-death-2gw-chinese-wind-farm",
+      "collectedAt": "2026-12-15T15:22:17.763Z",
+      "bodySnippet": "A worker was killed during construction of the 2GW Haixi wind power cluster in the province of Qinghai, north-east China, with an official investigation identifying serious failures in lifting operations, contractor management and accident reporting."
+    },
+    {
+      "id": "d1a8a512-8d4f-4169-b390-699b8ec8ee7c",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "플릿 누클리어, 2032년 실증 유닛 배치 추진",
+      "titleOriginal": "Fleet Nuclear eyes 2032 deployment of demonstration unit",
+      "summary": "미국의 플릿 누클리어가 조선소에서 대규모 그리드급 부유식 원자력 발전소를 건조하기 위해 한국의 한화오션과 전략적 프레임워크 협약을 체결했습니다. 양사는 2032년까지 첫 번째 실증 플랜트를 배치하는 것을 목표로 하고 있습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T12:23:59.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
+      "collectedAt": "2026-12-15T15:22:45.588Z",
+      "bodySnippet": "Fleet Nuclear, which plans to build complete grid-scale floating nuclear power plants in shipyards, has signed a strategic framework agreement with South Korean shipbuilder Hanwha Ocean to build the USA-based company&#39;s first demonstration plant.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "187f15f2-4769-4208-bf4b-08f43a0c77c9",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "중국 산아오 원전 2호기, 전력망에 연계",
+      "titleOriginal": "Second reactor at China's San'ao plant connected to grid",
+      "summary": "중국광핵집단(CGN)은 산아오 원자력발전소 2호기가 첫 콘크리트 타설 후 5년도 되지 않아 전력망에 최초로 전기를 공급하기 시작했다고 발표했습니다. 이번 성과는 중국의 원자력 발전 인프라 확충과 전력 공급 능력을 보여주는 중요한 이정표입니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T14:47:09.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+      "collectedAt": "2026-12-15T15:22:57.847Z",
+      "bodySnippet": "Unit 2 of the San&#39;ao nuclear power plant has begun supplying electricity to the grid for the first time, China General Nuclear announced. The landmark moment came less than five years after first concrete was poured.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "9df6c857-1c90-4ef6-bae2-7d8bf666fca3",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "텍사스주, 3억 4,500만 달러 규모의 원자력지금 수혜자 발표",
+      "titleOriginal": "Texas announces recipients of USD345 million nuclear funding",
+      "summary": "텍사스 첨단 원자력 개발 기금의 첫 번째 공모에서 블루 에너지, 다우 케미칼, 페르미 아메리카 등 3개 프로젝트가 총 3억 4,500만 달러 중 최대 2억 7,600만 달러의 보조금을 배정받았습니다. 이번 자금 지원은 텍사스주의 첨단 원자력 기술 및 관련 인프라 개발을 촉진하기 위해 이루어졌습니다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T13:20:02.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/texas-announces-recipients-of-usd345-million-nuclear-funding",
+      "collectedAt": "2026-12-15T15:23:02.719Z",
+      "bodySnippet": "Blue Energy&#39;s gas-to-nuclear project, Dow Chemical&#39;s Long Mott Generating Station and Fermi America&#39;s Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 million of grants in the first round of awards from the Texas Advanced Nuclear Development Fund.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "76f4e6fa-08a9-4b9d-95e6-e4853dbbf39e",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "벨기에 정부 붕괴로 핵 협상 여전히 미류어져",
+      "titleOriginal": "Nuclear agreement still pending as Belgian government collapses",
+      "summary": "바르트 더 베버 벨기에 총리의 사임으로 인해 7기의 원자력 발전소 인수를 위한 국가적 논의가 중단되었습니다. 이번 정치적 위기로 인해 벨기에의 향후 에너지 정책과 원전 관련 결정들이 불투명한 상태로 남게 되었습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T15:37:35.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
+      "collectedAt": "2026-12-15T15:23:05.183Z",
+      "bodySnippet": "Discussions on the potential state acquisition of Belgium&#39;s seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "92b14b33-2fe0-45ce-bab3-795596b33081",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "전력 단체들, 미 에너지부에 외국산 전력망 부품에 대한 '포괄적 규제' 자제 촉구",
+      "titleOriginal": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
+      "summary": "재생에너지 및 석유·가스 협회 등으로 구성된 연합체는 미 연방정부가 새로운 규제를 도입할 때 충분한 유예 기간을 두어야 한다고 촉구했습니다. 이들은 외국산 전력망 부품에 대한 일괄적인 제한이 공급망에 미칠 영향을 우려하고 있습니다.",
+      "topics": [
+        "전력 인프라",
+        "에너지원"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-14T14:31:22.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
+      "collectedAt": "2026-12-15T15:25:49.640Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/IjWH1ugeyzzbCXpo-e1X2iX0oYg-sk3qT7OxotGqwRU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90cmFuc21pc3Npb25fd29ya2Vyc18uanBn.webp\"/></div></figure><p>A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include &ldquo;sufficient transition periods&rdquo; in any new restrictions.</p>"
+    },
+    {
+      "id": "34d32048-1b1a-4537-859c-79c33f52e830",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "미국 남동부 유틸리티 기업들, 이익 극대화를 위해 지역 송전망 계획 방해: 연방에너지규제위원회 제소",
+      "titleOriginal": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+      "summary": "미국 남동부 지역의 유틸리티 기업들이 자체적인 지역 송전망 건설에만 집중하며 통합적인 광역 송전망 프로젝트를 의도적으로 저해하고 있다는 내용의 고충 사항이 연방에너지규제위원회(FERC)에 접수되었습니다. 해당 불만은 이러한 독점적 행태가 기업의 수익을 높이기 위한 목적이며, 결과적으로 단 하나의 광역 송전 프로젝트도 시행되지 못하게 만들었다고 지적하고 있습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T13:28:42.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
+      "collectedAt": "2026-12-15T15:25:51.280Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/oD-cdCq2a0OeRRbk3JtkeP2NqgG33Vtsr4erQUTwN1M/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUxNDkzMzc4LmpwZw==.webp\"/></div></figure><p>The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.</p>"
+    },
+    {
+      "id": "99804fc8-3e13-499c-b9e3-f71e23af5328",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "PJM의 용량 경매가 전력 시장에 대해 시사하는 점: COO 스튜 브레슬러",
+      "titleOriginal": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
+      "summary": "PJM은 최근 두 차례의 용량 경매에서 신뢰도 기준을 충족하는 데 필요한 용량을 확보하지 못했으며, 향후 경매에서도 이러한 상황이 재발할 가능성에 대비해야 한다고 스튜 브레슬러 COO가 전했습니다. 본문에서는 전력 시장의 수급 불균형과 자원 부족 문제에 대한 우려를 제기하고 있습니다.",
+      "topics": [
+        "운영 최적화",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-14T13:03:35.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
+      "collectedAt": "2026-12-15T15:26:24.779Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/PkuMMQ54LMwt-kpjc985I1DRmrno3YIc5D2o4StAfKc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTgxMzExNjUyLmpwZw==.webp\"/></div></figure><p>PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.</p>"
+    },
+    {
+      "id": "7715a3b6-e493-4c1b-bb95-11206f2996d8",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "유틸리티 기업이 향후 1년간 균형을 유지해야 할 과제",
+      "titleOriginal": "What utilities must balance in the year ahead",
+      "summary": "본문은 2027년 에너지 및 유틸리티 산업을 형성할 주요 트렌드들을 다루고 있습니다. 전력 회사들이 다가오는 한 해 동안 효율성과 안정성을 확보하기 위해 조율해야 할 핵심 과제들을 전망합니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "originalUrl": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "collectedAt": "2026-12-15T15:26:36.164Z",
+      "bodySnippet": "<p>The trends shaping Energy &amp; Utilities in 2027.</p>"
+    },
+    {
+      "id": "759ed10a-d796-45f8-9cdf-6b1372178055",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "전력 수요가 인프라를 앞서고 있다: 발전 신뢰성에 미치는 의미는?",
+      "titleOriginal": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+      "summary": "본문은 전력 수요가 인프라 확충 속도를 추월하는 상황에서 발전사의 복구 시간이 리스크 평가의 핵심 지표가 되고 있음을 시사합니다. 전력 수요 증가에 따른 발전 신뢰성과 인프라의 중요성을 다루고 있습니다.",
+      "topics": [
+        "정책·규제"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "originalUrl": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+      "collectedAt": "2026-12-15T15:26:48.105Z",
+      "bodySnippet": "<p>For power generators, recovery time is a measure of risk.</p>"
+    },
+    {
+      "id": "775437dc-7bb9-4aa5-bb4c-317f4146b0f6",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "에기평-전북대, 지역 에너지산업 육성 나선다",
+      "titleOriginal": null,
+      "summary": "한국에너지기술평가원과 전북대학교가 14일 지역 에너지산업 육성 및 기술혁신을 위한 업무협약을 체결했다. 양 기관은 에기평의 기후에너지기술 기획 전문성과 전북대의 연구 역량을 연계하여 지역 산업 수요에 기반한 에너지산업 발전전략 수립과 기술혁신 및 신규 사업 발굴에 협력하기로 했다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-14T18:34:59.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376060",
+      "collectedAt": "2026-12-15T15:33:29.356Z",
+      "bodySnippet": "한국에너지기술평가원(원장 이승재)은 14일 전북대학교 대학본부에서 전북대학교(총장 양오봉)와 ‘지역 에너지산업 육성 및 기술혁신을 위한 업무협약’을 체결했다.이번 업무협약은 에기평의 기후에너지기술 기획 전문성과 전북대가 보유한 연구·교육 및 지역 정책연구 역량을 연계해 지역 산업 수요에 기반한 에너지산업 발전전략을 마련하고, 기술혁신과 신규 사업 발굴을 위한 협력체계를 구축하기 위해 추진됐다.주요 협약 내용은 ▲지역 에너지산업 육성을 위한 정책연구 및 발전전략 수립 ▲지역 에너지기업 기술혁신 및 사업화 지원을 위한 전문가 연계 ▲에"
+    },
+    {
+      "id": "fb07070c-abeb-4d7c-9d11-4576460e0abe",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "(KECA 네트워크) 대전시회, ‘2026년도 제4차 운영위원회 회의’ 개최",
+      "titleOriginal": null,
+      "summary": "한국전기공사협회 대전광역시회는 12명의 운영위원이 참석한 가운데 '2026년도 제4차 운영위원회 회의'를 개최했다. 이번 회의에서는 2026년도 주요 사업 실적을 점검하고 2026년도 자체사업비 예산전용 승인의 건을 원안 의결했다.",
+      "topics": [
+        "정책·규제"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-14T18:30:28.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376058",
+      "collectedAt": "2026-12-15T15:33:36.526Z",
+      "bodySnippet": "한국전기공사협회 대전광역시회(회장 이상우)는 지난 4일 시회 3층 회의실에서 이상우 회장을 비롯한 운영위원 12명 모두 참석한 가운데 ‘2026년도 제4차 운영위원회 회의’를 개최했다고 14일 밝혔다.이날 회의는 2026년도 한 해 동안 추진해 온 주요 사업 실적을 점검하고, 연말연시 시회 운영 현안과 내년 사업 계획을 심도 있게 논의하기 위해 마련됐다. 주요 부의안건으로는 2026년도 자체사업비 예산전용 승인의 건이 상정돼 원안대로 의결됐다.또 위원들은 최근 건설경기 침체와 자재비 상승 등으로 어려움을 겪고 있는 지역 회원사들의"
+    },
+    {
+      "id": "afa750af-c0ff-4c43-b493-6ba0f81c937e",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "트리나솔라, Kiwa PVEL 신뢰성 평가 8개 전 부문 ‘최우수’",
+      "titleOriginal": null,
+      "summary": "트리나솔라의 '버텍스 N TOPCon' 태양광 모듈 시리즈가 글로벌 독립 시험기관 Kiwa PVEL의 '2026년 11월 태양광 모듈 신뢰성 스코어카드'에서 전 세계 제조사 중 유일하게 8개 전 시험 부문 최우수 등급을 획득했다. 이번 평가를 통해 동일 자재 구성을 유지하면서도 뛰어난 신뢰성을 입증하며 국내 고효율·고신뢰성 태양광 시장 공략을 한층 강화할 예정이다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T18:30:16.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376059",
+      "collectedAt": "2026-12-15T15:33:37.244Z",
+      "bodySnippet": "트리나솔라가 동일한 자재 구성(BOM)으로 글로벌 태양광 모듈 신뢰성 평가 8개 전 부문에서 최우수 등급을 획득하며 국내 고효율·고신뢰성 시장 공략을 강화한다.트리나솔라는 독립 시험기관 Kiwa PVEL이 지난달 공개한 ‘2026년 11월 태양광 모듈 신뢰성 스코어카드’에서 ‘버텍스 N(Vertex N) TOPCon’ 시리즈가 전 세계 제조사 중 유일하게 동일 BOM으로 8개 전 시험 부문 최우수 등급(Top Performer)을 받았다고 밝혔다.Kiwa PVEL은 지난 5월 스코어카드를 처음 발표한 데 이어 11월 업데이트를 공개"
+    },
+    {
+      "id": "f4452a47-6080-4401-a501-5e48848906db",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "메가솔라이엔지, ‘대한민국 환경·자원·에너지 대상’ 금상 수상",
+      "titleOriginal": null,
+      "summary": "태양광 전문기업 메가솔라이엔지가 제18회 대한민국 환경·자원·에너지 대상에서 금상을 수상했다. 회사는 친환경 에너지 보급 확대와 산업 생태계 조성에 기여한 공로를 인정받았다.",
+      "topics": [
+        "에너지원",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T18:28:07.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376057",
+      "collectedAt": "2026-12-15T15:33:44.026Z",
+      "bodySnippet": "태양광 전문기업 메가솔라이엔지가 친환경 에너지 보급과 산업 생태계 조성에 기여한 공로를 인정받아 ‘대한민국 환경·자원·에너지 대상’ 금상을 받았다.메가솔라이엔지는 지난 3일 서울올림픽파크텔에서 열린 ‘제18회 2026 대한민국 환경·자원·에너지 대상’에서 금상을 수상했다고 밝혔다.이번 수상으로 태양광을 통한 친환경 에너지 보급 확대 성과를 인정받았다는 설명이다.올해로 18회를 맞은 이 행사는 환경·자원·에너지 분야에 대한 관심을 높이고 관련 산업과 학계 발전을 촉진하기 위해 마련됐으며, 각 분야에서 공헌한 기업과 개인을 발굴해 포상"
+    },
+    {
+      "id": "1479bb8e-504c-49a6-aeba-46ea8057dd5b",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "11차 전기본대로 발전소 지어도…2038년 온실가스 목표치 43% 웃돈다",
+      "titleOriginal": null,
+      "summary": "제11차 전력수급기본계획대로 발전소를 짓고 화석연료 발전에 제약을 두지 않을 경우, 2038년 전력부문 온실가스 배출량이 목표치를 43% 초과할 것이라는 분석이 나왔다. 노후 석탄발전을 재생에너지로 대체해도 남은 석탄발전의 가동 증가로 감축 효과가 4%에 그치는 것으로 나타나, 향후 전기본 수립 시 수요 관리와 종합적 에너지원 검토의 필요성이 제기됐다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T17:45:41.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376055",
+      "collectedAt": "2026-12-15T15:34:00.170Z",
+      "bodySnippet": "정부가 제11차 전력수급기본계획(이하 전기본)에 따라 발전소를 짓더라도 석탄·가스발전 가동에 별다른 제약을 두지 않으면 2038년 전력부문 온실가스 배출량이 목표치를 43% 웃돌 것이란 분석이 나왔다.노후 석탄발전을 액화천연가스(LNG) 대신 재생에너지로 대체하더라도 남은 석탄발전소가 발전량을 늘리면서 온실가스 감축 효과는 4%에 그치는 것으로 나타났다.14일 서울 여의도 국회의원회관에서 서왕진 의원과 그린피스, 화석연료를넘어서 공동 주최로 열린 ‘기후위기 시대, 탈탄소 전력계획의 조건-제12차 전력수급기본계획 대안 시나리오와 정책 과제’ 토론회에선 정부가 수립 중인 12차 전기본의 방향을 놓고 이 같은 분석이 제시됐다.서 의원은 “전력수급기본계획이 전망된 전력수요에 맞춰 발전설비를 확충하는 데 그쳐서는 안 된다”며 “효율 개선과 수요관리를 통해 줄일 수 있는 수요는 얼마나 되는지, 신규 수요를 어느 지역에서 어떤 에너지원으로 충당할 것인지에 대한 종합적인 검토가 선행돼야 한다”고 강조했다.이날 발제를 맡은 김자현 플랜잇(PLANIT) 에너지전환팀장은 자체 전력계통 모형 ‘라그나로크’를 활용해 2024년부터 2038년까지 전력수급과 온실가스 배출량을 시간대별"
+    },
+    {
+      "id": "414bab50-3217-4589-b633-ca2427b5a21e",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전기에너지 효율향상 경진대회…제일윈텍·안산문화재단 대상",
+      "titleOriginal": null,
+      "summary": "산업단지 입주기업과 문화예술기관 등 115곳이 참여한 2026년도 전기에너지 효율 향상 경진대회 시상식이 개최되었습니다. 이들을 통해 2만 가구가 한 달간 사용할 수 있는 전기를 절감하는 성과를 거두어 제일윈텍과 안산문화재단이 대상을 수상했습니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-14T20:17:00.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71793",
+      "collectedAt": "2026-12-15T15:49:29.878Z",
+      "bodySnippet": "산업단지 입주기업과 문화예술기관 등 115곳이 2만 가구가 한달간 사용할 수 있는 전기를 절감했습니다. 지난 11일 전기산업연합회는 2026년도 전기에너지 효율 향상 경진대회 시상식을 개최했습니다."
+    },
+    {
+      "id": "1bd11e11-a3d4-4513-ae27-00eadd18a303",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "산업·문화계 115개 기관 참여…전력 6.3GWh 절감",
+      "titleOriginal": null,
+      "summary": "대한전기산업연합회 등 주요 기관이 공동 주최한 '2026년도 전기에너지 효율 향상 경진대회' 시상식이 개최되었다. 산업 및 문화예술 분야 115개 기관이 참여하여 지난 7월부터 10월까지 총 6.3GWh의 전력 사용량을 절감하는 성과를 거두었다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-14T19:33:40.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71792",
+      "collectedAt": "2026-12-15T15:49:38.799Z",
+      "bodySnippet": "대한전기산업연합회(회장 김동철)가 한국전력공사·한국산업단지공단·한국문화예술회관연합회 등과 공동으로 지난 11일 호텔리베라청담(서울 강남구 소재)에서 2026년도 전기에너지 효율 향상 경진대회 시상식을 개최했다. 산업부문과 문화예술부문으로 나눠 진행된 이번 경진대회에 모두 115개 기관이 참여했으며, 이들은 지난 7월부터 10월까지 직전"
+    },
+    {
+      "id": "680f4489-0ca9-4dc1-ba31-b2514950350e",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "급변하는 에너지산업 환경…전기설비 기술기준 71건 제·개정 추진",
+      "titleOriginal": null,
+      "summary": "전기산업연합회는 직류배전과 영농형 태양광 등 에너지산업 환경 변화에 대응하고 전기설비 안전성을 높이기 위해 전기설비기술기준 및 KEC 제·개정안 71건을 심의했다. 저압직류설비 적용범위 명확화, 전력변환장치 시설기준 신설, 영농형 태양광 시설기준 마련 등이 포함됐다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-14T19:19:43.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71791",
+      "collectedAt": "2026-12-15T15:50:05.191Z",
+      "bodySnippet": "【에너지타임즈】 직류배전과 영농형 태양광 등 에너지산업 환경변화에 대응하고 전기설비 안전성을 높이기 위한 전기설비기술기준과 KEC가 제·개정됩니다.14일 전기산업연합회는 전기기술기준위원회를 열고 전기설비기술기준 개정안 4개 조항과 KEC 제개정안 67개 조항 등 모두 71건을 심의했습니다.먼저 수용가용 직류배전 개발과 실증 확대에 대응해 저압직류설비 적용범위를 명확히 하고 전력변환장치 시설기준을 신설하는 등 안전기준이 구체화됩니다.재생에너지 분야에선 영농활동에 따른 전기설비와 배선 손상을 방지하기 위한 영농형 태양광 시설기준이 마련"
     }
   ]
 }
