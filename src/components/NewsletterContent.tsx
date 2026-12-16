@@ -58,10 +58,12 @@ interface Props {
   responsive?: boolean
   /** 공개 링크 헤더에 표시할 제목. 비어 있으면 발행 기간 기반 기본 제목을 사용 */
   displayTitle?: string
+  /** 구독 신청 섹션 표시 여부. 기본값 true */
+  showSubscribe?: boolean
 }
 
 const NewsletterContent = forwardRef<HTMLDivElement, Props>(
-  ({ articles, dateLabel, onRetrySummary, responsive, displayTitle }, ref) => {
+  ({ articles, dateLabel, onRetrySummary, responsive, displayTitle, showSubscribe = true }, ref) => {
     // primaryTopic 우선, 없으면 첫 번째 topic, 없으면 uncategorized
     const groupMap = new Map<TopicId, Article[]>()
     const unclassified: Article[] = []
@@ -292,18 +294,20 @@ const NewsletterContent = forwardRef<HTMLDivElement, Props>(
         </div>
 
         {/* ── SUBSCRIBE ── */}
-        <div className={rc(styles.subscribeWrap)} style={{ background: '#F0F2F5' }}>
-          <div className={`${rc(styles.container)} ${styles.subscribeInner}`}>
-            <div style={{ fontSize: '20px', fontWeight: 800, color: '#111827', marginBottom: '10px' }}>
-              무료 구독 신청
+        {showSubscribe && (
+          <div className={rc(styles.subscribeWrap)} style={{ background: '#F0F2F5' }}>
+            <div className={`${rc(styles.container)} ${styles.subscribeInner}`}>
+              <div style={{ fontSize: '20px', fontWeight: 800, color: '#111827', marginBottom: '10px' }}>
+                무료 구독 신청
+              </div>
+              <p style={{ fontSize: '14px', color: '#6B7280', lineHeight: 1.8, margin: '0 0 20px 0' }}>
+                대시보드에서는 더 많은 기사를 직접 선택하고, 뉴스레터를 생성할 수 있어요.<br />
+                아래 이메일 주소를 입력해주시면, 대시보드 권한 부여해드려요.
+              </p>
+              <SubscribeForm />
             </div>
-            <p style={{ fontSize: '14px', color: '#6B7280', lineHeight: 1.8, margin: '0 0 20px 0' }}>
-              대시보드에서는 더 많은 기사를 직접 선택하고, 뉴스레터를 생성할 수 있어요.<br />
-              아래 이메일 주소를 입력해주시면, 대시보드 권한 부여해드려요.
-            </p>
-            <SubscribeForm />
           </div>
-        </div>
+        )}
 
         {/* ── FOOTER ── */}
         <div className={rc(styles.footer)} style={{ background: '#0A1628', textAlign: 'center' }}>

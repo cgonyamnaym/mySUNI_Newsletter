@@ -53,6 +53,7 @@ export default async function PublicNewsletterPage({ params }: Props) {
           dateLabel={dateLabel}
           displayTitle={newsletter.displayTitle}
           responsive
+          showSubscribe={false}
         />
       </main>
     </div>
