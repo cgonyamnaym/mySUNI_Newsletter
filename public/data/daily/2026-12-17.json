@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-18T00:33:28.646Z",
-  "articleCount": 135,
+  "generatedAt": "2026-12-19T00:24:24.771Z",
+  "articleCount": 138,
   "articles": [
     {
       "id": "da3b9823-bc4d-4eec-b953-bf3bd8b34f46",
@@ -2636,6 +2636,65 @@
       "originalUrl": "https://www.ekn.kr/web/view.php?key=20261217027483633",
       "collectedAt": "2026-12-18T00:32:46.560Z",
       "bodySnippet": "546MW 규모 재생에너지 공급 기념식 개최\n공공데이터 품질인증 최우수 등급·행안부 장관상 수상\n사회연대경제 활성화 및 청년 창업 지원 ▲안성규 한국중부발전 기술안전본부장(오른쪽)과 김민우 롯데케미칼 경영지원본부장이 지난 16일 'Green Energy 상생협력 기념식'을 마친 뒤 기념촬영하고 있다. 사진= 한국중부발전 한국중부발전이 롯데케미칼과 재생에너지 공급 협력 관계를 강화하는 한편 공공데이터 품질 향상과 지역사회 상생에 힘쓰고 있다. 중부발전은 지난 16일 서울 롯데월드타워에서 롯데케미칼과 'Green Energy 상생협력 기념식'을 개최했다. 양사는 지난해 5월 재생에너지 개발 및 공급 사업을 위한 업무협약을 체결한 이후 국내 최대 규모인 546메가와트(MW)의 재생에너지 공급 체계를 구축했다. 중부발전은 전력 확보부터 공급, 계약 관리까지 담당하며 롯데케미칼의 RE100(사용전력의 100%를 재생에너지로 조달) 이행과 온실가스 배출 저감을 지원한다. 중부발전은 지난 15일 행정안전부 주관 '2026년 공공데이터 품질인증'에서 최우수 등급을 획득했다. 공공데이터 품질관리 수준진단·평가에서도 우수기관으로 선정돼 행정안전부 장관상을 수상했다. 전사적 데이터 관리체계를 확립하고 데이터베이스 표준화와 정확성 등에서 높은 평가를 받았다. 앞서 지난 14일에는 충남 천안에서 사회연대경제 활성화를 위한 '2026 KOMIPO 소셜 그라운드 성과한마당'을 개최했다. 중부발전은 올해 자립준비청년의 경제적 자립을 위한 협동조합 설립과 보령 '청년38국수 충남점' 조성을 지원했다. 충남 홍성군 광천문화시장의 빈 점포를 창업 실험공간으로 조성해 청년 창업 성과도 거뒀다. <"
+    },
+    {
+      "id": "f0be8744-6c64-461a-971a-8a19ccdbd2e6",
+      "source": "WindPower Monthly",
+      "sourceId": "windpower-monthly",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "트럼프 행정부, 풍력 및 태양광 인허가 제한 관련 항소 철회",
+      "titleOriginal": "Trump drops appeal over wind and solar permitting restrictions",
+      "summary": "트럼프 행정부가 연방 및 사유지 내 풍력과 태양광 프로젝트의 인허가 절차를 가로막았던 규제 조치를 법원이 무효화한 판결에 대해 항소를 철회했습니다. 이번 결정으로 해당 신재생 에너지 사업들에 대한 규제 장벽이 완화될 것으로 전망됩니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-17T14:59:17.000Z",
+      "originalUrl": "https://www.windpowermonthly.com/article/1977993/trump-drops-appeal-wind-solar-permitting-restrictions",
+      "collectedAt": "2026-12-19T00:12:07.922Z",
+      "bodySnippet": "The Trump administration is dropping its appeal of a court order striking down its permitting obstacles to wind and solar projects on federal and some private lands."
+    },
+    {
+      "id": "6b0ddea4-496d-4f99-a441-0721665cd0ea",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "어쨌든 원전 공론화 매듭…원전 비중 30~50% 권고",
+      "titleOriginal": null,
+      "summary": "제12차 전력수급기본계획 수립을 위한 원전 공론화가 시민참여단의 2040년 원전 비중 30% 이상 선택과 함께 마무리됐다. 원전 공론화위원회는 2040년 전력수요 전망과 연계해 원전 발전량 비중을 30~50% 수준으로 결정할 것을 정부에 권고했다. 이에 따라 신규 원전 건설 규모의 최종 결정은 정부의 몫으로 남게 되었다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-17T16:54:00.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71834",
+      "collectedAt": "2026-12-19T00:22:21.272Z",
+      "bodySnippet": "제12차 전력수급기본계획 수립을 앞두고 추진된 원전 공론화가 마무리됐다. 시민참여단 10명 중 8명가량이 2040년 적정 원전 발전량 비중으로 30% 이상을 선택한 가운데 원전 공론화위원회는 2040년 전력수요 전망과 연계해 원전 발전량 비중을 결정할 것을 정부에 권고했다. 이로써 구체적인 신규원전 건설 규모를 결정하는 건 결국 정부 몫으로 남게 됐다. 전력수급기본계획을 위한 원전 공론화위원회(위원장 은재호)"
+    },
+    {
+      "id": "f529815a-fed2-4549-89c0-b11e3747c11a",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "2040년 석탄발전 60기 폐지…최대 9기 안보전원 활용",
+      "titleOriginal": null,
+      "summary": "정부는 2040년까지 현재 운영 중인 석탄발전 60기를 3단계에 걸쳐 폐지하고, 전력수급 안정성을 위해 최대 9기를 안보전원으로 활용하기로 했다. 기후에너지환경부는 석탄발전 폐지 지원 임시위원회를 열고 이러한 내용이 담긴 '석탄발전 폐지‧지원 로드맵'을 공개하며 지역경제와 노동자 고용불안 해소 방안도 함께 추진한다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-17T05:25:00.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71837",
+      "collectedAt": "2026-12-19T00:22:25.285Z",
+      "bodySnippet": "정부가 현재 운영 중인 석탄발전 60기를 2040년까지 3단계에 걸쳐 폐지하되 전력수급 불확실성과 전력계통 안정성 등을 고려해 최대 9기를 안보전원으로 활용하기로 했다. 또 석탄발전 폐지에 따른 지역경제 위축과 노동자 고용불안 등을 해소하기 위한 정의로운 전환도 본격적으로 추진한다. 기후에너지환경부(장관 김성환)는 16일 한국중부발전(주) 서울발전본부(서울 마포구 소재)에서 관계부처를 비롯해 지방정부·노동계·발전공기업 등이 참여한 가운데 석탄발전 폐지 지원 임시위원회를 열고 관계부처 합동으로 마련한 석탄발전 폐지‧지원 로드맵을 공개했다."
     }
   ]
 }
