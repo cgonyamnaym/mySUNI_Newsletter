@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:24:24.772Z",
-  "articleCount": 3,
+  "generatedAt": "2026-12-19T23:50:47.395Z",
+  "articleCount": 19,
   "articles": [
     {
       "id": "efb4d640-b999-4c9e-8b1c-5a2650642c0a",
@@ -62,6 +62,314 @@
       "originalUrl": "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10025048",
       "collectedAt": "2026-12-19T00:23:48.621Z",
       "bodySnippet": "보도자료 한국에너지공단, 6,000억 원 규모 ‘RE100 생산적 금융 펀드’신규 조성 작성일 :2026-12-18 한국에너지공단, 6,000억 원 규모 ‘RE100 생산적 금융 펀드’신규 조성 - IBK기업은행 공동투자 재참여, 1차 펀드 대비 2.4배 확대 - 한국에너지공단(이사장 최재관, 이하 ‘공단’)은 국내 재생에너지 산업의 경쟁력 강화와 함께, 우리 기업의 RE100*이행 지원을 위하여 총 6,000억 원의대규모 정책 펀드인 ‘RE100 생산적 금융 펀드’를 새롭게 조성한다고 밝혔다. * RE100 : 기업이 사용전력의 100%를 재생에너지로 사용할 것을 선언하는 자발적 캠페인 이번 펀드는 지난 2023년도 조성 이후 성공적인 투자 운용을 마친 ‘기업 재생에너지 펀드’(1차 펀드)의 후속 펀드로, 종전 대비 2.4배 늘어난 총 6,000억 원 규모로 확대 조성되었다. 특히 IBK기업은행은 1차 펀드에 이어 후속 펀드에도 핵심 파트너로 연이어 참여하며, 공단과 함께 대규모 공동 투자를 이끌었다. 1차 펀드가 민간자금 매칭을 통해 민간 주도의 재생에너지 조달 환경을 조성하는데 주력했다면, 신규 펀드는 국내 기업의 RE100 이행지원과 함께 국내 공급망 경쟁력을 강화하고, 재생에너지 보급 확대에 기여하기 위해 설계되었다. 공단은 이번 펀드 운용을 위하여 공모를 통해 산은인프라자산운용(주)를 전문 운용사로 최종 선정하였다. 투자 기간은 총 3년으로, 재생에너지 보급 확대에 크게 기여 할 수 있는 대규모 태양광·풍력 프로젝트를 비롯하여 전력구매계약(PPA) 및 공공기관 K-RE100 연계 사업에 집중 투자할 계획이다. 공단 최재관 이사장은, “RE100 생산적 금융 펀드는 국내 재생에너지 산업의 경쟁력을 한 단계 높이고 정부의 재생에너지 보급 확대 목표를 달성하는 핵심마중물이 될 것”이라고 강조하며, “앞으로도 국내 재생에너지 시장의 성장을 촉진하고, 우리 기업의 RE100 이행 지원을 통해 국가 경쟁력 향상에 기여할 수 있는 선순환 체계 마련에 이바지하도록 노력하겠다.”고 밝혔다. URL 복사하기 첨부파일 파일 아이콘사진.jpg 파일 아이콘[보도자료]한국에너지공단생산적금융으로진화한6000억원규모RE100펀드신규조성_최종.hwpx 이전글 한국에너지공단-농촌진흥청 영농형 태양광 기술개발·보급 활성화 업무협약 체결 다음글 한국에너지공단, 겨울철 에너지 취약계층 대상 찾아가는 에너지복지로 사각지대 해소 나선다 목록으로"
+    },
+    {
+      "id": "da4a6f35-5cd6-4f81-9051-59fc09ea78d7",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "미국 에너지 저장장치, 3분기 사상 최대 6.7 GW 설치… 2031년까지 231 GW 전망",
+      "titleOriginal": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "summary": "미국은 2026년 3분기 데이터 센터와 유틸리티 규모의 수요에 힘입어 사상 최대인 6.7 GW(16.2 GWh)의 에너지 저장장치를 설치했습니다. 우드 맥킨지(Wood Mackenzie)와 미국청정에너지협회(American Clean Power Association)는 2031년까지 누적 용량이 231 GW(787 GWh)를 초과할 것으로 전망하고 있습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-19T09:30:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
+      "collectedAt": "2026-12-19T23:47:28.313Z",
+      "bodySnippet": "<p>U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/\">U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "6f730236-f349-42b6-b17c-eba9b452d733",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "새로운 지표, 면적 기준 폴 부착형 태양광 성능 평가",
+      "titleOriginal": "New metric assesses pole-mounted solar performance based on footprint",
+      "summary": "연구진이 설치 용량이 아닌 수평 설치 면적당 에너지 수율을 기준으로 폴 부착형 태양광(PV) 시스템을 평가하는 새로운 성능 지표를 개발했습니다. 5가지 구성을 테스트한 결과, 정격 와트당 수율은 가장 낮았지만 수직형 PV 튜브가 이 새로운 지표에서 가장 우수한 성능을 보였습니다.",
+      "topics": [
+        "에너지원",
+        "운영 최적화"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-19T09:28:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
+      "collectedAt": "2026-12-19T23:47:29.388Z",
+      "bodySnippet": "<p>Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/\">New metric assesses pole-mounted solar performance based on footprint</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "4d43f689-f706-4bef-b007-9f42f7f37dc0",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "‘내 자신이 결코 일할 기회를 얻지 못했던 균형 잡히고 포용적인 팀을 반드시 만들겠다’",
+      "titleOriginal": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+      "summary": "영국 바우어 에너지(Bauer Energy)의 코트니 클락(Courtney Clark)이 'Women in Solar+ Europe'을 통해 남성 중심의 에너지 산업에서 겪은 자신의 여정과 회복력, 리더십의 중요성을 공유했다. 그녀는 재생에너지 분야의 기술 및 리더십 직무에서 여성의 역량을 강화하기 위해 성별 다양성과 포용적 교육의 필요성을 역설했다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-19T09:10:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself/",
+      "collectedAt": "2026-12-19T23:47:33.228Z",
+      "bodySnippet": "<p>This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork &#38; Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself/\">&#8216;I&#8217;m determined to build the balanced, inclusive team I never had the chance to work in myself&#8217;</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "bb5705fd-14bb-432d-8093-03a773444157",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "자금 지원 PPA 모델 덕분에 아일랜드에서 6MW 옥상 태양광 발전 개시",
+      "titleOriginal": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+      "summary": "Activ8 Solar Energies의 CEO인 시아란 마론(Ciaran Marron)이 자사의 자금 지원 전력구매계약(PPA) 모델의 작동 방식과 2026년 5월 도입 이후 자금을 지원받은 프로젝트들에 대해 설명했습니다. 이번 모델을 통해 아일랜드에서 6MW 규모의 옥상 태양광 발전 시설이 성공적으로 가동을 시작했습니다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
+      "collectedAt": "2026-12-19T23:47:37.333Z",
+      "bodySnippet": "<p>Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/\">6 MW rooftop PV goes live in Ireland thanks to funded PPA model</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "44f88325-d7a6-406c-b95b-18c694b77387",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "Active Surfaces, 하중 제한 건물을 위한 초경량 태양광 개발에 800만 달러 투자 유치",
+      "titleOriginal": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+      "summary": "MIT 스핀아웃 기업인 Active Surfaces가 기존 태양광 패널을 설치하기에 하중 제한이 있는 건물과 표면에 적용할 수 있는 초경량 태양광 모듈의 양산을 위해 800만 달러를 투자받았다. 이 회사가 개발한 태양광 모듈은 평방피트당 0.3파운드의 무게를 가집니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
+      "collectedAt": "2026-12-19T23:47:41.386Z",
+      "bodySnippet": "<p>MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/\">Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "ad1098e4-155d-4d37-a238-de247c802f91",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "셀로라 에너지, 인도 구자라트에 3억 2,500만 달러 규모의 태양광 제조 투자 계획",
+      "titleOriginal": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+      "summary": "셀로라 에너지는 인도 구자라트 지역에 태양광 셀, 잉곳, 웨이퍼 제조 시설을 위해 3억 2,500만 달러 이상을 투자할 계획이다. 특히 수랏에 위치한 1.2 GW 규모의 TOPCon 태양광 셀 공장은 2027년 말까지 가동될 예정입니다.",
+      "topics": [
+        "시장·가격 동향",
+        "에너지원"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-19T06:30:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
+      "collectedAt": "2026-12-19T23:47:45.337Z",
+      "bodySnippet": "<p>Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/\">Celloraa Energy plans $325 million solar manufacturing investment in India</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "6b4fc132-fde6-4549-98b8-9b2299565cce",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "이탈리아에서 스토리지(저장장치)가 중심 무대에 서다",
+      "titleOriginal": "Storage takes center stage in Italy",
+      "summary": "2026년 10월 14일, 이탈리아의 하루 앞 시장(day-ahead market)에서 일부 지역의 전력 가격이 사상 처음으로 마이너스를 기록했습니다. 재생에너지 보급 속도가 다소 느렸던 이탈리아가 전국 차원에서 마이너스 전력 가격을 경험한 것은 이번이 처음입니다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-19T05:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+      "collectedAt": "2026-12-19T23:47:48.957Z",
+      "bodySnippet": "<p>Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/\">Storage takes center stage in Italy</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "d8ca2556-b215-4a92-96a4-3ff9b480b4b0",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "미래엔서해에너지, 홍성군 배관 손상 사고 비상대응 및 복구 작업 진행",
+      "titleOriginal": null,
+      "summary": "19일 오전 9시경 충남 홍성군 홍성읍 옥암리 인근 하천 보수공사 중 가스 배관 손상 사고가 발생했다. 미래엔서해에너지는 즉시 비상 대응체계를 가동해 현장 안전조치를 실시했으며, 가스 공급 중단 없이 복구 작업을 진행하고 있다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-19T17:15:14.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206355",
+      "collectedAt": "2026-12-19T23:48:51.648Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ] 19일 오전 9시경 충남 홍성군 홍성읍 옥암리 인근에서 하천 보수공사 중에 배관손상이 발생한 것으로 파악되었다.미래엔서해에너지는 즉시 비상 대응체계를 가동하고, 긴급 대응 인력을 현장에 투입해 출입 통제와 안전조치를 실시하고, 추가 피해 방지를 위한 대응에 나섰다.회사는 현재 정확한 사고 경위를 파악하는 한편, 현재까지 별도의 가스 공급 중단 없이 복구 작업을 진행중이며, 인근 주민의 안전 확보와 조속한 정상화를 위해 최선을 다할 방침이다."
+    },
+    {
+      "id": "e1f565f3-d1fb-44cf-8867-17a862973569",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "AI 활용 ESS 구축사업…한전KDN, 호남 이어 강원·영남까지 확대",
+      "titleOriginal": null,
+      "summary": "한전KDN이 기후에너지환경부와 한국에너지공단이 추진하는 2026년도 AI 활용 ESS 구축 지원 사업 2차 공모에서 배전선로 4곳 사업자로 선정되었다. 이에 따라 기존 호남 지역 중심이던 AI 활용 ESS 구축사업 영역을 강원 및 영남 지역까지 확대하게 되었다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-19T12:41:06.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71849",
+      "collectedAt": "2026-12-19T23:49:17.093Z",
+      "bodySnippet": "한전KDN이 AI를 활용한 ESS 구축사업 영역을 호남에서 강원·영남까지 확대한다. 한전KDN(주)(사장 박상형)은 기후에너지환경부·한국에너지공단에서 추진하는 2026년도 AI 활용 ESS 구축 지원 사업 2차 공모에서 배전선로 4곳 사업자로 선정됐다고 지"
+    },
+    {
+      "id": "2de5c895-3704-402e-9628-e9641a8189e7",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "SK이노베이션, 비톨과 SK인천석유화학 공동경영 체제 전환",
+      "titleOriginal": null,
+      "summary": "SK이노베이션이 세계 최대 에너지 트레이딩 기업인 비톨에 SK인천석유화학 지분 50%를 매각하고 공동경영 체제로 전환한다. 이를 통해 원유 조달부터 제품 판매까지 사업 경쟁력을 강화하고 재무구조 개선 효과를 거둘 것으로 기대된다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-19T12:36:25.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71848",
+      "collectedAt": "2026-12-19T23:49:21.071Z",
+      "bodySnippet": "SK이노베이션이 세계 최대 규모 독립 에너지 트레이딩 기업인 비톨(Vitol)에 SK인천석유화학 지분 50%를 매각하고 공동경영에 나선다. 원유 조달부터 석유·화학제품 판매까지 사업 전반의 경쟁력을 강화하는 동시에 재무구조 개선 효과도 거둘 것으로 기대된다. SK이노베이션은 지난 17일 이사회를 열고 비톨과 SK인천석유화학 지분 50%에 대한 주식매매계"
+    },
+    {
+      "id": "adec6f5e-d82f-4e27-b365-2d8b021fded4",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "美 텍사스 가스복합발전…2차 투자금 76억불 집행 의결",
+      "titleOriginal": null,
+      "summary": "재정경제부와 한미전략투자공사는 제9차 한미전략투자 운영위원회를 열어 미국 텍사스 가스복합발전 프로젝트(Project Star)의 2차 투자금 76억 달러 집행안을 심의·의결했다. 이는 한-미 전략투자 1호 프로젝트로 추진되는 사업이다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-19T12:29:56.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71847",
+      "collectedAt": "2026-12-19T23:49:25.022Z",
+      "bodySnippet": "한-미 전략투자 1호 프로젝트인 미국 텍사스 가스복합발전 사업에 76억 달러 규모 2차 투자금 집행이 결정됐다. 재정경제부와 한미전략투자공사는 지난 18일 정부서울청사(서울 종로구 소재)에서 제9차 한미전략투자 운영위원회를 열고 미국 텍사스 가스복합발전 프로젝트(Project Star) 2차 투자금 76억 달러 집행안을 심의·의결했다."
+    },
+    {
+      "id": "7560699f-2f48-4a9e-823c-530fce6d17b8",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "AI 전환 위험 대응…한난 AI감사위원회 출범",
+      "titleOriginal": null,
+      "summary": "한국지역난방공사는 인공지능(AI) 활용 확대에 따른 새로운 위험에 선제적으로 대응하고 감사 전문성을 강화하기 위해 'AI감사위원회'를 구성하고 본격적인 운영에 돌입했다. 이세걸 상임감사위원 주도로 출범한 동 위원회는 AI 전환 과정에서 발생할 수 있는 위험을 파악하고 감사의 독립적인 판단과 검증 기능을 유지하는 역할을 수행한다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-19T10:35:37.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71846",
+      "collectedAt": "2026-12-19T23:49:29.068Z",
+      "bodySnippet": "지역난방공사가 인공지능 활용 확대에 따른 새로운 위험에 대응하고 기술 변화에 맞춰 감사 전문성을 강화한다. 한국지역난방공사(사장 하동근)는 이세걸 상임감사위원 주도로 인공지능 전환 과정에 발생할 수 있는 위험을 선제적으로 파악하고 감사의 독립적인 판단과 검증 기능을 유지하기 위해 AI감사위원회를 구성하고 본격적인 운영에 들어갔다고 지난 18일 밝혔다."
+    },
+    {
+      "id": "7cae05d3-c2c8-4df5-98b4-1dad35f2b975",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한전 고영향 AI 사업자 책무 시범인증 획득",
+      "titleOriginal": null,
+      "summary": "한국전력공사가 발전설비 이상 징후 감지 인공지능 솔루션의 안전성과 신뢰성을 인정받아 공공기관 최초로 '고영향 AI 사업자 책무 기반 시범인증'을 획득했다. 이번 인증은 한전이 발전 분야에서 AI 기술의 안전하고 신뢰성 있는 이행 체계를 갖추었음을 보여준다.",
+      "topics": [
+        "전력 인프라",
+        "운영 최적화"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-19T10:25:53.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71844",
+      "collectedAt": "2026-12-19T23:49:37.050Z",
+      "bodySnippet": "한국전력공사(사장 김동철)가 발전설비 이상 징후를 사전에 감지하는 인공지능 솔루션의 안전성과 신뢰성 확보를 위한 사업자 책무 이행체계를 인정받아 지난 17일 엘타워(서울 서초구 소재)에서 고영향 AI 사업자 책무 기반 시범인증 인증서를 전달받았다. 공공기관 중 이 인증을 획득한 것은 한전이 처음이다."
+    },
+    {
+      "id": "77c73f86-b082-4797-afe6-0dba1c8a7336",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "가스기술공사, AI 전환 기반 새로운 비전 선포",
+      "titleOriginal": null,
+      "summary": "한국가스기술공사는 지난 17일 대전 본사에서 임직원이 참석한 가운데 'AX로 혁신하는 글로벌 에너지 인프라 기술솔루션 전문기업'을 새로운 비전으로 선포했다. 이는 기존의 에너지 인프라 기술역량에 인공지능(AI) 전환을 접목하여 사업 경쟁력을 강화하고 글로벌 기업으로 도약하기 위한 것이다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-19T09:21:19.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71841",
+      "collectedAt": "2026-12-19T23:49:49.057Z",
+      "bodySnippet": "가스기술공사가 그동안 축적한 에너지 인프라 기술역량에 인공지능 전환을 접목해 기존 사업 경쟁력을 강화하고 글로벌 에너지 인프라 기술솔루션 전문기업으로 성장하겠다는 새로운 비전을 제시했다. 한국가스기술공사(사장 임종석)는 지난 17일 본사(대전 유성구 소재)에서 임직원이 참석한 가운데 새로운 비전 선포식을 열고 ‘AX로 혁신하는 글로벌 에너지 인프라 기술솔루션 전문기업’을 새로운 비전으로 선포했다."
+    },
+    {
+      "id": "6ef679fe-f14e-44b0-9281-dc30ac6209d9",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "산업부, 日 경제산업성과 LNG 수급 협력각서 체결",
+      "titleOriginal": null,
+      "summary": "산업통상자원부는 일본 경제산업성과 한-일 LNG 수급 협력각서(MOC)를 체결하고 정부 차원의 에너지 협력을 확대하기로 했다. 이번 회의는 지난 5월 한-일 정상회담 합의사항의 후속 조치로 진행되었다.",
+      "topics": [
+        "정책·규제"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-19T09:16:32.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71840",
+      "collectedAt": "2026-12-19T23:49:53.643Z",
+      "bodySnippet": "한-일 LNG 수급 협력이 정부 차원으로 확대된다. 김정관 산업통상부 장관은 지난 18일 일본 도쿄에서 아카자와 료세이 일본 경제산업성 장관과 올해 세 번째 한-일 산업통상 장관회의를 열고 지난 5월 열린 한-일 정상회담 합의사항에 대한 후속 조치를 점검하는 한편 앞으로 협력 방안을 논의했다."
+    },
+    {
+      "id": "41ccd1fd-a90b-447f-bbe1-1c96a3bac4c3",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한난 국민편익 중심 AI 전환 전략 수립",
+      "titleOriginal": null,
+      "summary": "한국지역난방공사는 국민편익 중심의 인공지능 전환(AX) 전략인 'AXis 한난'을 수립하고 조직 전반으로 AI 활용을 확대하기로 의결했습니다. 이번 전략은 기술 발전과 경영 여건 변화, 2026년도 추진 실적 등을 반영하여 개편되었습니다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-19T08:56:59.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71838",
+      "collectedAt": "2026-12-19T23:50:01.180Z",
+      "bodySnippet": "지역난방공사가 인공지능 전환 전략을 국민편익 중심으로 개편하고 조직 전반에 걸친 인공지능 활용 확대에 나선다. 한국지역난방공사(사장 하동근)는 지난 17일 2026년도 제2차 AX위원회 회의를 열고 지난해 10월 인공지능 전환 전략 수립 이후 인공지능 기술 발전과 경영 여건 변화, 올해 추진실적 등을 반영한 내년도 인공지능 전환 전략인 ‘AXis 한난’ 추진 전략을 의결했다."
     }
   ]
 }

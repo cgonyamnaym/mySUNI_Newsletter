@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:50:47.401Z",
+  "articleCount": 4,
+  "articles": [
+    {
+      "id": "a23cdcb3-135e-4fe1-900d-aeec9aaa5d02",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "가스기술공사, 감사인·준감사인 실무역량 강화",
+      "titleOriginal": null,
+      "summary": "한국가스기술공사 감사실은 지난 16일 본사에서 감사인과 준감사인이 참석한 합동 워크숍을 개최했다. 이번 워크숍을 통해 올해 감사 성과를 점검하고, 중장기 감사전략, 내년도 자체감사 계획 및 공정채용 전수 등 내년도 감사 방향을 공유했다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-20T07:34:17.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71855",
+      "collectedAt": "2026-12-19T23:48:56.157Z",
+      "bodySnippet": "한국가스기술공사 감사실이 올해 감사 성과를 점검하고 내년 감사 방향을 공유하기 위해 지난 16일 본사(대전 유성구 소재)에서 감사인·준감사인 합동 워크숍을 개최했다. 이날 워크숍은 중장기 감사전략과 감사실 운영규정 제·개정 현황, 내년도 자체감사 계획, 공정채용 전수"
+    },
+    {
+      "id": "3654eef8-27b0-41dc-ad84-5387185503a3",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "공공기관 종합청렴도 평가…한난, 다시 2등급 복귀",
+      "titleOriginal": null,
+      "summary": "한국지역난방공사가 국민권익위원회의 2026년도 공공기관 종합청렴도 평가에서 2등급을 획득하며 2023년 이후 다시 등급이 상승했다. 이는 부서별 자율성과 책임을 강화한 청렴책임제 및 월별 맞춤형 청렴 활동 등을 추진한 결과이다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-20T07:30:09.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71854",
+      "collectedAt": "2026-12-19T23:48:57.181Z",
+      "bodySnippet": "한국지역난방공사(사장 하동근)가 국민권익위원회에서 주관한 2026년도 공공기관 종합청렴도 평가에서 2023년 이후 다시 2등급을 받았다고 지난 17일 밝혔다. 그동안 지역난방공사는 부서별 자율성과 책임을 강화한 청렴책임제와 월별 주제를 달리한"
+    },
+    {
+      "id": "e34b9066-b2cb-476b-b6fd-7a18e5482b21",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "LNG 설계기술 역량…가스기술공사, 친환경 항만시장 정조준",
+      "titleOriginal": null,
+      "summary": "가스기술공사가 LNG 저장탱크 설계기술 국산화 성공을 바탕으로 탄소중립 항만 인프라 시장으로 사업 영역을 확대하고 있다. 회사는 LNG 벙커링 및 냉열 활용을 비롯해 CCUS, 청정수소, 암모니아 등으로 엔지니어링 역량을 확장할 계획이다.",
+      "topics": [
+        "ESG·탄소중립",
+        "에너지원"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-12-20T07:18:11.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71852",
+      "collectedAt": "2026-12-19T23:49:05.230Z",
+      "bodySnippet": "LNG 저장탱크 설계기술 국산화에 성공한 가스기술공사가 그동안 축적한 엔지니어링 역량을 바탕으로 탄소중립 항만 인프라 시장으로 사업 영역을 확대하고 있다. LNG 벙커링과 냉열 활용은 물론 이산화탄소 포집·활용·저장(CCUS)과 청정수소·암모니아 등으로 엔지니어링 역량을 확장하겠다는 것이다. 한국가스기술공사(사장 임종석)는 정부의 탄소중립 항만 구축 전략에 발"
+    },
+    {
+      "id": "5961afe1-f3c4-48d7-b2bf-48db7c582ec1",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "AI 서비스 어워드 2026…한전, AI플랫폼 혁신대상 수상",
+      "titleOriginal": null,
+      "summary": "한국전력공사가 'AI 서비스어워드 2026'에서 사내표준 AI 플랫폼으로 AI플랫폼 혁신대상을 수상했다. 지난 5월 정식 서비스를 시작한 이 플랫폼은 2400여 종의 사내표준을 통합하고 생성형 AI를 접목해 실시간 답변과 관련 규정을 제시하는 것이 특징이다.",
+      "topics": [
+        "전력 인프라",
+        "운영 최적화"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-20T06:48:46.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71851",
+      "collectedAt": "2026-12-19T23:49:09.293Z",
+      "bodySnippet": "한국전력공사(사장 김동철)가 지난 17일 한국인터넷전문가협회에서 주최한 ‘AI 서비스어워드 2026 시상식’에서 사내표준 AI 플랫폼으로 AI플랫폼 혁신대상을 수상했다. 지난 5월 정식 서비스를 시작한 한전 사내표준 AI 플랫폼은 사규·업무표준(SOP)·구매규격·설계기준 등 2400여 종 사내표준을 하나로 통합하고 생성형 인공지능 기술을 접목한 것으로 실시간 답변과 함께 관련 규정을 제시하는 것이 특징이다."
+    }
+  ]
+}
