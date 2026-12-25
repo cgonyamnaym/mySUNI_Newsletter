@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-24T01:32:22.059Z",
-  "articleCount": 152,
+  "generatedAt": "2026-12-25T01:20:08.174Z",
+  "articleCount": 156,
   "articles": [
     {
       "id": "6e72197e-42cb-4402-9d26-e630aee70147",
@@ -2973,6 +2973,80 @@
       "originalUrl": "https://www.ekn.kr/web/view.php?key=20261223022127369",
       "collectedAt": "2026-12-24T01:31:32.875Z",
       "bodySnippet": "8개 분야 200여개 원전 보조기기 품목 입찰 추진 ▲경북 경주시에 위치한 한국수력원자력 본사 전경. 사진=한국수력원자력 한국수력원자력이 체코 두코바니 신규 원자력발전소에 도입할 보조기기 입찰을 다음 달부터 2030년까지 진행하며 기자재 조달을 본격화한다. 한수원은 체코 신규원전 보조기기 중 하나인 격납건물 내부 수소 감지기 입찰 사전 공고를 게시했다고 23일 밝혔다. 사전공고는 입찰 초기 단계로 공급 사업자들에 요구 성능 등 관련 정보를 미리 알리는 절차다. 격납건물 수소 감지기 입찰 본공고는 다음 달 나온다. 한수원은 입찰 마감 후 평가 절차를 거쳐 내년 하반기 공급 계약을 체결할 예정이다. 이번 입찰을 시작으로 한수원은 두코바니 원전에 필요한 기계·전기·계측·배관 등 8개 분야 200여개 품목을 오는 2030년 3월까지 순차적으로 입찰을 추진할 예정이다. 장현승 한수원 체코원전사업단장은 “이번 최초 입찰 개시를 계기로 국내외 우수 공급자를 확보하고, 안정적인 공급망 구축과 적기 기자재 조달을 통해 두코바니 신규원전 건설사업을 성공적으로 추진해 나가겠다\"고 말했다. 한수원은 내년 4월 체코 신규원전 건설 인허가를 정부에 신청하고 7월까지 시공사와 계약을 체결한다는 목표로 시공사 재선정 절차를 위한 설명회를 진행하고 있다. 착공 목표 시점은 2029년 11월로 뒀다. 두코바니 신규 원전을 위한 체코 정부의 보조금 지원계획도 유럽연합(EU) 집행위원회에서 최종 승인되면서 건설 준비 및 진행 과정이 순항할 것으로 기대된다. 보조금 계획에는 원전 건설비용 전액에 대한 체코 정부의 저금리 대출 등이 포함됐다. 특히 EU 집행위원회는 보조금 심사 과정에서 두코바니 원전 사업의 설계·조달·시공(EPC) 공급사 선정 절차가 EU 공공조달 규정에 부합한다는 점도 짚었다. <"
+    },
+    {
+      "id": "20431acb-8bbb-4cd5-82a0-b59eb8fc7ad9",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "비스트라와 아마존, 펜실베이니아주에 960MW 규모 X-에너지 SMR 도입 추진",
+      "titleOriginal": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+      "summary": "비스트라와 아마존이 펜실베이니아주에 960MW 규모의 X-에너지 소형모듈원자로(SMR) 배치를 검토하고 있습니다. 이번 발표는 비스트라가 텍사스 규제 당국의 승인을 받아 2.4GW 규모의 코만치 피크 원전에서 생산된 1.2GW의 전력을 아마존에 공급하기로 한 직후에 나왔습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-23T15:34:13.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+      "collectedAt": "2026-12-25T01:11:28.032Z",
+      "bodySnippet": "<figure><div><img src=\"https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp\"/></div></figure><p>The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.</p>"
+    },
+    {
+      "id": "a0b5f5cb-38e5-4eee-ab17-9e4ce436e6fd",
+      "source": "Utility Dive",
+      "sourceId": "utility-dive",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "PJM, 용량 가격 다시 상한선 도달 속 '심각한' 16GW 신뢰성 부족 직면",
+      "titleOriginal": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+      "summary": "미국 전력망 운영사 PJM의 용량 경매에서 공급 부족 현상이 심화되며 16GW 규모의 심각한 신뢰성 부족 문제에 직면했습니다. 이번 경매에서 낙찰된 총 공급량은 이전 경매보다 약 7GW 감소하여 시장의 우려를 키웠습니다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-23T12:50:43.000Z",
+      "originalUrl": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+      "collectedAt": "2026-12-25T01:11:29.177Z",
+      "bodySnippet": "<p>The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.</p>"
+    },
+    {
+      "id": "d92be66b-c017-49fc-80f6-2ec70a266f3c",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "에너지 공공기관 2차 지방이전…나주·울산으로 집적",
+      "titleOriginal": null,
+      "summary": "정부는 지난 23일 국무총리 주재 합동브리핑을 통해 수도권 소재 공공기관 174곳을 지방으로 이전하는 제2차 공공기관 지방이전 계획을 발표했다. 이번 이전을 통해 광주전남혁신도시는 전력·에너지 R&D·열에너지 분야로, 울산혁신도시는 석유 기반 자원관리 및 에너지 복지·문화 분야로 기능이 확대된다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-23T21:35:00.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71931",
+      "collectedAt": "2026-12-25T01:18:30.280Z",
+      "bodySnippet": "1차 공공기관 지방이전으로 에너지산업 거점으로 성장한 광주전남혁신도시와 울산혁신도시가 2차 공공기관 지방이전을 계기로 산업생태계를 한층 확장하게 된다. 광주전남혁신도시는 전력산업 중심에서 에너지 연구개발과 열에너지 분야, 울산혁신도시는 석유산업을 기반으로 자원관리와 에너지 복지·문화 분야로 각각 기능을 확대하게 된다. 정부는 지난 23일 국무총리 주재로 관계부처 합동브리핑을 열고 수도권 소재 공공기관 174곳을 지방으로 이전하는 내용을 담은 제2차 공공기관 지방이전 계획을 발표했"
+    },
+    {
+      "id": "078834ae-ea77-4b59-bfb0-9f76cf5412aa",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "광해방지사업 설계부터 혁신…광해광업공단, 사업비 282억 절감",
+      "titleOriginal": null,
+      "summary": "한국광해광업공단은 올해 광해방지사업의 설계경제성 검토를 통해 개선 아이디어 211건을 반영함으로써 총 282억 원의 사업비를 절감했다고 밝혔다. 이번 성과는 설계 단계부터 경제성과 현장 적용 타당성을 철저히 검증하여 도출된 결과이다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-23T09:12:00.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71939",
+      "collectedAt": "2026-12-25T01:18:34.349Z",
+      "bodySnippet": "광해광업공단이 광해방지사업 설계 단계부터 경제성과 현장 적용 타당성을 검증해 올해 사업비를 크게 절감한 것으로 나타났다. 한국광해광업공단(사장 황영식)은 올해 광해방지사업 설계경제성 검토를 통해 발굴한 개선 아이디어 211건을 설계에 반영한 결과 282억 원에 달하는 사업비를 절감했다고 지난 21일 밝혔다"
     }
   ]
 }
