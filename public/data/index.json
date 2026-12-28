@@ -1,6 +1,8 @@
 {
-  "lastUpdated": "2026-12-27T00:27:42.583Z",
+  "lastUpdated": "2026-12-28T00:48:44.671Z",
   "availableDates": [
+    "2026-12-28",
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -270,5 +272,5 @@
   "availableReports": [
     "2026-BW08"
   ],
-  "totalArticles": 25227
+  "totalArticles": 25248
 }
