@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:00:37.038Z",
-  "articleCount": 18,
+  "generatedAt": "2026-12-31T01:48:09.033Z",
+  "articleCount": 98,
   "articles": [
     {
       "id": "c050b695-cbb1-4f4d-adb0-594926dfab27",
@@ -352,6 +352,1562 @@
       "originalUrl": "https://www.ekn.kr/web/view.php?key=20261230020109322",
       "collectedAt": "2026-12-30T01:59:38.333Z",
       "bodySnippet": "내년 신년기획 기사를 쓰기 위해 최근 3년간 작성한 기사를 다시 살펴봤다. 2023년 '전력 생산 지역 편중 심화', 2024년 '전기도매시장에 부는 자유시장경제 바람', 2025년 '전력 시스템의 한계가 왔다'가 주요 내용이다. 해마다 세부적인 내용은 달라졌지만 큰 틀에서 바뀐 건 거의 없다. 지역별 전기요금제와 재생에너지 입찰제도 등 전력시장 개편의 필요성을 짚고 새해에는 변화가 이뤄진다는 내용이다. 올해도 신년기획을 준비하면서 똑같은 이야기를 쓰고 있다. 시나리오는 항상 있었지만 정작 실현되지 못한 탓이다. 필요성은 알고 있는데 왜 이토록 바뀌지 않았을까. 탄핵 정국에 따른 정치적 혼란 속에 정책은 우선순위에서 밀려났고, 선거철이 다가오면 선거 이후를 기약했다. 정치적 득실을 따지다 보니 밀실에서 정책을 설계했고 막상 공개하자 이해관계자들의 거센 반발에 부딪혔다. 그렇게 정책 추진의 적기를 번번이 놓치면서 수년째 같은 논의를 되풀이하고 있다. 최근 음악차트를 역주행하며 다시 주목받고 있는 걸그룹 베스티의 노래 '연애의 조건'이 떠오른다. 연애 상대에게 별로 바라는 게 없다면서도 이런저런 조건을 붙이다 결국 솔로로 남는다는 노래가 지금의 에너지 정책과 묘하게 닮았다. 이제는 정치적 득실부터 따지며 정책 발표 시기를 저울질하는 관행에서 벗어나야 한다. 필요한 정책이라면 구상 단계부터 이해관계자들과 적극적으로 소통하고 합의점을 찾아 추진에 속도를 내야 한다. 당연한 이야기지만 좀처럼 되지 않는다. 지역별 전기요금제는 전력 생산지와 소비지 간 불균형을 완화하고 전력망 건설 부담을 줄이기 위해 마련됐다. 재생에너지 입찰제도는 발전량의 변동성이 큰 재생에너지를 전력시장에 품을 수 있도록 하는 제도다. 재생에너지공급의무화(RPS) 제도를 계약시장으로 전환하는 것도 안정적인 투자 환경을 조성하기 위해서다. 이미 전력당국이나 학계에서는 해당 제도를 도입해야 한다는 공감대가 형성된 지 오래다. 전력시장 개편이 지연되는 사이 태양광 발전설비는 빠르게 늘었고 전력망 곳곳은 포화 상태에 이르렀다. 인공지능(AI)과 반도체 산업의 성장으로 전력수요는 더욱 늘어날 전망이다. 정책을 미룬다고 문제가 사라지는 게 아니라 앞으로 감당해야 할 비용만 커질 뿐이다. 그래도 내년은 조금 다를까 싶다. 전력시장 개편의 구체적인 일정이 대통령실에 보고됐다. 내년 1월 RPS 제도의 계약시장 전환은 확정됐다. 다만, 4월 지역별 전기요금제 도입은 가시화됐지만 여전히 잡음이 많다. 7월로 도입 예정된 재생에너지 입찰제도는 내용이 제대로 공개되지 않아 불투명하다. 1년 뒤 다시 신년기획 기사를 준비할 때는 전력시장 개편의 필요성이 아닌 개편 이후 달라진 전력시장의 모습과 그다음 과제를 다룰 수 있기를 바란다. <"
+    },
+    {
+      "id": "9ee73b41-927c-449c-a82a-a3d4d22b8c97",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "젤레스트라와 악스포, 1 GWh 저장 용량 갖춘 스페인 하이브리드 계약 3건 체결",
+      "titleOriginal": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
+      "summary": "재생에너지 개발사인 젤레스트라가 스페인 내 3개의 하이브리드 프로젝트를 통해 스위스 에너지 기업 악스포에 태양광 발전 전력과 피크 전력을 공급하기로 계약했다. 이번 계약에는 총 1 GWh 규모의 에너지 저장 장치가 포함되어 있다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T16:50:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
+      "collectedAt": "2026-12-31T01:33:33.893Z",
+      "bodySnippet": "<p>Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/\">Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "604d4384-23ad-4fda-b4bc-cb6d563be2a4",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "2026년 에너지 전환: 페로브스카이트-실리콘 탠덤 태양전지 효율 35.5% 달성",
+      "titleOriginal": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
+      "summary": "2026년 태양전지 제조사들이 페로브스카이트-실리콘 탠덤 태양전지의 효율을 35.5%까지 끌어올렸으나, 실험실 기록과 상용 모듈 간의 격차는 여전히 넓은 상태로 나타났습니다. 이번 성장은 고효율 태양광 기술의 발전 가능성을 보여주며 상용화 과정에서의 과제를 동시에 시사합니다.",
+      "topics": [
+        "운영 최적화",
+        "에너지원"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
+      "collectedAt": "2026-12-31T01:33:35.040Z",
+      "bodySnippet": "<p>Cell makers pushed perovskite-silicon tandems past 35% efficiency this year, while the gap between record cells and commercial modules stayed wide.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/\">Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "251eae34-5a6d-4f24-ad72-71a9520e46ff",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "태양광 주차장, 에너지 커뮤니티를 통한 전기차 충전 수익성 향상",
+      "titleOriginal": "Solar carports could boost EV charging profitability through energy communities",
+      "summary": "이탈리아 연구진이 밀라노의 11개 주차장을 대상으로 태양광 주차장과 재생에너지 커뮤니티를 결합한 전기차 충전 허브의 경제성을 분석했다. 시뮬레이션 결과, 에너지 공유를 통해 프로젝트 수익을 증대할 수 있는 것으로 나타났으나 높은 초기 투자 비용과 탄소 배출 절감량 산정 방식은 과제로 남았다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T12:45:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+      "collectedAt": "2026-12-31T01:33:40.272Z",
+      "bodySnippet": "<p>Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community. Simulations involving 11 parking facilities in Milan suggest that combining photovoltaic carports with energy sharing could increase project revenues, although higher upfront costs and questions over the calculation of emissions savings remain.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/\">Solar carports could boost EV charging profitability through energy communities</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "7b61a65f-09b5-43db-9c87-4d4750124488",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "2026 태양광 연감: 오프그리드 수요가 사하라 이남 아프리카 태양광 시장의 성장을 견인",
+      "titleOriginal": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
+      "summary": "2026년 사하라 이남 아프리카의 태양광 시장은 잠비아의 유틸리티 규모 확장, 남아프리카공화국의 민간 전력 시장, 그리고 나이지리아와 앙골라 등의 오프그리드 설치 급증으로 가속화되었습니다. 배터리 저장 장치, 미니 그리드, 산업용 전력 수요가 핵심 성장 동력으로 작용했으며, 공식 통계에 누락된 분산형 태양광 배포 규모가 상당한 것으로 나타났습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+      "collectedAt": "2026-12-31T01:34:02.543Z",
+      "bodySnippet": "<p>Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery storage, mini-grids and industrial electricity demand became central growth drivers, while new research highlighted how much distributed solar deployment remains missing from official statistics.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/\">Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "ba1f0733-2218-4559-a628-18ca98c561e1",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "2026년 에너지 전환: 은 가격 60% 폭락에도 태양광의 구리 전환은 계속된다",
+      "titleOriginal": "Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot",
+      "summary": "기록적인 금값 상승으로 인해 태양광 셀 제조사들이 메탈라이제이션 계획을 수정하면서 구리로의 전환을 단행했습니다. 이후 은 가격이 60% 폭락했음에도 불구하고, 태양광 산업의 구리 전환 기조는 반전되지 않고 유지되고 있습니다.",
+      "topics": [
+        "에너지원",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:15:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
+      "collectedAt": "2026-12-31T01:34:06.190Z",
+      "bodySnippet": "<p>Record metal prices pushed cell makers to rewrite their metallization plans this year, and the price collapse that followed has not reversed them.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/\">Energy Shifts 2026: Silver&#8217;s 60% slump defies solar&#8217;s copper pivot</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "b73154a7-73d7-4a71-98e5-eaf42bc01815",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "인도의 가동된 계통 규모 배터리 저장 용량, 21 GWh 도달",
+      "titleOriginal": "India’s commissioned grid-scale battery storage reaches 21 GWh",
+      "summary": "인도 에너지 저장 연합(IESA)에 따르면, 인도는 2026년에 민간 주도 프로젝트 17.7 GWh를 포함하여 총 20.2 GWh의 배터리 에너지 저장 시스템(BESS) 용량을 가동했습니다. 이로 인해 인도의 누적 가동 용량은 21 GWh에 도달했습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:01:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
+      "collectedAt": "2026-12-31T01:34:07.648Z",
+      "bodySnippet": "<p>India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA).</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/\">India&#8217;s commissioned grid-scale battery storage reaches 21 GWh</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "9b49cb2a-b247-4d6f-8034-26d5abd3c012",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "2026 태양광 연감: MENA의 태양광 메가프로젝트가 대규모 배터리 저장 시대 열다",
+      "titleOriginal": "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
+      "summary": "2026년 중동 및 북아프리카(MENA) 지역에서는 사우디아라비아와 아랍에미리트(UAE)의 기가와트 규모 태양광 프로젝트 확장과 함께 대규모 배터리 저장 장치가 핵심 트렌드로 부상했습니다. 이집트는 은행에서 자금 조달이 가능한 태양광 연계 에너지 저장(solar-plus-storage) 금융을 선도했으며, 북아프리카 국가들은 유틸리티 규모의 개발을 가속화했습니다. 이러한 발전에도 불구하고 전력망 인프라, 금융 조달, 지역적 불안정성은 여전히 주요 과제로 남아 있습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T10:15:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/",
+      "collectedAt": "2026-12-31T01:34:11.426Z",
+      "bodySnippet": "<p>MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs and hybrid projects designed to deliver more reliable renewable electricity, while grid infrastructure, financing and regional instability remained challenges.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/\">Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "e1005970-3050-4ad2-b2cd-1a2dd23b5b1c",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "유럽 태양광 부문, 강화된 사이버 보안 규정과 고도화된 AI 공격에 직면",
+      "titleOriginal": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
+      "summary": "유럽의 태양광 발전 소유주들은 2027년을 대비하여 더욱 엄격해진 NIS2(네트워크 및 정보 시스템 보안) 규정 준수와 AI 기반의 침해 위협에 직면해 있습니다. 발전소를 보호할 수 있는 보안 강화의 골든타임이 빠르게 닫히고 있어 철저한 대비가 요구됩니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T09:15:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
+      "collectedAt": "2026-12-31T01:34:19.224Z",
+      "bodySnippet": "<p>Stricter NIS2 enforcement and AI-driven intrusions put Europe's solar owners on notice for 2027, and the window to secure plants is closing.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/\">Europe&#8217;s solar sector faces tougher cyber rules and faster AI attacks</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "a2aa9745-5ec3-4ffa-9ca0-2fe9a2929076",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "태양광 연감 2026: 동남아시아, 태양광(PV) 확충 가속화",
+      "titleOriginal": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
+      "summary": "2026년 동남아시아 태양광 시장은 인도네시아의 100 GW 이니셔티브 출범, 필리핀의 대규모 태양광-저장장치 프로젝트 1단계 가동, 말레이시아의 재생에너지 경매 파이프라인 확대로 큰 성장을 이루었습니다. 베트남, 태국, 싱가포르 등도 정책 개선과 목표 상향에 나섰으나, 전력망 제약과 자금 조달 및 저장장치 요구사항 등이 주요 과제로 남았습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T08:30:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/",
+      "collectedAt": "2026-12-31T01:34:20.182Z",
+      "bodySnippet": "<p>Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline.<br />\nVietnam and Thailand advanced rooftop solar policies, Singapore raised its deployment targets, and cross-border projects gained ground, while grid constraints, financing and storage requirements remained major challenges.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/\">Solar Yearbook 2026: Southeast Asia accelerates PV expansion</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "ceacf33e-94fa-4f03-b049-625031ef7987",
+      "source": "PV Magazine",
+      "sourceId": "pv-magazine",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "배터리와 축열을 활용하여 일조 시간 외에도 가능한 태양광 조리기",
+      "titleOriginal": "Solar cooking beyond daylight with batteries, thermal storage",
+      "summary": "남아프리카공화국의 연구진들은 450W 태양광 모듈, 배터리 2개, 축열 시스템을 결합한 실내용 조리기를 테스트했습니다. 이 장비는 쌀을 조리하는 동시에 상변화 물질을 가열하여, 전원을 끈 후에도 닭고기를 조리할 수 있는 충분한 열을 공급했습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "originalUrl": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
+      "collectedAt": "2026-12-31T01:34:35.803Z",
+      "bodySnippet": "<p>Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/\">Solar cooking beyond daylight with batteries, thermal storage</a> appeared first on <a href=\"https://www.pv-magazine.com\">pv magazine Global</a>.</p>\n"
+    },
+    {
+      "id": "8ed722bc-8426-4f00-ac3f-1c1831057b54",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "인도네시아, 부유식 발전소 설계에 대해 긍정적인 예비 평가 내려",
+      "titleOriginal": "Indonesia gives positive preliminary assessment of floating power plant design",
+      "summary": "러사톰은 인도네시아 원자력 규제기관이 2기의 RITM-200M 소형모듈원자로(SMR)를 탑재한 부유식 발전소 설계를 예비 안전 검토한 결과, 현 단계에서 안전 원칙에 관한 근본적인 장애물이 발견되지 않았다고 밝혔습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T09:02:29.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design",
+      "collectedAt": "2026-12-31T01:34:41.247Z",
+      "bodySnippet": "Rosatom says a preliminary safety review carried out by Indonesia&#39;s nuclear regulator of the planned floating power plant unit with two RITM-200M small modular reactors found &quot;no fundamental obstacles regarding safety principles &hellip; identified at this stage&quot;.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "0dc596de-c953-41f3-8a55-8c8abc04f5db",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "연구 결과, 캔두 원전 수출은 캐나다에 수십억 달러의 가치가 있을 것으로 나타남",
+      "titleOriginal": "Candu exports would be worth billions for Canada, study finds",
+      "summary": "향후 개선된 캔두(Enhanced Candu 6) 쌍기형 원전을 수출할 경우 캐나다 경제에 338억 캐나다달러(약 234억 미국달러)의 GDP를 창출하고 건설 및 운영 기간 동안 수천 개의 일자리를 지원할 것으로 경제성 평가 결과 나타났습니다. 이번 평가는 원자력 기술 수출이 국가 경제와 고용에 미치는 막대한 파급효과를 보여줍니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T08:02:03.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/candu-exports-would-be-worth-billions-for-canada-study-finds",
+      "collectedAt": "2026-12-31T01:34:48.687Z",
+      "bodySnippet": "Exporting a twin-unit Enhanced Candu 6 would generate CAD33.8 billion (USD23.4 billion) in GDP for Canada and support thousands of jobs during both construction and operations, an&nbsp;economic assessment has found.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "704b284f-17b2-42f0-9ab4-d7df67715952",
+      "source": "World Nuclear News",
+      "sourceId": "world-nuclear-news",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "우크라이나, 심지층 처분장 계획 추진 가속화",
+      "titleOriginal": "Ukraine moving ahead with deep geological repository planning",
+      "summary": "우크라이나가 방사성 폐기물을 영구적으로 지하 깊은 곳에 매립하기 위한 3곳의 후보지를 확인하고, 스위스에서 관련 심지층 처분장을 개발 중인 기관과 양해각서를 체결했습니다. 이번 협력을 통해 우크라이나는 방사성 폐기물 관리 및 처분 시설 구축을 위한 계획을 본격적으로 추진하고 있습니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T09:11:55.000Z",
+      "originalUrl": "https://www.world-nuclear-news.org/articles/ukraine-moving-ahead-with-deep-geological-repository-planning",
+      "collectedAt": "2026-12-31T01:34:49.625Z",
+      "bodySnippet": "Ukraine, which has identified three sites as potential locations for permanently burying radioactive waste deep underground, has signed a memorandum of understanding with the organisation working on developing such a deep geological repository in Switzerland.<br />\r\n&nbsp;"
+    },
+    {
+      "id": "e043c12a-17f0-4b0a-b772-cd1aa7990c17",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "석탄과 비트코인에서 샌드위치와 AI까지",
+      "titleOriginal": "From coal and Bitcoins to sandwiches and AI",
+      "summary": "DCD는 미국 뉴욕州 버펄로에 위치한 테라울프(TeraWulf)의 레이크 마리너 캠퍼스를 방문하여 전력 및 인프라 전환 현장을 취재했습니다. 과거 석탄과 비트코인 채굴의 중심지였던 이곳이 이제는 AI와 고성능 컴퓨팅을 위한 전력 인프라의 중심으로 변화하고 있음을 보여줍니다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T12:00:44.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "collectedAt": "2026-12-31T01:34:57.900Z",
+      "bodySnippet": "<p data-block-key=\"ekfc9\"><i>DCD</i> visits TeraWulf’s Lake Mariner campus in Buffalo, New York</p>"
+    },
+    {
+      "id": "0791e362-5faa-4081-a393-923859f7b3ed",
+      "source": "Data Center Dynamics",
+      "sourceId": "data-center-dynamics",
+      "sourceOrigin": "global",
+      "originalLang": "en",
+      "isTranslated": true,
+      "title": "텍사스 연방하원의원, 스페이스X 연계 가스 발전소 허가 절차에 제동",
+      "titleOriginal": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "summary": "텍사스의 한 연방하원의원이 스페이스X와 연계된 가스 발전소의 인허가 절차에 대해 공식적으로 이의를 제기했습니다. 특히 환경단체들은 해당 발전소에 설치될 터빈의 가동 상태와 그 환경적 영향에 대해 강한 우려를 표명하고 있습니다. 이 사건은 에너지 시설 허가 및 규제를 둘러싼 지역 사회와 정치권의 갈등을 보여줍니다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T08:00:49.000Z",
+      "originalUrl": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "collectedAt": "2026-12-31T01:35:09.424Z",
+      "bodySnippet": "<p data-block-key=\"e343d\">Environmental groups voice concern over turbines' portable status</p>"
+    },
+    {
+      "id": "3b4f41e5-77eb-4f35-8eb4-f7927b6764bc",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "산업계 녹색전환 애로 해결 나선 정부…제도 개선 요구에 어떤 답 내놨나",
+      "titleOriginal": null,
+      "summary": "정부가 '2026년 하반기 기업 기후·에너지·환경정책협의회'에서 산업계가 제기한 탈탄소 및 환경규제 애로사항을 검토하고 제도 개선에 나섰다. 기후에너지환경부는 국제감축사업 절차 간소화를 위해 내년 초 관련 지침을 개정할 예정이며, 태양광 부지 내 ESS 분리 설치 및 저탄소 철강 공공조달 등 다양한 건의사항을 다루고 있다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T17:04:01.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376809",
+      "collectedAt": "2026-12-31T01:39:02.031Z",
+      "bodySnippet": "정부가 산업계의 탈탄소 전환 및 환경규제 대응 과정에서 제기된 애로사항 해소에 나선다.기후에너지환경부는 지난 15일 대한상공회의소와 개최한 ‘2026년 하반기 기업 기후·에너지·환경정책협의회’에서 제기된 산업계 건의사항에 대한 소관부서별 검토를 마무리하고 제도 개선 요청의 수용 여부와 향후 추진 방향을 마련했다.산업계가 제기한 주요 건의사항은 ▲일시적 고농도 폐수 위탁처리 제한에 따른 환경관리 애로사항 개선 ▲제3차 대기환경개선 종합계획(2023~2032년) 변경 ▲과불화화합물(PFAS) 규제 관련 지원 ▲물리적 재활용(MR) 활성화를 위한 온실가스 감축 방법론 마련 ▲국제감축실적의 안정적 국내 이전·활용 절차 개선 ▲저탄소 철강제품 시장 형성을 위한 공공조달 의무구매 품목 지정 ▲폐배터리 순환자원 인정 확대 ▲태양광 부지 내 에너지저장장치(ESS) 분리 설치를 통한 인허가 절차 간소화 및 유휴 공간 활용 활성화 등이다.기후부는 파리협정 제6.4조에 따른 국제감축사업의 국내 외부사업 등록 및 감축실적 인증 절차 간소화 요구에 따라 내년 초 관련 지침을 개정할 예정이다. 사업 승인 후 감축량 인증을 감축량 인증으로 검토 절차를 축소하고 총괄기관 협의를 생략할"
+    },
+    {
+      "id": "1ce99290-813c-44c0-bb9b-52880404f149",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "침묵 깬 민간 석탄 4社…기후부에 ‘탈석탄 청구서’",
+      "titleOriginal": null,
+      "summary": "민간 석탄발전 4사가 정부의 2040년 석탄발전 폐지 로드맵 발표에 대응해 미상각 투자비 보전, 송전제약 손실 사전정산 등을 요구하는 공동 입장문을 기후에너지환경부에 제출했다. 이들은 2038~2040년 발전소가 폐지될 경우 약 18조 원 규모의 프로젝트파이낸싱(PF) 투입 자금에 대한 투자비 회수 기간이 7~10년 이상 단축된다며 손실 보전을 촉구했다.",
+      "topics": [
+        "전력 인프라",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T17:02:11.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376823",
+      "collectedAt": "2026-12-31T01:39:10.348Z",
+      "bodySnippet": "민간 석탄발전 4사가 조기폐지에 따른 손실을 보전해 달라며 기후에너지환경부에 공동 입장문을 냈다. 미상각 투자비 보전 법제화와 송전제약 손실 사전정산, 폐지 용량요금 신설, 대체사업 우선권 보장 등이 골자다. 정부가 2040년 석탄발전 폐지 로드맵을 발표한 지 2주 만이다.30일 업계에 따르면 GS동해전력·고성그린파워·강릉에코파워·삼척블루파워 등 민간 석탄발전 4사는 각사 대표이사가 날인한 공동 입장문을 기후부에 전달했다. 송전제약에 따른 손실과 총괄원가 미회수액부터 정산하고, 조기폐지로 발생할 손실은 별도로 보전하라는 게 이들의 요구다.4사는 입장문에서 “30년에 걸친 투자비 회수는 사업자의 일방적 기대가 아니라 제도가 전제한 구조”라고 강조했다. 제5·6차 전력수급기본계획에 따라 건설된 민간 석탄발전 8기(7450MW)에 투입된 자금은 약 18조원. 대부분 프로젝트파이낸싱(PF)으로 조달했다. 전력거래소의 비용평가 세부운영규정에 따른 투자비 회수 기간은 상업운전 개시일부터 30년이다. 정부 로드맵대로 2038~2040년 발전소를 폐지하면 투자비 회수 기간이 짧게는 7년, 길게는 10년 이상 줄어든다는 게 4사의 주장이다.4사는 가뜩이나 투자비 회수에 차질"
+    },
+    {
+      "id": "5c8b0ed7-eddb-4ec1-8bb6-fdc2b4a66f89",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 하동화력서 에너지·AI 인재 키운다",
+      "titleOriginal": null,
+      "summary": "한국남부발전 하동빛드림본부가 하동군, 국립창원대학교와 실무협약을 체결하고 대학 교육과 발전소 현장실습을 연계한 에너지 및 AI 분야 지역인재 양성과 취업 지원에 나선다. 이번 협약은 지난 10월 체결된 세 기관의 업무협약 세부 협력방안을 구체화한 것으로, 국립창원대 하동캠퍼스 설립 추진과 연계해 진행된다.",
+      "topics": [
+        "에너지원",
+        "운영 최적화"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T17:01:57.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376839",
+      "collectedAt": "2026-12-31T01:39:16.325Z",
+      "bodySnippet": "남부발전이 대학 교육과 발전소 현장실습을 연계해 지역인재 양성과 취업을 지원한다.30일 한국남부발전 하동빛드림본부(본부장 김승우)는 지난 24일 하동군청에서 하동군, 국립창원대학교와 지역인재 양성 및 취업 지원을 위한 실무협약을 체결했다고 밝혔다.지난 10월 29일 세 기관이 체결한 업무협약의 세부 협력방안을 구체화한 것이다. 이날 협약식에는 김승우 하동빛드림본부장과 김현수 하동군수, 김혜정 국립창원대 기획처장이 참석해 협약서에 서명했다.국립창원대 하동캠퍼스 설립 추진에 협력하고 있는 세 기관은 에너지·인공지능(AI) 분야 교육과정"
+    },
+    {
+      "id": "0e130daa-cd60-4d0c-8098-964543a39b1b",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "환경공단, CBAM 모니터링 계획 영문 양식 국내 최초 개발",
+      "titleOriginal": null,
+      "summary": "한국환경공단이 유럽연합(EU) 탄소국경조정제도(CBAM) 대응에 어려움을 겪는 국내 기업을 위해 필수 작성 서류인 모니터링 계획(Monitoring Plan) 영문 양식을 국내 최초로 개발하여 작성 예시와 함께 제공한다. 올해 1월부터 CBAM 확정기간이 시작됨에 따라 실제 배출량을 적용하는 시설은 영문으로 모니터링 계획을 수립해야 하며, 이를 통해 국내 기업의 실무 부담을 줄이고 배출량 검증에 대비할 수 있게 된다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T16:52:44.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376837",
+      "collectedAt": "2026-12-31T01:39:22.628Z",
+      "bodySnippet": "환경공단이 유럽연합(EU) 탄소국경조정제도(CBAM) 대응에 어려움을 겪는 국내 기업의 실무 부담을 줄이기 위해 영문 서식을 마련했다.한국환경공단은 CBAM 필수 작성 서류인 모니터링 계획(Monitoring Plan) 영문 양식을 국내 최초로 개발해 작성 예시와 함께 기업에 제공한다고 30일 밝혔다.올해 1월 CBAM 확정기간이 시작되면서 실제 배출량을 적용하는 시설은 영문으로 모니터링 계획을 수립·이행해야 한다. 해당 계획은 배출량 검증의 기준 문서로 활용되며 관련 요건을 충족하지 못할 경우 부적합 판정을 받게 된다.그러나 EU"
+    },
+    {
+      "id": "b1b222c8-f82b-41b8-8b1b-2b38ec4ffb96",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "환경공단, 12개국 국제감축사업 가이드북 발간",
+      "titleOriginal": null,
+      "summary": "한국환경공단은 기후에너지환경부와 함께 국내 기업의 해외 진출을 지원하기 위해 12개 협력대상국의 파리협정 제6조 이행 현황과 실무 절차를 담은 가이드북을 발간했다. 파리협정 제6조는 국가 간 자발적 협력을 통해 온실가스 감축목표를 달성할 수 있도록 규정한 조항으로, 최근 증가하는 국내 기업의 국제감축사업 참여를 돕기 위해 마련됐다.",
+      "topics": [
+        "정책·규제",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T16:21:52.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376835",
+      "collectedAt": "2026-12-31T01:39:29.148Z",
+      "bodySnippet": "환경공단이 국내 기업의 국제감축사업 진출을 지원하기 위해 국가별 제도와 사업 추진 절차를 담은 실무 지침서를 마련했다.한국환경공단은 기후에너지환경부와 함께 12개 협력대상국의 파리협정 제6조 이행 현황과 실무 절차를 담은 ‘파리협정 제6조 협력대상국 가이드’를 발간했다고 30일 밝혔다.파리협정 제6조는 온실가스 감축실적의 국제이전 등 국가 간 자발적 협력을 통해 각국이 온실가스 감축목표를 달성할 수 있도록 규정한 조항이다.최근 국제감축사업에 참여하는 국내 기업이 늘고 있지만 사업 대상국마다 담당기관과 승인 절차, 허용 방법론 등이"
+    },
+    {
+      "id": "f574c6ab-7b7a-436f-813e-d45ce84eb2be",
+      "source": "전기신문",
+      "sourceId": "electimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "민자석탄 정산조정계수 적용 10년 ‘눈앞’…달라진 전력시장 속 두 번째 재검토",
+      "titleOriginal": null,
+      "summary": "민자석탄발전기에 정산조정계수를 적용한 지 10년을 앞두고 전력거래소가 제도의 지속 운영 여부에 관한 두 번째 정례 재검토를 위한 연구용역을 발주했다. 이번 재검토는 2022년 첫 검토 이후 심화된 송전제약과 탈석탄 정책 등 크게 달라진 전력시장 환경이 주요 변수로 작용할 전망이다.",
+      "topics": [
+        "전력 인프라",
+        "에너지원"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T16:17:10.000Z",
+      "originalUrl": "https://www.electimes.com/news/articleView.html?idxno=376698",
+      "collectedAt": "2026-12-31T01:39:35.741Z",
+      "bodySnippet": "민자석탄발전기에 정산조정계수를 적용한 지 내년이면 10년이 된다. 전력시장가격이 안정될 때까지 한시적으로 적용하기로 한 제도가 두 번째 정례 재검토를 앞두고 있다. 지난 2022년 첫 재검토에서는 제도를 유지하기로 했지만 이후 5년 사이 송전제약 심화와 탈석탄 정책 등 전력시장 환경이 크게 달라졌다는 점이 이번 재검토의 변수가 될 전망이다.전력거래소는 ‘민간석탄 정산조정계수 제도 지속 운영 여부에 관한 연구용역’을 최근 발주했다. 용역 추정금액은 약 5855만원으로 내년 1월 5일까지 입찰을 진행한다.정산조정계수는 상대적으로 발전원가가 낮은 기저발전기가 LNG 발전기 등에 의해 결정되는 계통한계가격(SMP)을 그대로 적용받을 경우 발생할 수 있는 초과이익을 조정하는 장치다. 민자석탄발전기의 경우 발전소 건설·운영에 필요한 적정원가에 투자보수를 더한 총괄원가를 기준으로 초과수익을 회수하는 한편 미달액을 보전하는 기능도 갖고 있다.전력거래소는 지난 2012년 10월 비용평가세부운영규정에 민간석탄발전기의 정산조정계수 산정기준을 신설했다. 실제 적용은 국내 최초 민자 기저석탄발전소인 GS동해전력의 북평화력 1호기가 상업운전을 시작한 2017년부터 이뤄졌다.비용평가세"
+    },
+    {
+      "id": "904d1b56-eceb-459d-9139-a2994637bf33",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "추자 해상풍력 변경공모…사업규모·계통연계 기업 자율 제안",
+      "titleOriginal": null,
+      "summary": "제주특별자치도와 제주에너지공사가 '추자 해상풍력발전단지 조성사업' 컨소시엄 구성을 위한 사업희망자 변경공모를 시작했다. 이번 공모는 사업희망자가 입지와 전력계통 여건을 고려해 사업규모와 개발방식을 자율 제안하며, 공공 관리기관이 실현 가능성과 주민 참여, 개발이익 공유 등을 평가한다. 설비 규모뿐만 아니라 전력 공급과 지역 수용성을 함께 검토하는 사업계획이 핵심 선정 기준으로 작용할 전망이다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T20:21:40.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206719",
+      "collectedAt": "2026-12-31T01:40:01.069Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ]제주 추자 해상풍력 개발에 참여할 기업을 찾는 변경공모가 시작됐다. 사업희망자가 입지와 전력계통 여건을 고려해 사업규모와 개발방식을 제안하고, 공공 관리기관이 실현 가능성과 주민 참여, 개발이익 공유 등을 평가하는 방식이다. 설비 규모뿐 아니라 전력 공급과 지역 수용성을 함께 검토하는 사업계획이 선정의 주요 기준이 될 전망이다.제주특별자치도와 제주에너지공사는 30일 ‘추자 해상풍력발전단지 조성사업(가칭)’ 컨소시엄 구성을 위한 사업희망자 변경공모를 실시한다고 밝혔다.이번 공모안은 기존 공모 결과 분석과"
+    },
+    {
+      "id": "1f819200-7ebc-4b1f-a5c4-07f11c30ac72",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "가스공사 홍의락 사장, 현장에서 답 찾는다…AI 혁신·안전 강화",
+      "titleOriginal": null,
+      "summary": "한국가스공사가 서울지역본부에서 'KOGAS&Tomorrow' 간담회를 개최하고 직원들과 LNG 조달 경쟁력 및 인공지능(AI) 활용 방향을 공유했다. 경영진이 직접 현장을 방문해 동절기 작업 안전을 점검하고 직원들의 의견을 수렴하여 제도 및 작업환경 개선에 반영할 예정이다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-30T20:18:09.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206718",
+      "collectedAt": "2026-12-31T01:40:06.599Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ]한국가스공사가 직원들과 LNG 조달 경쟁력과 인공지능(AI) 활용 방향을 공유하고 동절기 작업 안전을 점검했다. 경영전략을 현장 업무와 연결하는 소통 프로그램으로, 직원들의 건의가 제도와 작업환경 개선에 반영되는지가 후속 성과를 가늠할 기준이 될 전망이다.가스공사(사장 홍의락)는 지난 29일 서울지역본부에서 본부 전 직원이 참여한 ‘KOGAS&Tomorrow’ 간담회를 개최했다고 밝혔다.이 프로그램은 경영진이 사업장을 방문해 경영목표와 현안을 설명하고 직원들의 의견을 듣는 방식으로 운영된다. 지난 10월"
+    },
+    {
+      "id": "6f183f3a-18db-42ea-827b-15ae6da46319",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전·KCL, 기후테크 중소기업 혁신기업 시장 진입 장벽 낮춘다",
+      "titleOriginal": null,
+      "summary": "한국남부발전과 한국건설생활환경시험연구원(KCL)이 기후테크 분야 산업 육성을 위한 업무협약을 체결했다. 양 기관은 기술 개발에 머물렀던 기후테크의 실증, 인증, 사업화, 시장 진출을 지원하여 중소기업의 혁신기술 상용화와 산업 생태계 확장에 나선다.",
+      "topics": [
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-12-30T17:26:29.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206717",
+      "collectedAt": "2026-12-31T01:40:09.118Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 기후변화 대응 기술을 미래 성장산업으로 육성하기 위해 발전 공기업과 전문 시험·인증기관이 손을 잡았다. 기술 개발에 머물렀던 기후테크 산업의 한계를 넘어 실증과 인증, 사업화, 시장 진출까지 연결하는 협력체계가 구축되면서 중소기업의 혁신기술 상용화와 산업 생태계 확장에 관심이 모아지고 있다.한국남부발전(사장 김준동)은 30일 서울 한국건설생활환경시험연구원(KCL)에서 KCL(원장 천영길)과 '기후테크 분야 산업육성을 위한 업무협약'을 체결했다고 밝혔다.기후테크는 기후변화에 대응하기 위한 기술을 산업화·사"
+    },
+    {
+      "id": "2134b26e-6021-4ef5-996e-719378c8db13",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한전KDN, 배전 단선고장 검출 특허 5건 중소기업 6곳에 무상 이전",
+      "titleOriginal": null,
+      "summary": "에너지ICT 공기업 한전KDN이 자체 보유한 배전선로 단선고장 검출 분야 핵심 특허 5건을 중소기업 6개사에 무상 이전했습니다. 이번 기술 개방을 통해 중소기업의 기술 진입장벽을 낮추고, 국민 안전과 직결되는 배전계통의 고장 대응 능력을 강화할 것으로 기대됩니다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T17:15:22.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206716",
+      "collectedAt": "2026-12-31T01:40:15.309Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 에너지ICT 전문 공기업 한전KDN(사장 박상형)이 자체 보유한 배전 분야 핵심 특허 기술을 중소기업에 무상으로 이전하며 에너지산업 생태계의 상생협력과 전력 안전 강화에 나섰다. 공기업이 축적한 기술 역량을 민간에 개방해 중소기업의 기술 진입장벽을 낮추는 동시에, 국민 안전과 직결되는 배전계통의 고장 대응 능력을 높인다는 점에서 의미가 크다.한전KDN은 30일 중소기업 6개사를 대상으로 배전선로 단선고장 검출 분야 특허 기술의 무상 이전을 완료했다고 밝혔다.이번에 이전한 기술은 '자동재폐로기(Reclos"
+    },
+    {
+      "id": "892b4e31-f25b-49f9-a612-42b21f94e999",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 하동군-국립창원대와 에너지·AI 지역인재 양성 실무협약",
+      "titleOriginal": null,
+      "summary": "한국남부발전 하동빛드림본부는 하동군, 국립창원대학교와 지난 24일 지역인재 양성 및 취업 지원을 위한 실무협약을 체결했다. 이번 협약은 국립창원대 하동캠퍼스 설립 추진에 협력하고 에너지·AI 분야 교육과정과 연계한 현장실습 및 일경험을 제공하기 위해 마련됐다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-30T16:58:18.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206715",
+      "collectedAt": "2026-12-31T01:40:16.739Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 한국남부발전(사장 김준동) 하동빛드림본부는 지난 24일 하동군청에서 하동군, 국립창원대학교와 지역인재 양성 및 취업 지원을 위한 실무협약을 체결했다고 30일 밝혔다.이번 실무협약은 지난 10월29일 남부발전과 하동군, 국립창원대학교가 맺은 업무협약의 보다 세부적 협력방안을 마련하기 위해 체결됐으며, 김승우 하동본부장과 김현수 하동군수, 김혜정 국립창원대 기획처장이 이날 협약서에 서명했다.국립창원대 하동캠퍼스 설립 추진에 협력하는 세 기관은 에너지·인공지능(AI) 분야 교육과정과 연계해 현장실습과 일경험"
+    },
+    {
+      "id": "dbb4942b-75ab-4787-9f7a-69114eaa11a4",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전기안전공사, 국민 체감형 인공지능(AI) 서비스 본격화 한다",
+      "titleOriginal": null,
+      "summary": "한국전기안전공사가 전기안전 특화 AI 플랫폼 'MIRI AI' 구축사업 성과보고회를 개최하고, 국민 대상 서비스 3종을 포함한 총 24개의 AI 서비스를 선보였다. 이번 사업을 통해 기존 전문기관 중심의 전기안전 정보가 국민 누구나 일상에서 쉽게 활용할 수 있는 서비스로 전환되며 전기안전 행정의 디지털 혁신이 본격화된다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-30T16:47:19.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206713",
+      "collectedAt": "2026-12-31T01:40:20.890Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 전기안전 관리에도 인공지능(AI) 전환이 본격화되고 있다. 전문기관과 현장 중심으로 제공되던 전기안전 정보를 국민 누구나 일상에서 손쉽게 확인하고 활용할 수 있는 서비스로 전환하는 것이다. 한국전기안전공사가 전기안전 특화 AI 플랫폼을 구축하고 국민 체감형 서비스를 선보이면서 전기안전 행정의 디지털 혁신에 나섰다.한국전기안전공사(사장 남화영)는 30일 본사 새울림홀에서 전기안전 특화 AI 플랫폼 'MIRI AI(미리 AI)' 구축사업 성과보고회를 열고, 국민 대상 서비스 3종을 비롯한 총 24개 AI 서"
+    },
+    {
+      "id": "ff3f736b-28cd-4126-a406-9f14cfd77061",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[초점] 기후부-노동부-관계기관, 석탄발전 노동자 고용안정 힘 모은다",
+      "titleOriginal": null,
+      "summary": "탄소중립에 따른 석탄발전 단계적 폐지에 맞춰 기후에너지환경부와 고용노동부 등 정부 관계기관이 발전산업 종사자와 지역사회의 고용 충격을 최소화하기 위한 선제적 고용안정 지원체계를 구축한다. 이는 에너지 전환 과정에서 노동자와 지역사회를 보호하는 '정의로운 전환'의 실행력을 높이기 위한 조치이다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T15:36:40.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206710",
+      "collectedAt": "2026-12-31T01:40:29.435Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 탄소중립을 위한 석탄발전의 단계적 폐지가 본격화되면서 발전산업 종사자와 발전소 소재 지역의 고용 충격을 최소화하기 위한 정부 차원의 대응이 시작됐다. 석탄발전소 폐지가 단순한 발전설비의 퇴출을 넘어 노동자의 일자리와 지역경제, 산업 생태계 전반에 영향을 미치는 만큼 정부와 발전공기업이 협력해 선제적인 고용안정 지원체계를 구축하기로 했다. 에너지 전환의 속도만큼이나 그 과정에서 노동자와 지역사회를 보호하는 정의로운 전환의 실행력이 중요해지고 있다.기후에너지환경부(장관 김성환)와 고용노동부(장관 김영훈)는"
+    },
+    {
+      "id": "6a4f29f3-8f58-44ed-a546-2abfe7a9bb55",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전력거래소, ‘REC 거래시장’ 무서류·무승인 즉시 가입 시대 열었다",
+      "titleOriginal": null,
+      "summary": "전력거래소가 재생에너지 공급인증서(REC) 거래시장 참여 절차를 대폭 간소화하는 디지털 서비스를 선보였다. 복잡한 서류 제출과 승인 절차를 자동화하여 시장 진입 장벽을 낮추고 소규모 발전사업자의 거래 편의성을 높였다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T15:11:59.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206709",
+      "collectedAt": "2026-12-31T01:40:36.367Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 재생에너지 보급 확대와 분산형 전원 활성화를 위해서는 발전설비 확충뿐 아니라 사업자가 생산한 전력을 원활하게 거래할 수 있는 시장 환경 조성이 중요하다. 이러한 가운데 전력거래소가 재생에너지 공급인증서(REC) 거래시장 참여 절차를 대폭 간소화하는 디지털 서비스를 선보였다. 복잡한 서류 제출과 승인 절차를 자동화해 시장 진입 장벽을 낮추고, 특히 행정 인력이 부족한 소규모 발전사업자의 거래 편의성을 높이겠다는 취지다.전력거래소(이사장 김성진)는 재생에너지 공급인증서(REC) 거래시장 참여자의 행정적 부담"
+    },
+    {
+      "id": "e89c53a6-b021-495c-acfd-89895f975dd8",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한전, ISO 37301 준법경영시스템 인증 획득… 글로벌 수준 윤리·준법경영 체계 입증",
+      "titleOriginal": null,
+      "summary": "한국전력이 국제표준화기구(ISO)로부터 준법경영시스템 국제표준인 'ISO 37301' 인증을 신규 획득했다. 이번 인증으로 기존 반부패 중심 관리체계를 공정거래와 내부통제 등 경영 전반의 준법 리스크 관리로 확장하며 글로벌 수준의 준법·윤리경영 체계를 입증했다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T15:05:26.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206708",
+      "collectedAt": "2026-12-31T01:40:37.660Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 한국전력(사장 김동철)이 국제표준화기구(ISO)의 준법경영시스템 국제표준인 'ISO 37301' 인증을 획득하며 글로벌 수준의 준법·윤리경영 체계 구축에 속도를 내고 있다. 기존 반부패 중심의 관리체계를 공정거래와 내부통제 등 경영 전반의 준법 리스크 관리로 확장했다는 점에서 의미가 크다.한전은 국제표준화기구(ISO)가 제정한 준법경영시스템 ‘ISO 37301’ 인증을 신규 획득하며, 글로벌 스탠다드 수준의 준법경영체계를 인정받았다고 30일 밝혔다.ISO 37301은 기업과 기관이 경영 활동 과정에서 준"
+    },
+    {
+      "id": "2b01265d-6b3a-4378-9b31-95f0b1cc754b",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "사상 처음으로 석유가격 안정에 헌신한 주유소 대표 포상",
+      "titleOriginal": null,
+      "summary": "정부가 사상 처음으로 주유소 업계를 대상으로 별도의 포상·감사 행사를 개최했다. 산업통상자원부 김정관 장관은 중동 정세 불안 등 어려운 여건 속에서도 석유 가격 안정과 물가 부담 완화에 기여한 주유소 대표들과 가족들에게 감사와 격려를 전했다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T13:56:23.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206704",
+      "collectedAt": "2026-12-31T01:40:59.670Z",
+      "bodySnippet": "[에너지데일리 변국영 기자 ] 정부가 사상 처음으로 주유소 업계를 대상으로 별도의 포상·감사 행사를 개최했다.산업통상부 김정관 장관은 30일 서울 삼정호텔 로즈마리홀에서 열린 ‘착하디착한 주유소 유공자 초청 감사 행사’에 참석해 착하디착한 주유소 대표와 가족들에게 감사와 격려의 뜻을 전했다.이날 행사는 중동 정세 불안정이 장기간 지속되는 어려운 여건 속에서도 석유 가격 안정과 국민 생활물가 부담 완화를 위해 전국 각지에서 헌신적으로 노력해 온 주유소 대표와 그 곁에서 함께 힘을 보태 온 가족들의 값진 노고를 되새기고 국민들의 감사한"
+    },
+    {
+      "id": "aad8976d-2f44-4bb9-88d8-ee8f1584c7a9",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "서부발전, 태안을 청정에너지 산업 거점으로 육성한다",
+      "titleOriginal": null,
+      "summary": "한국서부발전이 석탄화력발전소 폐지에 대비해 충남 태안발전단지를 청정에너지 산업 거점으로 전환하는 중장기 전략을 발표했다. 기존 인프라와 유휴부지를 재생에너지 사업에 활용하고 경제적 성과를 지역사회와 공유하여 에너지전환에 따른 지역경제 위축에 대응할 구상이다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T13:40:42.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206703",
+      "collectedAt": "2026-12-31T01:41:00.220Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 한국서부발전이 석탄화력발전소의 단계적 폐지를 앞두고 충남 태안발전단지를 청정에너지 산업의 새로운 거점으로 전환하는 중장기 전략을 내놨다. 기존 발전 인프라와 유휴부지를 재생에너지 사업에 활용하고, 발전사업의 경제적 성과를 지역사회와 공유해 에너지전환 과정에서 발생할 수 있는 지역경제 위축과 일자리 감소에 대응하겠다는 구상이다.한국서부발전은 지난 29일 충남 태안 본사에서 태안군과 협력사, 근로자·지역주민 대표, 관계기관 및 전문가 등 50여명이 참석한 가운데 '태안 지역상생형 청정에너지 개발단지 전환 토"
+    },
+    {
+      "id": "4294ff17-8ad8-4e7f-8dff-7a510f301bc9",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "“한국형 녹색대전환, 광명에서 시동 걸었다”",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부는 지난 10월 발표된 '한국형 녹색대전환(K-GX)' 전략의 첫 시그니처 프로젝트로 광명시, 배달플랫폼사, LG에너지솔루션 등과 함께 '녹색배달 확산을 위한 업무협약'을 체결했다. 이번 협약을 통해 중앙·지방정부와 민간 기업들이 협력하여 플랫폼 기반의 녹색배달 생태계 조성을 현장에서 본격적으로 실행하게 된다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T13:33:23.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206702",
+      "collectedAt": "2026-12-31T01:41:04.481Z",
+      "bodySnippet": "[에너지데일리 변국영 기자 ] 한국형 녹색 대전환(K-GX)이 시동을 걸었다.기후에너지환경부 30일 광명시청 대회의실에서 광명시, 배달플랫폼사(우아한형제들, 코리아경기도주식회사), LG에너지솔루션, 대동모빌리티, 썬더크루와 함께 ‘녹색배달 확산을 위한 광명시 업무협약’을 체결했다. 이번 협약은 정부가 지난 10월 7일에 발표한 ‘한국형 녹색대전환(K-GX)’ 전략의 대표사업(시그니처 프로젝트) 중 하나인 ‘플랫폼 기반 녹색배달 생태계 조성’을 현장에서 실행하는 첫 협약이다. 아울러 중앙정부와 지방정부, 배달플랫폼, 충전사업자, 전기"
+    },
+    {
+      "id": "89254ef2-8298-4038-a5cd-257b8d5f4295",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "CCUS 위탁업무 수행기관 지정 추진…제도 집행체계 구체화",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부는 '이산화탄소 포집·수송·저장 및 활용에 관한 법률'에 따른 위탁업무 수행기관과 범위를 정하는 고시 제정안을 행정예고했다. 이번 제정안은 기업의 행정업무 예측 가능성을 높이고 CCUS 제도의 실제 운영을 담당할 전문적인 집행체계를 구체화하기 위해 추진된다.",
+      "topics": [
+        "정책·규제",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T12:29:46.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206701",
+      "collectedAt": "2026-12-31T01:41:08.486Z",
+      "bodySnippet": "[에너지데일리 양미애 기자 ] 이산화탄소 포집·수송·저장·활용(CCUS) 관련 법정 업무를 위탁받을 기관과 업무 범위를 정하는 고시 제정이 추진된다. 제도의 실제 운영을 담당할 수행체계를 구체화하는 절차로, 기업의 행정업무 예측 가능성과 전문적인 업무 처리를 뒷받침할 것으로 기대된다.기후에너지환경부(장관 김성환)는 30일 ‘이산화탄소 포집·수송·저장 및 활용에 관한 법률에 따른 위탁업무 수행기관 등 지정’ 고시 제정안을 행정예고했다. 의견수렴 기한은 2027년 1월 19일이다.제정안은 해당 법 시행령 제69조제2항·제3항에 따라 위"
+    },
+    {
+      "id": "6d0dbf9d-fb66-4e4f-a2d7-7ac0a8f78c88",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[초점] EU, 2027년 러시아산 LNG 수입 전면 금지…한국도 조달 경쟁 영향권",
+      "titleOriginal": null,
+      "summary": "유럽연합(EU)이 2027년 1월 1일부터 기존 장기계약을 포함한 러시아산 액화천연가스(LNG) 수입을 전면 금지하기로 했다. 이로 인해 유럽의 대체 물량 확보와 러시아의 수출 경로 재편이 맞물리면서 한국을 비롯한 아시아 수입국의 조달 비용과 선박 운용에도 타격이 예상된다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T12:24:04.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206700",
+      "collectedAt": "2026-12-31T01:41:12.681Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 ] 유럽연합(EU)이 2027년 1월 1일부터 기존 장기계약에 따른 러시아산 액화천연가스(LNG) 수입까지 금지한다. 러시아산 가스 의존을 단계적으로 줄여온 정책이 LNG 분야에서 전면 금지 단계에 들어가는 것이다. 유럽의 대체 물량 확보와 러시아의 수출 경로 재편이 동시에 진행되면서 한국을 비롯한 아시아 수입국의 조달비용과 선박 운용에도 영향을 줄 전망이다.한국가스연맹이 30일 제공한 일일가스동향에 따르면 EU는 공식 규정을 통해 2025년 6월 17일 이전 체결된 일정 요건의 러시아산 LNG 장기계약에"
+    },
+    {
+      "id": "00b806f3-64d2-483c-abf0-b6fbb21acaf9",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "“굴착공사 전 지하송유관 매설 여부 확인해야 한다”",
+      "titleOriginal": null,
+      "summary": "오세희 의원은 송유관 파손사고 예방을 위해 굴착공사 전 지하송유관 매설 여부 확인과 안전조치를 의무화하는 '송유관 안전관리법 일부개정법률안'을 대표발의했다. 개정안은 도시가스사업법상 굴착공사정보지원센터가 송유관 배관 정보지원 업무를 맡고, 사전 확인 및 보호조치 이행 후 공사 개시를 통보하도록 규정한다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T12:22:17.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206699",
+      "collectedAt": "2026-12-31T01:41:16.362Z",
+      "bodySnippet": "[에너지데일리 변국영 기자 ] 송유관 파손사고를 예방하기 위해 굴착공사 전 지하송유관 매설여부를 확인하고 안전조치를 의무화하는 법안 이 발의됐다.국회 산업통상자원중소벤처기업위원회 오세희 의원(더불어민주당)은 30일 송유관 파손사고를 예방하기 위해 굴착공사 전 지하송유관 매설여부 확인 및 안전조치를 의무화하는 ‘송유관 안전관리법 일부개정법률안’을 대표발의했다.개정안은 ‘도시가스사업법’상 굴착공사정보지원센터가 송유관 배관의 정보지원 업무를 맡도록 하고 굴착 전 매설 여부 확인과 현장 표시·보호조치 이행 뒤 정보지원센터의 공사 개시통보를"
+    },
+    {
+      "id": "8e3af888-7615-452b-a298-610e145e470a",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "국제감축사업 12개국 승인절차 한눈에…환경공단, 실무 가이드 발간",
+      "titleOriginal": null,
+      "summary": "한국환경공단은 기후에너지환경부와 함께 파리협정 제6조 협력대상국 12개국의 제도와 실무 절차를 담은 '파리협정 제6조 협력대상국 가이드'를 발간했다. 이번 안내서는 해외 온실가스 감축사업을 준비하는 기업이 정보 탐색 부담을 줄이고 사업 초기부터 제도적 요건과 추진 가능성을 검토할 수 있도록 돕는다.",
+      "topics": [
+        "정책·규제",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T12:13:19.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206696",
+      "collectedAt": "2026-12-31T01:41:28.548Z",
+      "bodySnippet": "[에너지데일리 조남준 기자] 국가마다 다른 국제감축사업의 담당기관과 승인절차를 정리한 실무 안내서가 나왔다. 해외에서 온실가스 감축사업을 준비하는 기업의 정보 탐색 부담을 줄이고, 사업 초기부터 제도적 요건과 추진 가능성을 검토하도록 돕는 자료다.한국환경공단은 기후에너지환경부와 함께 12개 협력대상국의 제도와 실무 절차를 담은 ‘파리협정 제6조 협력대상국 가이드’를 발간했다고 30일 밝혔다.파리협정 제6조는 감축실적의 국제이전 등 국가 간 자발적 협력을 통해 각국의 온실가스 감축목표 달성을 지원하는 조항이다. 공단은 국내 기업의 참"
+    },
+    {
+      "id": "d471327a-c868-4b1a-9f73-0f192d7fd4f3",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 현장 중심 발전운영 혁신 성과 공유… 설비신뢰도·안전관리 경쟁력 제고",
+      "titleOriginal": null,
+      "summary": "한국남부발전은 지난 29일 전사 설비신뢰도와 안전관리 수준 향상을 위한 '2026년 발전운영 혁신 우수사례 경진대회를 개최했습니다. 이를 통해 설비 취약요인을 사전에 발굴하고 작업방식을 개선하여 안정적인 전력공급과 무고장·무재해 사업장 구현을 추진합니다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:52:49.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206693",
+      "collectedAt": "2026-12-31T01:41:36.275Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 전력수급 안정과 발전설비의 고도화된 운영 역량이 발전산업의 핵심 경쟁력으로 부상하는 가운데 한국남부발전이 현장 중심의 기술혁신과 안전관리 우수사례 확산에 나섰다. 설비 취약요인을 사전에 발굴하고 작업방식을 개선하는 등 발전소 운영 전반의 체질 개선을 통해 안정적인 전력공급과 무고장·무재해 사업장 구현에 속도를 낸다는 구상이다.한국남부발전(사장 김준동)은 지난 29일 본사 강당에서 전사 설비신뢰도와 안전관리 수준 향상을 위한 '2026년 발전운영 혁신 우수사례 경진대회'를 개최했다고 30일 밝혔다.이번 경"
+    },
+    {
+      "id": "b75b4dd7-0015-4495-89fc-e26d930ec889",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "환경공단, CBAM 모니터링 계획 영문 양식 제공…수출기업 작성 부담 완화",
+      "titleOriginal": null,
+      "summary": "한국환경공단은 유럽연합(EU) 탄소국경조정제도(CBAM) 대응을 위한 모니터링 계획 영문 양식을 국내 최초로 개발하여 배포했다. 이를 통해 2026년 1월부터 시작되는 CBAM 확정기간에 대비하는 수출기업들의 배출량 산정 및 서식 작성 부담이 완화될 것으로 기대된다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T11:44:00.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206692",
+      "collectedAt": "2026-12-31T01:41:43.936Z",
+      "bodySnippet": "[에너지데일리 조남준 기자] 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응하는 국내 기업을 위한 모니터링 계획 영문 양식이 마련됐다. 기업이 관련 규정을 해석해 서식을 구성하던 부담을 줄이고, 배출량 산정과 검증에 필요한 자료를 체계적으로 관리하도록 지원하는 자료다.한국환경공단은 CBAM 모니터링 계획 영문 양식을 국내 최초로 개발해 작성 예시와 함께 제공한다고 밝혔다.공단에 따르면 2026년 1월 시작된 CBAM 확정기간부터 실제 배출량을 적용하는 시설은 영문 모니터링 계획을 수립·이행해야 한다. 이 계획은 배출량 검증의 기준"
+    },
+    {
+      "id": "e2ce3dff-9539-4ff6-b75c-9363d0800d67",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "월성원자력본부, 원전소통위원회서 지역 지원사업 현황 공유",
+      "titleOriginal": null,
+      "summary": "한국수력원자력 월성원자력본부는 '2026년 제4차 원전소통위원회'를 개최하여 주민 건강검진, 겨울철 취약계층 난방비 지원, 연탄 배달 및 김장 나눔 등 지역 지원사업 추진 현황을 공유했습니다. 이를 통해 주민 수요를 후속 지원에 반영하고 지역 상생의 실효성을 높이고자 협력 방안을 논의했습니다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:12:47.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206690",
+      "collectedAt": "2026-12-31T01:41:49.935Z",
+      "bodySnippet": "[에너지데일리 윤호철 기자] 한국수력원자력 월성원자력본부가 지역사회 소통기구를 통해 주민 건강검진과 겨울철 취약계층 지원사업의 추진 현황을 공유했다. 지역 생활과 밀접한 사업의 운영 결과를 설명하고 의견을 듣는 자리로, 주민 수요를 후속 지원에 반영하는 과정이 지역상생의 실효성을 높일 것으로 기대된다.월성원자력본부(본부장 이돈국)는 지난 29일 ‘2026년 제4차 원전소통위원회’를 열고 본부 현안과 지역 협력 방안을 논의했다고 밝혔다.회의에서는 발전소 주변 취약계층을 위한 난방비 지원과 직원들의 연탄 배달·김장 나눔 활동을 소개했다"
+    },
+    {
+      "id": "fe8cf8bb-ce86-426f-bb07-9ebd14f9f89e",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "“석유공사, 우수혁신 소기업에게 오피넷 유가 정보 무상 지원한다”",
+      "titleOriginal": null,
+      "summary": "한국석유공사가 우수혁신 소기업인 인포카와 카택스에 대국민 유가정보 사이트 '오피넷'의 유가 정보 API를 무상으로 지원하는 상생협력 협약을 체결했다. 양측은 이를 통해 유가 정보를 활용한 제휴서비스 개발, 마케팅·홍보 협력, 그리고 데이터 발굴 및 기술 지원을 추진한다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T11:08:59.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206689",
+      "collectedAt": "2026-12-31T01:41:54.078Z",
+      "bodySnippet": "[에너지데일리 변국영 기자 ] 한국석유공사가 우수혁신 소기업에게 오피넷 유가 정보를 무상으로 지원한다.석유공사는 대국민 유가정보 제공 사이트 ‘오피넷’의 제휴사인 인포카 및 카택스와 ‘오피넷 서비스 관련 상생협력 협약’을 체결했다. 두 회사는 올해 우수혁신 소기업 제휴사로 선정돼 오피넷 유가 정보 API를 무상으로 이용하고 있다.협약에 따라 ▲유가 정보를 활용한 제휴서비스 개발 및 안정적 운영 ▲서비스 인지도 제고와 사용자 확대를 위한 마케팅·홍보 ▲서비스 개선과 신규 서비스 개발을 위한 데이터 발굴·개방, 정보공유, 기술 지원 등"
+    },
+    {
+      "id": "206de94a-f500-419b-8786-5ee13b2f058e",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "E1, 2027년 1월 LPG 공급가격 동결…겨울철 연료비 부담 고려",
+      "titleOriginal": null,
+      "summary": "E1이 국제 LPG 가격 상승에 따른 인상요인과 미반영분 누적에도 불구하고, 겨울철 소비자들의 난방비 등 연료비 부담을 고려해 2027년 1월 국내 LPG 공급가격을 전월과 동일하게 동결했다. 이에 따라 프로판은 가정·상업용 ㎏당 1623.17원, 산업용 ㎏당 1629.77원으로 유지되며, 부탄은 ㎏당 1859.54원(리터당 1085.97원)으로 결정됐다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T11:04:44.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206688",
+      "collectedAt": "2026-12-31T01:42:01.357Z",
+      "bodySnippet": "[에너지데일리 조남준 기자 E1이 겨울철 소비자의 연료비 부담을 고려해 2027년 1월 국내 LPG 공급가격을 동결했다. 국제 LPG 가격 상승에 따른 인상요인이 남아 있지만 전월 가격을 유지하기로 했다.E1은 30일 가격 미반영분이 누적된 상황에서도 동절기 소비자 부담 완화를 위해 1월 공급가격을 동결한다고 밝혔다.부가가치세를 포함한 프로판 공급가격은 가정·상업용이 ㎏당 1623.17원, 산업용이 ㎏당 1629.77원이다. 부탄은 ㎏당 1859.54원으로, 리터당 1085.97원이다.이번 결정은 난방 수요가 늘어나는 시기에 LPG"
+    },
+    {
+      "id": "f452d13d-056b-4bd2-920b-0abd63c080df",
+      "source": "에너지데일리",
+      "sourceId": "energydaily",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전기안전공사, 안전한국훈련 5년 연속 우수기관… 현장 중심 대응체계 성과",
+      "titleOriginal": null,
+      "summary": "한국전기안전공사가 행정안전부 주관 '2026년 재난대응 안전한국훈련' 평가에서 5년 연속 우수기관으로 선정됐다. 공사는 집중호우에 따른 산사태와 건물 붕괴 복합재난을 가정하여 정읍시 등 19개 유관기관과 최초로 합동 실전 훈련을 실시했다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T10:56:09.000Z",
+      "originalUrl": "https://www.energydaily.co.kr/news/articleView.html?idxno=206686",
+      "collectedAt": "2026-12-31T01:42:08.507Z",
+      "bodySnippet": "[에너지데일리 송병훈 기자] 한국전기안전공사가 행정안전부 주관 ‘2026년 재난대응 안전한국훈련’ 평가에서 5년 연속 우수기관으로 선정됐다. 기관장의 위기상황 의사결정 능력과 재난대응체계의 현장 작동성을 중점적으로 평가한 이번 훈련에서 실전 중심의 대응체계와 유관기관 간 협력 역량을 인정받았다는 점에서 의미가 크다.공사는 올해 집중호우에 따른 산사태와 전기안전인재개발원 건물 붕괴라는 복합재난 상황을 가정해 지방자치단체와 최초로 합동훈련을 실시했다. 정읍시를 비롯한 19개 유관기관이 참여해 재난 발생 초기 대응부터 인명구조, 피해복구"
+    },
+    {
+      "id": "b4ebe266-db1a-4216-93a4-038947911ecb",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "SK가스, 결국 1월 국내 LPG 공급가격 '동결'",
+      "titleOriginal": null,
+      "summary": "SK가스는 E1에 이어 2027년 1월 국내 LPG 공급가격을 12월에 이어 2개월 연속 동결했다. 국제유가 하락과 정부의 석유제품 가격 인하, 2월까지 연장된 LPG 부탄 '판매 부과금 면제' 조치 등이 종합적으로 고려된 결과로 분석된다. 향후 특별한 변수가 없으면 3개월 연속 동결될 가능성이 높다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T16:02:18.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307750",
+      "collectedAt": "2026-12-31T01:42:41.588Z",
+      "bodySnippet": "\r\n<img alt=\"LPG 대형저장탱크 앞에 탱크로리가 주차해 있다./신영균 기자\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307750_181219_5451.jpg\" />\r\nLPG 대형저장탱크 앞에 탱크로리가 주차해 있다./신영균 기자\r\n\r\n\r\n\r\n[투데이에너지 신영균 기자]&nbsp;E1에 이어 SK가스도 2027년 1월 국내 LPG 공급가격을 동결했다. 당초 SK가스는 31일 결정할 것으로 확인됐으나 30일 이를 발표했다. 이는 LPG 가격이 하향 수렴하는 구조에 따른 것으로 분석된다. 앞서 E1이 먼저 2027년 1월 국내 LPG 공급가격을 동결한 상황이라 SK가스 입장에서는 사실상 선택의 여지가 없었다고 볼 수 있다.\r\n\r\nSK가스는 가격 동결과 인하 중 하나를 선택할 수밖에 없는 상황이라 전자를 결정한 것으로 보인다. 이에 따라 SK가스는 가정&middot;상업용 프로판은 kg당 1625.73원, 산업용 프로판은 1632.33원, 차량용 부탄은 kg당 1861.54원에 공급하게 됐다. E1과 SK가스는 이번 결정으로 12월에 이어 2개월 연속 가격을 동결하게 됐다.\r\n\r\n한편 E1과 SK가스는 최근 국제유가 하락세, 원&middot;달러 환율 하향 안정세 속에서 정부가 이달 12일 00시부터 적용된 &#39;13차 석유제품 최고 가격&#39;을 휘발유&middot;경유&middot;등유 모두 리터당 60원 인하한 것을 이번 가격 결정 과정에서 고려했을 것으로 보인다. 이러한 상황에서 정부는 30일인 오늘 LPG 부탄에 대한 &#39;판매 부과금 면제&#39; 조치를 2027년 2월까지 2개월 연장했다. 이 또한 양사는 참고했을 가능성이 크다.\r\n\r\nE1과 SK가스의 이번 결정으로 국내 LPG 공급가격은 2개월 연속 동결 행보를 보이게 됐다. 주목할 만한 점은 내년 2월에는 &#39;설 명절&#39;이 있어 정부가 서민 물가 대책을 발표하고 민생 경제 안정을 강조할 것은 기정사실이다. 이에&nbsp;향후 특별한 변수가 없는 한 국내 LPG 공급가격은 3개월 연속 동결될 가능성이 커 보인다.\r\n\r\n■ 용어 설명\r\n\r\n판매 부과금 = LPG 수급 안정과 안전관리 등에 필요한 재원을 마련하기 위해 LPG 판매 시 부과하는 부담금"
+    },
+    {
+      "id": "718f86f4-43a7-4dc1-8695-e26ef1837066",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "가스공사, 현장 소통·안전 중심 현장 경영 박차",
+      "titleOriginal": null,
+      "summary": "한국가스공사 홍의락 사장이 서울지역본부에서 네 번째 현장 소통 간담회 'KOGAS & Tomorrow'를 개최하고 현장 경영을 강화했다. 홍 사장은 '가스는 전기다'라는 철학을 바탕으로 LNG 도입 경제성 제고, AI 네이티브 에너지 기업 전환, 동절기 위험공종 관리 및 스마트 안전장비 활용 등 안전 경영을 강조했다.",
+      "topics": [
+        "전력 인프라",
+        "에너지원"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T15:48:07.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307746",
+      "collectedAt": "2026-12-31T01:42:46.464Z",
+      "bodySnippet": "\r\n<img alt=\"홍의락 사장(사진 중앙)이  29일 서울지역본부에서 열린 현장 소통 간담회 ‘KOGAS &amp; Tomorrow’에서 직원들과 대화를 하고 있다./가스공사 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307746_181216_3848.jpg\" />\r\n홍의락 사장(사진 중앙)이&nbsp;&nbsp;29일 서울지역본부에서 열린 현장 소통 간담회 &lsquo;KOGAS &amp; Tomorrow&rsquo;에서 직원들과 대화를 하고 있다./가스공사 제공\r\n\r\n\r\n\r\n[투데이에너지 신일영 기자] 가스공사가 네 번째 현장 소통 간담회를 열고 직원들과의 소통을 통한 현장경영 강화에 나섰다.\r\n\r\n한국가스공사(사장 홍의락)는 현장 경영의 일환으로 지난 29일 서울지역본부에서 본부 전 직원과 함께 현장 소통 간담회 &lsquo;KOGAS &amp; Tomorrow&rsquo;를 개최했다고 밝혔다.&middot;\r\n\r\n&lsquo;KOGAS &amp; Tomorrow&rsquo;는 경영진이 사업소를 직접 찾아 가스공사의 경영 목표와 현안을 공유하고 직원들의 애로&middot;건의사항을 듣는 소통 프로그램으로, 지난 10월 강원지역본부와 인천기지본부, 지난 23일 통영기지본부에 이어 이번이 네 번째다.\r\n\r\n네 차례 간담회는 직원들이 자유롭게 묻고 홍 사장이 직접 답하는 질의응답 중심으로 진행됐다.\r\n\r\n홍 사장은 취임 때부터 강조해 온 &lsquo;가스는 전기다&rsquo;의 의미를 설명하며, &ldquo;가스가 저렴하고 원활하게 공급돼야 국가 경쟁력이 확보된다&rdquo;라며, &ldquo;재생에너지 변동에 기민하게 대응해 전력계통 안정을 뒷받침한다는 사명감을 가져 달라&rdquo;고 말했다.\r\n\r\n미래 경쟁력 강화 방안으로는 LNG 도입 경제성을 높일 트레이딩 역량 강화와 &lsquo;AI 네이티브 에너지 기업&rsquo; 전환을 제시했다.\r\n\r\n이와 관련해 &ldquo;AI는 기술이기 이전에 문화&rdquo;라며, &ldquo;임직원이 함께 방향을 모색해 현장에 맞는 AI 활용 해법을 만들어 나가자&rdquo;라고 말했다.\r\n\r\n안전 경영 강화를 위한 현장 점검과 논의도 병행됐다.\r\n\r\n동절기 위험공종 관리대책과 스마트 안전장비 활용, 작업 전 안전점검회의 시각화 등 우수사례를 공유하고, 위험 상황 시 즉시 작업을 멈출 수 있는 현장 문화 정착에 힘쓰기로 했다.\r\n\r\n앞으로 국내외 전 사업장을 순차적으로 방문해 내년 상반기 내 현장 간담회를 완료하고, 현장에서 제기된 건의사항의 이행 여부를 지속 점검할 계획이다.\r\n\r\n홍의락 사장은 &ldquo;직원들의 의견을 많이 듣고 가스공사의 미래를 위한 탄탄한 디딤돌을 함께 놓아 가겠다&rdquo;라며, &ldquo;가스공사가 대한민국 에너지의 근간이자 에너지 플랫폼이 될 수 있도록 직원들과 함께 길을 찾아 나가겠다&rdquo;라고 말했다.\r\n\r\n■ 용어설명\r\n\r\n위험공종&nbsp;: 사고 발생 가능성이 높아 특별한 안전관리가 필요한 공사 작업."
+    },
+    {
+      "id": "cd7e260a-fe33-410a-9be9-83292ed5a8dd",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "SGC에너지, 자회사 소수지분 매각 완료… AIDC 사업 박차",
+      "titleOriginal": null,
+      "summary": "SGC에너지가 자회사 SGC그린파워 소수지분 매각 대금 2000억 원의 입금을 완료하며 자산 효율화를 달성했다. 이를 바탕으로 확보한 재원을 활용해 60MW 규모의 1차 AI 데이터 센터(AIDC) 사업 추진에 속도를 내고 2차 사업 준비에 박차를 가할 계획이다.",
+      "topics": [
+        "ESG·탄소중립",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-12-30T15:46:09.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307748",
+      "collectedAt": "2026-12-31T01:42:52.781Z",
+      "bodySnippet": "\r\n<img alt=\"SGC에너지 CI / SGC에너지 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307748_181218_4416.jpg\" />\r\nSGC에너지 CI / SGC에너지 제공\r\n\r\n\r\n\r\n[투데이에너지 김병민 기자]&nbsp;친환경 종합에너지 기업(대표 이복영, 이우성, 박준영) SGC에너지는 자회사 SGC그린파워 소수지분 매각 대금 2000억 원이 입금되면서 해당 거래가 종료되었다고 30일 밝혔다.\r\n\r\nSGC에너지는 이번 자산 효율화를 통해 AI 데이터 센터(AIDC) 사업 기반을 한층 강화할 계획이다. 현재 60MW(1차) 사업은 지난 10월 착공에 돌입해 현재 공정률이 25%를 넘어섰다. 2028년 1분기 상업 가동을 목표로 1차 사업을 성공적으로 추진하고 있는 만큼, 기확보한 부지를 바탕으로 사업 역량, 실행력 그리고 재무 안정성 등을 앞세워 2차 사업에 박차를 가할 방침이다.&nbsp;\r\n\r\n2차 AI데이터센터 사업의 구체적인 청사진 발표는 2027년 초를 목표로 하고 있다.\r\n\r\nSGC에너지는 지난 12월 15일 노앤파트너스를 대상으로 SGC그린파워 보유 주식 550만 2972주의 매각을 결정했다. 이번 처분 주식은 SGC그린파워 총 발행주식 수의 47.4%에 해당하며, SGC에너지는 SGC그린파워에 대한 경영권을 유지한다.&nbsp;\r\n\r\n매각 대금 2000억 원이 입금되면서, 지분 거래는 정상적으로 완료되었고, SGC에너지는 SGC그린파워 지분 47.6%를 보유하게 됐다.\r\n\r\n이우성 SGC에너지 대표이사 부회장은 &ldquo;미래 성장축으로 AIDC 사업을 육성하고 있는 만큼, 급변하는 산업 생태계에 기민하게 대응하며 AI 인프라 시장을 주도하는 글로벌 AIDC 리딩 기업으로 자리매김하겠다&rdquo;고 전했다."
+    },
+    {
+      "id": "8ca7886f-4e53-4716-b69d-c5c9896bd01a",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전력거래소, REC 거래시장 ‘열림e-원패스’ 도입",
+      "titleOriginal": null,
+      "summary": "전력거래소는 재생에너지 공급인증서(REC) 거래시장 참여자의 행정적 부담을 줄이기 위해 서류 제출과 관리자 승인 없이 실시간으로 자동 가입 및 검증이 가능한 '열림e-원패스' 서비스를 30일부터 시행한다. 이를 통해 국세청 및 금융기관과의 시스템 연계로 소규모 발전사업자 등의 시장 진입 편의성이 대폭 향상될 것으로 기대된다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T15:44:41.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307747",
+      "collectedAt": "2026-12-31T01:42:54.248Z",
+      "bodySnippet": "\r\n<img alt=\"전력거래소가 30일부터 ‘열림e-원패스(One-Pass)’ 서비스를 시행한다. /전력거래소 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307747_181217_4329.png\" />\r\n전력거래소가 30일부터&nbsp;&lsquo;열림e-원패스(One-Pass)&rsquo; 서비스를 시행한다. /전력거래소 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;전력거래소(이사장 김성진)는 재생에너지 공급인증서(REC) 거래시장 참여자의 행정적 부담을 덜고 시장 진입 편의성을 획기적으로 높이기 위해 30일부터 회원가입 및 현물시장 참여 절차를 대폭 간소화한 &lsquo;열림e-원패스(One-Pass)&rsquo; 서비스를 시행한다고 밝혔다.&nbsp; &nbsp;\r\n\r\n그동안 발전사업자 등 거래회원이 신재생원스톱 통합포털과 REC 거래시스템에 참여하기 위해서는 사업자등록증, 거래 계좌 개설용 통장 사본 등 각종 증빙서류를 직접 발급받아 스캔&middot;업로드해야 했으며, 이후 거래소 담당자의 서류 검토와 최종 승인 절차를 기다려야 하는 번거로움이 있었다.\r\n\r\n이번에 새롭게 도입되는 &lsquo;열림e-원패스&rsquo;는 국세청 및 금융기관과의 실시간 시스템 연계를 통해 별도의 서류 제출이나 관리자 승인 절차 없이 등록 완료 즉시 거래에 참여할 수 있도록 설계된 원스톱 자동화 서비스다.\r\n\r\n주요 간소화 절차는 총 3단계로 구성된다. 먼저 회원가입 시 국세청 정보로 사업자 정보를 실시간 확인한 뒤 즉시 회원사 정보 가입 단계로 넘어간다. 회원사 정보 등록 단계에서는 기존 회원사 입력 대비 국세청 연동 정보를 통해 과세 및 면세 여부가 자동으로 반영됨과 동시에 회원가입이 완료된다. 마지막으로 현물시장 참여자의 거래 계좌 등록&middot;변경 시에는 기존 계좌 서류 등록 대비 사업자 정보 및 금융기관 연계를 통해 계좌번호와 예금주 일치 여부를 자동으로 검증한다. 다만, 현물시장에 정상적으로 참여하기 위해서는 회원가입 이후 &lsquo;회원사정보 등록&rsquo;과 &lsquo;거래계좌 등록&rsquo; 절차를 모두 완료해야 한다.\r\n\r\n전력거래소 김성진 이사장은 &ldquo;이번 열림e-원패스 도입으로 소규모 발전사업자를 비롯한 시장 참여자들의 서류 준비 부담과 대기 시간이 크게 줄어들 것으로 기대한다&rdquo;라며&nbsp;&ldquo;앞으로도 디지털 기반의 행정 혁신을 지속 추진해&nbsp;재생에너지 중심의 에너지 대전환에 기여하고, 국민과 기업이 체감할 수 있는 안정적이고 편리한 전력&middot;신재생에너지 거래 환경을 조성해 나가겠다&rdquo;라고 말했다."
+    },
+    {
+      "id": "037eee41-e490-4065-96ca-e201e00fbe6c",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "기후부-고노부, 석탄발전 노동자 고용 안정 ‘맞손’",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부와 고용노동부가 발전 5사 등 11개 관계기관과 함께 '석탄발전 노동자 고용안정을 위한 업무협약'을 체결했다. 2040년까지 총 60기의 석탄화력발전소가 순차적으로 폐지될 예정인 가운데, 정부는 내년 9월 특별법 시행 전부터 선제적으로 고용안정 지원체계를 구축하고 직무전환 및 맞춤형 지원에 나선다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T15:31:05.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307744",
+      "collectedAt": "2026-12-31T01:42:58.773Z",
+      "bodySnippet": "\r\n<img alt=\"한국서부발전 태안 석탄화력발전소(맨오른쪽 터빈과 연돌이 지난해 12월 폐지된1호기) /한국서부발전 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307744_181215_271.jpg\" />\r\n한국서부발전 태안 석탄화력발전소(맨오른쪽 터빈과 연돌이 지난해 12월 폐지된1호기) /한국서부발전 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;기후에너지환경부(장관 김성환)와 고용노동부(장관 김영훈)는 30일 한국전력 남서울본부(서울 영등포구 소재)에서 한국남동발전 등 발전 5사, 지방 고용노동관서 및 고용노동부 6개 산하기관 등과 함께 &lsquo;석탄발전 노동자 고용안정을 위한 업무협약&rsquo;을 체결했다.&nbsp;&nbsp;\r\n\r\n지난 16일 발표된 &lsquo;석탄발전 폐지 및 지원 로드맵&rsquo;에 따르면 지난해 태안 1호기를 시작으로 2027년에는 하동&middot;보령&middot;삼천포에서 석탄화력발전소 7기가 폐지되며, 2040년까지 총 60기가 순차적으로 폐지될 예정이다.\r\n\r\n&lsquo;석탄화력발전소 노동자 및 폐지지역 지원 특별법&rsquo; 시행이 내년 9월로 예정되어 있으나, 고용노동부와 기후에너지환경부 및 11개 관계기관은 법 시행 이전부터 노동자의 고용안정 지원에 공백이 발생하지 않도록 선제적으로 지원체계를 구축해야 한다는 데 뜻을 모았다.\r\n\r\n이번 협약의 주요 내용을 보면 첫째, 석탄화력발전소 폐지 일정을 체계적으로 수립하고 노동자들에게 적시에 안내한다. 발전소별 폐지 일정을 구체화하고 영향이 예상되는 노동자들에게 사전 안내하고 의견을 수렴해 향후 고용변화에 대한 불확실성을 줄이고 체계적인 대응 기반을 마련한다.\r\n\r\n둘째, 발전소 폐지에 따른 영향을 받는 노동자 현황을 상세히 파악하고 발전사 및 협력사의 차질 없는 인재 운용을 지원한다. 폐지가 예정된 발전소와 그 협력사에 종사하는 노동자 현황을 면밀하게 파악하고, 직무전환&middot;재배치 등 인재 운용계획을 수립&middot;점검한다. 발전사 및 협력사 간 인재 운용을 연계하는 공동 전환체계 구축을 지원하고, 개인별 찾아가는 고용서비스를 제공할 수 있도록 노사와 함께 고용정보 데이터베이스(DB)를 구축한다.\r\n\r\n셋째, 현장 수요에 기반한 맞춤형 지원방안을 마련한다. 직무훈련, 이&middot;전직 지원, 창업 지원, 상담 및 프로파일링 등 현장 수요를 기반으로 맞춤형 지원을 제공한다. 특히 지난 8일 신청 접수를 시작한 &lsquo;정의로운전환 특별지구&rsquo; 제도를 중심으로, 지역이 원하는 고용안정&middot;대체산업 육성 등을 관계 부처가 일괄 지원한다. 발전소 폐지 예정 지역의 고용노동관서는 &lsquo;고용안정추진단&rsquo;을 구성&middot;운영해 고용정보 데이터베이스(DB)를 기반으로 한 명의 노동자도 놓치지 않는 촘촘한 현장 밀착형 지원을 제공한다.\r\n\r\n넷째, 노사&middot;지역 등 이해관계자 대화를 위한 소통&middot;협력체계를 운영한다. 중앙과 지역 단위의 중층적 소통&middot;협력 체계를 구축해 석탄발전산업 전환에 따른 영향을 받는 당사자들의 목소리를 경청한다. &lsquo;국가기후위기대응위원회&rsquo;, &lsquo;산업전환고용안정전문위원회&rsquo;, &lsquo;정의로운전환협의체&rsquo;, &lsquo;지역 노사민정협의회&rsquo; 등 대화기구 간 유기적 연계를 강화하고, 논의 결과의 정책 반영을 통해 대화의 효능감을 높여 나간다.\r\n\r\n김성환 기후에너지환경부 장관은 &ldquo;석탄발전 폐지는 단순히 발전소의 문을 닫는 것이 아니라 지역산업과 일자리를 지속가능한 방향으로 전환하는 과정&rdquo;이라며 &ldquo;이번 협약을 시작으로 기존 석탄발전 인프라를 활용한 재생에너지 중심의 대체사업을 적극 발굴하고, 노동자들이 쌓아온 숙련과 경험이 새로운 일자리로 이어질 수 있도록 고용노동부 및 발전공기업과 긴밀히 협력해 나가겠다&rdquo;라고 밝혔다.\r\n\r\n김영훈 고용노동부 장관은 &ldquo;석탄발전 산업이 전환되더라도, 노동자의 일자리와 삶은 흔들리지 않아야 한다&rdquo;라며 &ldquo;발전사와 협력사 노동자 모두가 쌓아온 숙련과 경험을 살려 앞으로도 계속 일할&nbsp;수 있도록 정부가 든든하게 뒷받침하겠다&rdquo;라고 밝혔다."
+    },
+    {
+      "id": "1c70a055-cb1a-42d2-9d5a-081d5d5030d0",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "광명시, 2030년까지 배달용 전기이륜차 300대 보급",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부와 광명시, 민간 기업들이 협력하여 2030년까지 광명시 배달기사에게 전기이륜차 300대 이상을 보급하는 '녹색배달 확산을 위한 업무협약'을 체결했다. 정부는 국비보조금 인센티브를 최대 50%까지 확대하고 배터리 교환형 충전시설(BSS) 설치를 지원하며, 참여 기업들은 배터리 구독료 할인 및 충전시설 확충에 협력한다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T15:29:19.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307743",
+      "collectedAt": "2026-12-31T01:43:06.330Z",
+      "bodySnippet": "\r\n<img alt=\"제주국제전기차엑스포에 풀품된 전기이륜차./ 디엔에이모터스 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307743_181213_1951.jpg\" />\r\n제주국제전기차엑스포에 풀품된 전기이륜차./ 디엔에이모터스 제공\r\n\r\n\r\n\r\n[투데이에너지 김원빈 기자] 기후에너지환경부가 정부와 지방자치단체, 기업 간 협력을 통해 배달용 전기이륜차 보급 확대에 나선다.\r\n\r\n기후에너지환경부는 30일 광명시청에서 광명시와 우아한형제들, 코리아경기도주식회사, LG에너지솔루션, 대동모빌리티, 썬더크루 등과 &lsquo;녹색배달 확산을 위한 업무협약&rsquo;을 체결했다.\r\n\r\n이번 협약은 한국형 녹색 대전환(K-GX)의 대표사업인 &lsquo;플랫폼 기반 녹색배달 생태계 조성&rsquo;을 현장에 적용하는 첫 사례다. 참여기관은 2030년까지 광명시 배달기사에게 전기이륜차 300대 이상을 보급하기로 했다.\r\n\r\n기후에너지환경부는 구매 국비보조금 인센티브를 기존 최대 10%에서 50%로 높이고 배터리 교환형 충전시설(BSS) 설치를 지원한다. 내연이륜차 폐차 후 전기이륜차를 구매하면 국비 30만원도 추가 지원한다.\r\n\r\n광명시는 지방비 보조금 확대와 배달 실적에 따른 지역화폐 인센티브를 추진한다. LG에너지솔루션은 배터리 구독료 할인과 충전시설 확충에 협력하며, 대동모빌리티는 전기이륜차 공급과 사후관리를 맡는다. 배달플랫폼사들은 전환 홍보와 안전교육을 지원한다.\r\n\r\n기후에너지환경부는 광명시를 시작으로 2027년 서울시와도 협력을 강화해 녹색배달 모델을 전국으로 확대할 계획이다."
+    },
+    {
+      "id": "a2e690df-1c5a-4200-a9f9-61a782d1fc87",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "HFCs 감축 흐름 속 주요국 규제 속도 '난류'",
+      "titleOriginal": null,
+      "summary": "유럽연합(EU)의 F-Gas 규정 강화와 미국의 AIM법 재검토가 맞물리며 글로벌 냉매 규제가 새로운 국면에 접어들었습니다. EU는 한시적 개별 유예를 통해 속도를 완충하는 반면, 미국은 2023년 소송 이후 기술전환 재검토 규정을 통해 일부 품목의 전환 시한을 연기하고 재고 활용 여지를 두는 등 대륙별로 상반된 대응 양상을 보이고 있습니다.",
+      "topics": [
+        "시장·가격 동향",
+        "에너지원"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T15:29:19.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307641",
+      "collectedAt": "2026-12-31T01:43:10.788Z",
+      "bodySnippet": "\r\n<img alt=\"EU F-Gas 쿼터 축소와 미국 AIM법 재검토가 맞물리며 글로벌 냉매 규제가 새 국면에 접어들었다 / AI 이미지\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307641_181211_1557.png\" />\r\nEU F-Gas 쿼터 축소와 미국 AIM법 재검토가 맞물리며 글로벌 냉매 규제가 새 국면에 접어들었다 / AI 이미지\r\n\r\n\r\n\r\n&nbsp;\r\n\r\n[투데이에너지 임정훈 기자] 글로벌 냉매 규제가 HFCs 감축이라는 큰 방향은 같아도 대륙별 체감 온도는 사뭇 다르다. 유럽연합(EU)의 F-Gas 규정(2024/573)이 연차마다 장비를 제한하고 쿼터를 축소하는 식으로 시장에 압력을 가하는 한편, 미국 AIM법은 할당량 감축과 기술 전환 기준을 병행하며 속도 조절에 들어가는 모습이다.&nbsp;\r\n\r\n특히 미국은 지난 7월 &#39;기술전환 재검토 규정&#39;이 발효되면서 속도 조절&nbsp;색채가 뚜렷해졌다. 지난 2023년 업계의 행정 재심&nbsp;청원과 소송이 이어진 뒤 개정안 공개를 거친 결과다. 개정된 내용에 따라&nbsp;산업용 칠러나 실험기기 등 일부 품목의 전환 시한이 미뤄지고, 일부 냉동 부문에는 과도기 GWP 상한이 생겼다.&nbsp;주거, 경상용 공조, 히트펌프 분야에서는 2025년 1월 1일 이전 제조 및 수입 재고의 설치 기한을 없애 활용 여지를 남겼다.&nbsp;\r\n\r\n유럽연합(EU)은 감축 골격을 유지한 채, 현장에서 병목이 생기는 일부 품목&middot;용도에 한해 집행위 이행규정이나 결정으로 기간 한정 예외를 여는 방식으로 대응하고 있다. 미국이 규칙 자체의 전환 시한과 재고 기준을 다시 조율하는 쪽이라면&nbsp;유럽은 본문 틀을 둔 채 &#39;한시적 개별&nbsp;유예&#39;로 속도를 완충하는 구도다.\r\n\r\n2027년부터는 규제 문구가 실제 수급&middot;출하 일정으로 전환된다. 유럽은&nbsp;F-Gas 규정(2024/573)에 따라 2027년 1월 1일부터 소형&middot;중형 히트펌프와 공조기기의 신품 출시 제한과 쿼터 축소가 본격화되는 만큼, 업계는 개별 유예 대상 확인과 정비 냉매 확보를 서둘러야 한다. 특히 HFCs 감축을 위해 R-290(프로판) 등 L-GWP, 자연 냉매로 옮겨 갈수록 쿼터 규제와 충전량&middot;안전&middot;인증 기준이 겹치며 현장 병목이 커질 수 있다.\r\n\r\n즉시 대응이 필요한 유럽 시장과 달리,&nbsp;미국은 재검토와 재고 활용 여지 속에 관망 내지 소진 국면에 가깝다. 재고 소진 뒤에는 할당량 축소와 후속 기준이 다시 맞물리는 만큼,&nbsp;공조&middot;칠러&middot;히트펌프의 전환 일정과 정비와 안전, 수급 변수를 미리 점검해야 한다."
+    },
+    {
+      "id": "2f27f5fb-9e20-45c7-98a5-93169c06c0f4",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "정부, 차량용 부탄 '판매 부과금 면제' 2개월 연장 고시",
+      "titleOriginal": null,
+      "summary": "정부가 중동 전쟁 등으로 인한 LPG 부탄 국제 가격 인상과 국민 물가 부담을 완화하기 위해 차량용 부탄 '판매 부과금 면제' 조치를 2027년 2월까지 2개월 연장했다. 이후 2027년 3월 1부터는 톤당 6만 2283원의 판매 부과금이 다시 부과될 예정이다. 이번 조치로 LPG 트럭과 택시 운전자 등의 연료비 부담이 일정 부분 완화될 것으로 기대된다.",
+      "topics": [
+        "정책·규제",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T15:11:24.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307737",
+      "collectedAt": "2026-12-31T01:43:16.117Z",
+      "bodySnippet": "\r\n<img alt=\"서울 강남 지역에서 영업 중인 LPG 충전소로 택시들이 들어가고 있다./신영균 기자\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307737_181199_5717.jpg\" />\r\n서울 강남 지역에서 영업 중인 LPG 충전소로 택시들이 들어가고 있다./신영균 기자\r\n\r\n\r\n\r\n[투데이에너지 신영균 기자]&nbsp;정부가 LPG 부탄에 대한 &#39;판매 부과금 면제&#39; 조치를 2027년 2월까지 2개월 연장했다. 다만 2027년 3월부터는 톤당 6만 2283원이 부과될 예정이다. 부탄 판매 부과금은 이를 판매하는 석유 정제업자와 석유제품 수출입업자가 대상인 제도다. 이에 LPG 판매사업자가 소비자에게 부탄을 판매하는 과정에서 직접 납부하는 부과금과는 다르다.\r\n\r\n산업통상부는 최근&nbsp;&#39;석유 및 석유대체연료 수입&middot;판매 부과금 징수, 징수 유예 및 환급에 관한 고시&#39;를 일부 개정하고 30일&nbsp;&#39;제2026-238호&#39;로 확정해 발표했다. 이번 개정 고시에는 LPG 부탄 &#39;판매 부과금 면제&#39; 기한과 부과 재개 시점 및 단가가 명시됐다. 고시 제8조 제2항 제3호에 따르면 부탄 판매 부과금은 2027년 2월 28일까지 면제된다.\r\n\r\n이어 2027년 3월 1일부터는 톤당 6만 2283원의 판매 부과금을&nbsp;다시 부과할&nbsp;예정이다. 이에 앞서 기획예산처는 이달 24일 &#39;제7차 부담금 운용 심의위원회&#39;를 개최해 LPG 부탄 판매 부과금 면제를 연장한다고 밝혔다. 이는 부탄 국제 가격이 인상됨에 따라 국민 물가 부담 완화를 위해 의결한 조치다.\r\n\r\n한편 올해 2월 28일 중동 전쟁 발발로 호르무즈 해협이 전면 봉쇄됐다. 그 결과 지난 4월 LPG 수입 가격은 프로판이 톤당 205달러, 부탄이 톤당 260달러로 폭등했다. 이에 국내 LPG 공급 가격이 인상됐다. 특히 차량용 부탄 가격은 상승 압력이 지속 작동했다. 중동 전쟁이 발발한 2월 28일 리터당 997.68원이던 차량용 부탄 가격은 7월 8일 1135.53원으로 인상됐다. 정부는 이에 대응해 LPG 관련 세제 지원을 확대했다. LPG 부탄 &#39;판매 부과금 면제&#39; 조치도 이 가운데 하나였다.&nbsp;&nbsp;\r\n\r\n정부는 7월 말 차량용 부탄 &#39;판매 부과금&#39;을 연말까지 한시적으로 면제하는 내용이 핵심인 &#39;석유 및 석유대체연료 사업법 시행령 개정안&#39;을 공포 후 시행했다. 이에 따라 차량용 LPG 부탄 가격이 리터당 12.62원 하락했다. 한국석유공사가 운영하는 오피넷에 따르면 7월 29일 리터당 1135.37원이던 차량용 부탄 전국 평균가격은 하루 뒤인 30일 1122.75원으로 하락했다. 비록 2개월 간의 단기적 조치이나 부탄에 대한 &#39;판매 부과금 면제&#39;가 2027년 2월까지 연장돼 LPG 트럭과 택시 운전자 등은 연료비 부담을 일정 부분 덜 수 있게 됐다.\r\n\r\n■ 용어 설명\r\n\r\n판매 부과금 = LPG 수급 안정과 안전관리 등에 필요한 재원을 마련하기 위해 LPG 판매 시 부과하는 부담금"
+    },
+    {
+      "id": "f15fdd97-e306-4c0b-8203-6d0bc9959e32",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "전기안전공사, 안전한국훈련 5년 연속 우수기관 선정",
+      "titleOriginal": null,
+      "summary": "한국전기안전공사가 행정안전부의 '2026년 재난대응 안전한국훈련' 평가에서 5년 연속 우수기관으로 선정됐다. 공사는 집중호우에 따른 산사태와 건물 붕괴를 가정해 정읍시 등 19개 유관기관과 합동으로 초기 대응부터 피해복구까지의 재난대응 전 과정을 점검했다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T14:53:04.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307735",
+      "collectedAt": "2026-12-31T01:43:22.380Z",
+      "bodySnippet": "\r\n<img alt=\"한국전기안전공사 재난대응 안전한국훈련 유튜브 중개 영상 /한국전기안전공사 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307735_181198_5152.png\" />\r\n한국전기안전공사 재난대응 안전한국훈련 유튜브 중개 영상 /한국전기안전공사 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국전기안전공사(사장 남화영)가 &lsquo;2026년 재난대응 안전한국훈련&rsquo; 평가에서 5년 연속 우수기관으로 선정됐다.\r\n\r\n행정안전부는 범국가적 재난대응 역량 강화를 위해 시&middot;군&middot;구와 공공기관 등을 대상으로 매년 실시하는 &lsquo;재난대응 안전한국훈련&rsquo;의 평가 결과를 지난 29일 발표했다. 올해 평가는 기관장의 위기상황 의사결정 능력과 재난대응체계의 현장 작동성을 중심으로 이뤄졌다.\r\n\r\n공사는 올해 집중호우에 따른 산사태와 전기안전인재개발원 건물 붕괴 상황을 가정해 공사 최초로 지자체와 합동훈련을 실시했다. 정읍시 등 19개 유관기관이 참여한 가운데, 초기 대응부터 인명구조와 피해복구까지 재난대응 전 과정을 점검했다.\r\n\r\n특히 재난안전통신망(PS-LTE)과 본사&middot;재난현장&middot;유튜브 3원 중계를 활용해 현장 상황을 신속하게 전달하고, 피해자 가족 지원과 심리 안정 등 수습단계까지 훈련을 확대했다.\r\n\r\n남화영 사장은 &ldquo;5년 연속 우수기관 선정은 실전 중심의 재난대응체계 구축과 유관기관 간 긴밀한 협력을 통해 이뤄낸 성과&rdquo;라며 &ldquo;앞으로도 선제적인 재난예방과 현장 대응역량 강화를 통해 국민의 생명과 재산을 보호하는 데 최선을 다하겠다&rdquo;라고 말했다."
+    },
+    {
+      "id": "37414b75-9268-42c6-ac88-d1b9b23e0ba5",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "서부발전, 2040년까지 태안 청정에너지 개발단지 전환",
+      "titleOriginal": null,
+      "summary": "한국서부발전이 석탄화력발전소 폐지 이후의 태안 발전단지를 2040년까지 청정에너지 개발단지로 전환하는 중장기 계획을 발표했다. 태양광과 풍력을 포함한 2.1GW 규모의 재생에너지 설비를 구축하고, 주민참여형 사업을 통해 연간 약 400억 원의 이익을 지역사회와 공유할 계획이다.",
+      "topics": [
+        "에너지원",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T14:45:00.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307733",
+      "collectedAt": "2026-12-31T01:43:31.617Z",
+      "bodySnippet": "\r\n<img alt=\"‘태안 지역상생형 청정에너지 개발단지 전환 토론회’ 참석자들이 기념사진을 촬영하고 있다. /한국서부발전 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307733_181196_4424.jpg\" />\r\n&lsquo;태안 지역상생형 청정에너지 개발단지 전환 토론회&rsquo; 참석자들이 기념사진을 촬영하고 있다. /한국서부발전 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자] 한국서부발전은 지난 29일 충남 태안 본사에서 &lsquo;태안 지역상생형 청정에너지 개발단지 전환 토론회&rsquo;를 개최했다고 30일 밝혔다.&nbsp; &nbsp;&nbsp;\r\n\r\n이번 토론회는 석탄화력발전소 폐지에 따른 유휴부지와 기존 발전 인프라의 활용 방안을 공유하고 청정에너지 사업과 연계해 지역경제의 새로운 성장동력을 확보하기 위해 마련됐다.\r\n\r\n서부발전은 이날 2040년까지 태안발전단지를 지역상생형 청정에너지 개발단지로 전환하는 중장기 계획을 발표했다. 친환경 발전단지 기반 구축을 시작으로 재생에너지 사업을 확대하고 무탄소 발전 거점으로 도약하는 단계별 전환 전략을 제시했다.\r\n\r\n특히 태양광&middot;풍력 등 약 2.1기가와트(GW) 규모의 재생에너지 발전설비를 확보하고 주민참여형 재생에너지 사업을 통해 연간 약 400억 원 상당의 이익을 지역사회와 공유할 기반을 마련한다는 구상이다.\r\n\r\n이어 석탄화력발전소 폐지 부지 활용에 관한 전문가 발표가 진행됐으며, 참석자들은 청정에너지 개발단지 조성 방향과 지역상생 방안을 논의했다.\r\n\r\n이정복 서부발전 사장은 &ldquo;석탄화력발전소 폐지가 지역의 위기가 아닌 새로운 성장 기회가 되도록 지역사회와 긴밀히 협력해 대체 사업을 추진하겠다&rdquo;라며 &ldquo;태안을 청정에너지 산업의 거점으로 육성하고 에너지전환의 성과가 지역사회의 지속가능한 발전으로 이어지도록 힘쓰겠다&rdquo;라고 말했다."
+    },
+    {
+      "id": "37b11b34-60e9-48d6-a3f6-ed7b405723df",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 발전운영 혁신 경진대회 개최",
+      "titleOriginal": null,
+      "summary": "한국남부발전이 전사적 설비신뢰도와 안전관리 수준 향상을 위해 8개 빛드림본부가 참여하는 '2026년 발전운영 혁신 우수사례 경진대회'를 개최했다. 이번 대회에서는 설비 개선 및 안전사고 예방 사례 등이 공유되었으며, 남제주빛드림본부의 '남제주 트리플 헌터스 프로젝트'가 대상을 수상했다.",
+      "topics": [],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T14:20:10.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307728",
+      "collectedAt": "2026-12-31T01:43:38.473Z",
+      "bodySnippet": "\r\n<img alt=\" ‘2026년 발전운영 혁신 우수사례 경진대회’ 참석자들이 기념사진을 촬영하고 있다. /한국남부발전 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307728_181187_1821.png\" />\r\n&lsquo;2026년 발전운영 혁신 우수사례 경진대회&rsquo; 참석자들이 기념사진을 촬영하고 있다. /한국남부발전 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국남부발전(사장 김준동, 이하 &lsquo;남부발전&rsquo;) 기술안전본부는 지난 29일 본사 강당에서 전사 설비신뢰도와 안전관리 수준을 높이기 위해 &lsquo;2026년 발전운영 혁신 우수사례 경진대회&rsquo;를 개최했다고 30일 밝혔다.\r\n\r\n이번 경진대회 발표 분야는 △설비신뢰도 개선사례 △안전관리 우수사례 △기타혁신사례로 구성됐다. 하동&middot;신인천 등 8개 빛드림본부는 사업소별 설비 특성과 운전 여건을 고려한 맞춤형 개선 사례를 현장적용 성과와 확산 가능성을 중심으로 차례로 발표하며 경합을 펼쳤다.\r\n\r\n올 한 해 현장에서 발굴한 설비 취약개소 선제적 관리방안, 작업절차 개선 등을 통한 안전사고 예방노력, 운전효율과 신뢰도를 동시에 높인 개선사례가 집중적으로 조명되었고, 단순한 경연을 넘어 전사적 기술교류와 학습의 장으로 의미를 더했다.\r\n\r\n8개 빛드림본부의 발전운영 혁신사례를 평가한 결과, 남제주빛드림본부가 &lsquo;남제주 트리플 헌터스 프로젝트(Triple Zero)&rsquo;로 대상을 수상했다. 수상 빛드림본부에는 사장상 등의 포상이 수여됐다.\r\n\r\n남부발전 서성재 기술안전부사장은 &ldquo;이번 경진대회는 8개 빛드림본부가 각자의 현장에서 고민하고 실천해 온 발전운영 혁신 성과를 한자리에 모아 공유한 뜻깊은 자리&rdquo;라며&nbsp;&ldquo;앞으로도 설비신뢰도 제고와 철저한 안전관리를 최우선 가치로 삼아 국민에게 안정적으로 전력을 공급하고 무고장&middot;무재해 사업장을 실현하는 데 전사적 역량을 집중하겠다&rdquo;라고 말했다."
+    },
+    {
+      "id": "b75d6fb1-66e0-43ec-a861-af6d6ef907d2",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "기후부, 2027년 취·양수장 개선 집중 투자 계획",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부는 기후위기 대응과 안정적인 용수 공급을 위해 2027년 취·양수장 시설개선사업 예산을 전년 대비 68% 증액한 788억 원으로 편성했다. 특히 전체 예산의 약 87%를 낙동강 유역에 집중 투입하여 2028년까지 관련 시설 개선을 완료하고 물 공급 인프라의 안정성을 높일 계획이다.",
+      "topics": [
+        "정책·규제",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T14:06:52.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307729",
+      "collectedAt": "2026-12-31T01:43:42.397Z",
+      "bodySnippet": "\r\n<img alt=\"지난 2025년 12월 시설개선이 완료된 외삼학 양수장 / 기후에너지환경부 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307729_181180_528.jpg\" />\r\n지난 2025년 12월 시설개선이 완료된 외삼학 양수장 / 기후에너지환경부 제공\r\n\r\n\r\n\r\n[투데이에너지 김병민 기자]&nbsp;기후에너지환경부(장관 김성환)는 2027년 취&middot;양수장 시설개선사업 예산을 올해(470억 원)보다 약 68% 늘어난 788억 원으로 편성하고, 낙동강 유역을 중심으로 사업 추진에 박차를 가한다고 밝혔다.\r\n\r\n정부가 국정과제의 일환으로 추진하는 취&middot;양수장 시설개선사업은 기후위기로 인한 극한 가뭄과 녹조 발생 등에 대비해 하천 수위가 낮아지더라도 생활&middot;공업&middot;농업용수를 안정적으로 공급할 수 있도록 취수구의 위치를 낮추거나 취수 방식을 변경하는 사업이다.\r\n\r\n현재 기후에너지환경부 소관 취&middot;양수장 70곳 중 5곳의 시설 개선이 완료됐다. 낙동강 맑은물 공급사업과의 연계 등 추가 검토가 필요한 6곳을 제외한 나머지 59곳은 모두 설계(42곳) 또는 공사(17곳) 단계에 진입하면서 사업이 본궤도에 올랐다.\r\n\r\n기후에너지환경부는 2027년도 취&middot;양수장 시설개선사업 예산 788억 원 중 약 87%에 해당하는 686억 원을 낙동강 유역에 집중 투입한다. 낙동강 유역은 녹조 발생에 대한 대응 필요성이 높은 지역으로, 기후에너지환경부 소관 취&middot;양수장 70곳 중 52곳(약 74%)이 있다.\r\n\r\n지방정부의 적극적인 노력에 힘입어 현장에서도 가시적인 성과가 나타나고 있다. 2025년 12월 경남 합천군의 대부&middot;중적포&middot;외삼학 양수장 3곳의 시설개선이 완료된 데 이어, 창녕군의 현창 양수장과 의령군의 성당 양수장도 내년 상반기 중 개선 공사를 마칠 예정이다. 경북 성주군과 칠곡군도 이달 각각 가죽정 양수장과 중지&middot;포남 양수장의 시설개선 공사에 착수했으며, 내년 상반기까지 주요 공정을 마무리할 계획이다.\r\n\r\n기후에너지환경부는 내년도 예산 확대를 계기로 사업에 더욱 속도를 내 2028년까지 취&middot;양수장 시설 개선 사업을 완료할 계획이다. 이를 위해 현재 설계 중인 42곳은 내년에 모두 착공하고, 일부 양수장은 내년까지 주요 공정을 조기에 마무리해 농업용수 공급의 안정성을 높일 방침이다.\r\n\r\n공사기간 단축을 위해 시설별 여건에 따라 하천 내&middot;외 공정을 구분해 공사 일정을 조정한다. 하천 내 공사가 제한되는 홍수기(6월 21일~9월 20일)에는 진입로 조성, 제어실 설치 등 하천 외 공사에 집중해 내년 여름까지 최대한 마무리하고, 홍수기가 끝나는 즉시 취수구 설치 등 하천 내 공사에 본격적으로 착수할 계획이다.\r\n\r\n아울러 설계단계부터 관계기관과 인허가 협의를 병행해 착공 시기를 앞당기고, 한국수자원공사 등 전문기관에 대한 사업 위탁도 확대한다. 인접한 취&middot;양수장은 통합 개선해 중복되는 공정을 최소화하고 사업비도 절감할 계획이다.\r\n\r\n현장의 어려움을 해소하기 위한 점검체계도 강화한다. 지방정부, 한국수자원공사 등 관계기관과 함께 시설별 추진 상황을 주기적으로 점검하고, 설계&middot;인허가&middot;시공 등 단계별 지연 요인에 신속하게 대응할 방침이다.\r\n\r\n이정용 기후에너지환경부 수자원정책관은 &ldquo;취&middot;양수장 시설개선은 기후위기에 대비해 안정적인 물 공급 기반을 마련하는 핵심 사업&rdquo;이라며, &ldquo;내년도 예산이 대폭 확대된 만큼 지방정부 등 관계기관과 긴밀히 협력해 시설개선 시기를 최대한 앞당기겠다&rdquo;라고 밝혔다."
+    },
+    {
+      "id": "5eeb083a-3f90-4211-96c6-e1666a037b19",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "원자력연, AI 에이전트 통합 플랫폼 구축",
+      "titleOriginal": null,
+      "summary": "한국원자력연구원이 보안 유지가 필수적인 원자력 분야 특성을 고려해 자체 보안망 내에서 연구와 행정 업무를 지원하는 'KAERI AI 에이전트 포털'을 구축했다. 해당 플랫폼은 원자력 전문 해석 코드 분석부터 데이터 분석 및 문서 자동화 등 연구 전 과정을 지원하며, 시범 운영 기간 일평균 3억 개의 토큰 사용량을 기록했다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T13:26:53.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307715",
+      "collectedAt": "2026-12-31T01:43:50.669Z",
+      "bodySnippet": "\r\n<img alt=\" ‘KAERI AI 에이전트 포털’을 자체 개발한 한국원자력연구원 인공지능응용연구실 연구원들이 한자리에 모였다. /한국원자력연구원 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307715_181155_2032.jpg\" />\r\n&lsquo;KAERI AI 에이전트 포털&rsquo;을 자체 개발한 한국원자력연구원&nbsp;인공지능응용연구실 연구원들이 한자리에 모였다. /한국원자력연구원 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국원자력연구원은 연구개발과 행정 업무를 지원하는 인공지능(AI) 에이전트 통합 플랫폼 &lsquo;KAERI AI 에이전트 포털(KAERI AI Agent Portal)&rsquo;을 자체 구축하고, AI 에이전트 서비스를 시작했다고 30일 밝혔다.\r\n\r\n원자력 분야는 미공개 연구자료 등 보안이 중요한 정보를 다루는 특성상 외부 AI 서비스 활용에 제약이 있다. 연구원은 국내 정부출연연구기관 최초로 온프레미스(On-premises) 환경에서 전 임직원이 활용할 수 있는 AI 에이전트 통합 플랫폼을 구축했다.\r\n\r\n온프레미스는 기관이 자체 보유한 서버와 전산 장비를 활용해 서비스를 운영하는 방식이다. 연구자료와 업무 정보를 외부 AI 서비스로 전송하지 않고 내부망에서 AI를 활용할 수 있다.\r\n\r\n연구원은 2024년 원자력 분야에 특화된 거대언어모델(LLM) &lsquo;아토믹GPT(AtomicGPT)&rsquo;를 개발해 내부망에서 원자력 관련 질의응답을 지원해 왔다. 이번에는 그동안 축적한 AI 기술을 바탕으로 실제 업무 수행까지 지원하도록 활용 범위를 넓혔다.\r\n\r\n\r\n<img alt=\"‘KAERI AI 에이전트 포털’ 화면 /한국원자력연구원 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307715_181157_2449.jpg\" />\r\n&lsquo;KAERI AI 에이전트 포털&rsquo; 화면 /한국원자력연구원 제공\r\n\r\n\r\n\r\n이번 포털에서는 공문서&middot;이메일&middot;회의록 작성, 문서 요약과 교정은 물론 데이터 분석, 그래프 및 발표자료 제작, 캐드(CAD) 도면 생성 등 다양한 업무를 지원한다.\r\n\r\n논문 속 그래프에서 수치를 추출해 엑셀 파일로 정리하거나 방대한 인허가 문서를 분석해 근거가 되는 원문을 제시하는 등 연구 업무에도 활용할 수 있다.\r\n\r\n특히 코딩 전문 AI 에이전트는 원자로 내부의 냉각재 흐름과 열 전달을 분석하는 &lsquo;CUPID&rsquo;, 중성자의 이동과 핵반응을 분석하는 &lsquo;PRAGMA&rsquo; 등 원자력 전문 해석 프로그램의 코드 분석과 개발을 지원한다. 포털 정식 개시에 앞서 비공개 시범 운영한 결과&nbsp;11일간 하루 평균 토큰&nbsp;사용량은 약 3억 개에 달했다.\r\n\r\n또한 &lsquo;나만의 에이전트 만들기&rsquo; 기능을 통해 임직원이 자신의 전문지식과 업무 경험을 반영한 AI 에이전트를 직접 제작하고 동료들과 공유할 수도 있다.\r\n\r\n연구원은 앞으로 연구 현장의 수요를 반영해 AI 에이전트의 기능을 고도화하고, 연구 기획부터 문헌 조사, 데이터 분석, 보고서 작성까지 연구개발 전 과정을 연계해 지원할 계획이다.&nbsp;\r\n\r\n원자력연구원 서호건 인공지능응용연구실장은&ldquo;AI와의 협업을 통해 반복적인 업무 부담을 줄이고 임직원들이 창의적인 연구와 핵심 업무에 더욱 집중할 수 있는 환경을 조성하겠다&rdquo;라며&ldquo;연구개발과 행정 업무 전반의 AI 전환(AX)을 촉진하겠다&rdquo;라고 밝혔다."
+    },
+    {
+      "id": "50c2310b-6b8a-4713-a884-e53aa058d268",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "‘한국형 녹색 대전환’ 첫 현장 시동… 광명에서 녹색배달 시작",
+      "titleOriginal": null,
+      "summary": "기후에너지환경부가 '한국형 녹색 대전환(K-GX)'의 일환으로 광명시와 협력하여 2030년까지 전기이륜차 300대 보급을 추진한다. 정부는 구매보조금을 최대 50%까지 상향하고 배터리 교환형 충전시설(BSS) 설치를 지원하며, 민관 협력을 통해 배달용 전기이륜차 생태계를 구축할 계획이다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T12:30:23.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307716",
+      "collectedAt": "2026-12-31T01:43:54.378Z",
+      "bodySnippet": "[투데이에너지 장재진 기자] 정부의 탄소중립 및 녹색성장 전략인 &lsquo;한국형 녹색 대전환(K-GX)&rsquo;의 첫 번째 현장 프로젝트가 경기도 광명시에서 본격 가동된다.\r\n\r\n기후에너지환경부는 30일 오전 광명시청 대회의실에서 광명시를 비롯해 배달플랫폼사(우아한형제들, 코리아경기도주식회사), 충전사업자(LG에너지솔루션), 전기이륜차 제작사(대동모빌리티), 렌탈사(썬더크루) 등 7개 기관과 &lsquo;녹색배달 확산을 위한 광명시 업무협약&rsquo;을 체결했다고 밝혔다.\r\n\r\n이번 협약은 정부가 지난 10월 발표한 K-GX 10대 대표사업(시그니처 프로젝트) 중 하나인 &lsquo;플랫폼 기반 녹색배달 생태계 조성&rsquo;을 실제 현장에 적용하는 첫 사례다. 특히 중앙정부와 지자체, 제작&middot;충전&middot;플랫폼&middot;렌탈 등 전기이륜차 이용 전 과정에 걸친 핵심 주체들이 한자리에 모여 구체적인 역할을 분담했다는 점에서 의미가 크다.\r\n\r\n협약 참여기관들은 2030년까지 광명시 배달기사(라이더)를 대상으로 전기이륜차를 누적 300대 이상 보급하는 것을 공동 목표로 설정했다. 이를 위해 배달기사의 차량 구매&middot;운행 비용 부담을 대폭 낮추고 충전 편의성을 높이는 전방위적 지원책을 추진한다.\r\n\r\n먼저 기후에너지환경부는 배달용 전기이륜차 구매 국비보조금 인센티브를 기존 최대 10%에서 최대 50%까지 상향한다. 기존 내연이륜차를 폐차하고 전기이륜차를 구매할 경우 국비 30만 원을 추가로 주는 &lsquo;내연이륜차 전환 지원금&rsquo;을 운영하고, 국가표준(KS) 배터리 교환형 충전시설(BSS) 설치 지원과 전용 녹색금융상품 도입도 추진한다.\r\n\r\n광명시는 지방비 보조금 지원을 확대하는 한편, 자가 전기이륜차 배달기사에게 배달 실적에 따라 지역화폐를 지급하는 &lsquo;녹색배달 혜택(그린배달 인센티브)&rsquo;을 운영한다. 국비와 지방비를 합산할 경우 배달기사는 1대당 200만 원 이상의 구매보조금 혜택을 받을 수 있을 전망이다.\r\n\r\n민간 기업들도 생태계 조성에 힘을 보탠다. △우아한형제들(배달의민족)과 코리아경기도주식회사(배달특급)는 자사 플랫폼을 통해 전환사업 홍보와 안전교육을 지원하고 △LG에너지솔루션은 배터리 교환형 충전기 확충과 구독료 할인을 제공한다. △대동모빌리티는 배달 특화 국산 전기이륜차 공급 및 수리 기간 대차 등을 지원하며 △썬더크루는 렌탈 운영과 데이터 관리를 맡아 내연이륜차 대비 절반 이하의 월 이용 비용으로 차량을 대여할 수 있도록 돕는다.\r\n\r\n배달용 이륜차는 일반 이륜차보다 주행거리가 길고 주택가와 상가 골목을 반복 운행하는 특성이 있어, 전동화 전환 시 온실가스와 대기오염물질 감축은 물론 생활 소음 저감 효과도 클 것으로 기대된다.\r\n\r\n기후에너지환경부는 이번 광명시 협약을 시작으로 내년(2027년)에는 서울시와도 배달용 전기이륜차 보급 협력을 강화하는 등 녹색배달 모범사례를 전국으로 단계적 확산할 계획이다.\r\n\r\n김성환 기후에너지환경부 장관은 &ldquo;배달의 전동화는 국민 누구나 매일 일상에서 체감할 수 있는 녹색전환&rdquo;이라며 &ldquo;배달기사의 부담은 덜고 우리 동네 골목은 더 깨끗하고 조용해지도록 녹색배달 생태계를 전국으로 넓혀 나가겠다&rdquo;고 말했다.\r\n\r\n&nbsp;"
+    },
+    {
+      "id": "06a6e831-fb43-4d8f-b51c-a3434754868d",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "E1, 1월 국내 LPG 공급가격 '동결'... SK가스, 31일 결정 예정",
+      "titleOriginal": null,
+      "summary": "E1이 국제유가 하락과 민생 물가 안정 기조를 고려해 2027년 1월 LPG 공급가격을 동결했다. 이에 따라 가정·상업용 프로판은 kg당 1,623.17원, 차량용 부탄은 kg당 1,859.54원으로 유지되며, SK가스 역시 동결할 가능성이 높은 것으로 관측된다.",
+      "topics": [
+        "시장·가격 동향",
+        "에너지원"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T12:25:25.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307714",
+      "collectedAt": "2026-12-31T01:43:58.744Z",
+      "bodySnippet": "\r\n<img alt=\"고속도로 휴게소에서 영업 중인 E1 LPG 충전소에서 차량들이 부탄 연료를 충전 후 정차해 있다./신영균 기자\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307714_181152_201.jpg\" />\r\n고속도로 휴게소에서 영업 중인 E1 LPG 충전소에서 차량들이 부탄 연료를 충전 후 정차해 있다./신영균 기자\r\n\r\n\r\n\r\n[투데이에너지 신영균 기자]&nbsp;E1이 2027년 국내 LPG 공급가격을 당초 전망대로 동결했다. 이에 따라 국내 LPG 공급가격은 이달 12월에 이어 2개월 연속 동결 행보를 보일 가능성이 높아졌다. 이는 E1이 30일 동결을 결정했으나 SK가스는 확인 결과 31일 윤곽이 드러날 것으로 보이는 배경에 따른 관측이다.&nbsp;\r\n\r\n먼저 E1은 국제 LPG 가격 인상 등으로 가격 미반영분이 남아 있는 상황이나 동절기 소비자 연료비 부담 완화 등을 고려해 1월 국내 LPG 공급가격을 동결키로 결정했다고 밝혔다. 이에 따라 E1은 가정&middot;상업용 프로판을 kg당 1623.17원, 산업용 프로판은 kg당 1629.77원, 차량용 부탄은 kg당 1859.54원에 공급하게 됐다. ℓ당으로는 1085.97원이다.&nbsp;\r\n\r\nE1이 2027년 1월 국내 LPG 공급가격을 동결한 결정적 배경은 최근 국제유가 하락세와 원&middot;달러 환율 하향 안정세, 12월 CP 둔화 등이 주요 요인으로 보인다. 특히 정부가 이달 12일 00시부터 적용된 &#39;13차 석유제품 최고 가격&#39;에서 휘발유, 경유, 등유를 리터당 60원 인하한 결정도 작용했을 가능성이 크다. 이는 E1이 정부의 민생 물가 안정 기조와 소비자 부담 등을 간과하며 2027년 새해 첫날부터 국내 LPG 공급가격을 인상하는 무리수를 두지 않은 것으로 파악할 수 있다.\r\n\r\n이제 관건은 SK가스다. 만약 SK가스가 31일 동결이 아닌 인하를 결정할 경우 LPG 가격은 하향 수렴하는 구조 상 E1이 1월 가격을 재조정할 수도 있다. 이는 역으로 말하면 SK가스가 가격을 인상할 가능성은 그만큼 낮다는 의미다. 주목할 만한 점은 SK가스가 굳이 가격을 인하할 필요가 있느냐는 점이다. 이에 SK가스도 가격을 동결할 것이 유력해 보인다.&nbsp;&nbsp;\r\n\r\n■ 용어 설명\r\n\r\nCP(Contract&nbsp; Price) = 사우디 아람코사가 매월 말 SK가스&middot;E1 등 전 세계 LPG 수입업체에 통보하는 다음 달 기준 국제 LPG 공급 계약 가격\r\n\r\n석유제품 최고 가격제 = 정부가 에너지 위기 상황에서 정유사의 석유제품 공급 가격에 상한선을 두는 제도로 첫 시행은 2026년 3월 13일 0시부터 시작됐다. 국제유가 변동을 반영해 재산정한다."
+    },
+    {
+      "id": "bfdabd28-d46a-49f9-a022-324fe9738d19",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "남부발전, 인공지능 특화 데이터 관리 체계 마련",
+      "titleOriginal": null,
+      "summary": "한국남부발전이 공기업 최초로 인공지능(AI) 활용에 특화된 데이터 관리 체계를 수립하고 관련 사규를 제정했다. 이를 통해 발전 업무 데이터의 품질과 신뢰성을 확보하고, 차세대 데이터 플랫폼인 '데이터 레이크하우스' 구축을 통해 에너지 산업의 AI 전환(AX)을 본격 추진한다.",
+      "topics": [
+        "운영 최적화"
+      ],
+      "primaryTopic": "운영 최적화",
+      "publishedAt": "2026-12-30T12:23:58.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307713",
+      "collectedAt": "2026-12-31T01:44:02.272Z",
+      "bodySnippet": "\r\n<img alt=\"한국남부발전 CI\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307713_181153_2338.jpg\" />\r\n한국남부발전 CI\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국남부발전(사장 김준동, 이하 &lsquo;남부발전&rsquo;)은 공기업 최초로 인공지능(AI) 활용에 특화된 데이터 관리 체계를 마련하고, 데이터 중심의 인공지능 전환(AX)에 본격적으로 나선다고 30일 밝혔다.\r\n\r\n최근 생성형 AI의 확산과 산업 전반의 인공지능 전환이 가속화되면서 인공지능의 성능과 신뢰성을 좌우하는 고품질 데이터의 확보와 체계적인 관리가 기업 경쟁력의 핵심 요소로 부상하고 있다.\r\n\r\n남부발전은 기존의 데이터 표준화, 품질관리 중심에서 나아가 인공지능 활용에 특화된 데이터 관리 체계를 재정립하고, 데이터를 기업의 핵심 경영자산으로 활용하기 위한 제도적 기반을 마련했다.\r\n\r\n이번 관리 체계의 주요 내용은 △전사 데이터 거버넌스 확립 △데이터 자산화 및 생애주기 관리 △인공지능 활용 적합 데이터(AI-Ready Data) 관리 △인공지능 학습 데이터의 품질 및 신뢰성 확보 △&lsquo;인공지능 및 데이터 기반 행정 활성화에 관한 법률&rsquo;&nbsp;이행을 위한 데이터 기반 업무혁신 촉진 등이다.\r\n\r\n특히 사내에 축적된 다양한 업무 데이터와 문서 등을 인공지능이 효과적으로 학습하고 활용할 수 있는 형태로 정비하고, 데이터의 품질과 신뢰성을 확보하기 위한 체계적인 관리 기준을 마련했다.&nbsp;이러한 관리 기준을 전사적으로 적용하고 지속적인 이행을 뒷받침하기 위해 지난 23일 인공지능 데이터 관리 사규를 제정했다.\r\n\r\n또한 남부발전은 인공지능 특화 데이터 관리 체계의 실효성을 높이기 위해 차세대 데이터 플랫폼인 &lsquo;데이터 레이크하우스(Data Lakehouse)&rsquo; 구축을 추진하고 있다.&nbsp;이를 기반으로 전사 데이터 활용 환경을 고도화하고 발전산업의 인공지능 전환을 가속화하는 한편, 향후 발전사 통합 등 에너지 산업의 경영환경 변화에 유연하게 대응할 수 있는 확장성 있는 데이터 통합 기반을 마련해 나갈 계획이다.\r\n\r\n남부발전 김경민 AX본부장은 &ldquo;인공지능 시대의 기업 경쟁력은 양질의 데이터를 얼마나 체계적으로 확보하고 활용하느냐에 달려 있다&rdquo;라며 &ldquo;데이터를 핵심 경영자산으로 육성하고, 체계적인 데이터 관리와 활용을 통해 공공 분야의 인공지능 전환을 선도해 나가겠다&rdquo;라고 밝혔다."
+    },
+    {
+      "id": "3b7f559a-7bad-4e62-b5ef-d2631cb257c2",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한전, 에너지 절약 경진대회·그림 공모전 ‘성료’",
+      "titleOriginal": null,
+      "summary": "한국전력은 미래세대의 에너지 절약 실천 확산을 위해 '에너지절약 우수학교 경진대회'와 '어린이 에너지절약 그림·포스터 공모전'을 성공적으로 개최했다. 이번 행사는 전남지역 44개 초등학교 대상 경진대회와 주택용 에너지캐시백 200만 호 달성 기념 공모전을 통해 에너지 절약 문화를 장려했다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T12:11:40.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307711",
+      "collectedAt": "2026-12-31T01:44:06.377Z",
+      "bodySnippet": "\r\n<img alt=\"어린이 그림공모전 고학년 최우수 수상작 /한전 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307711_181150_1238.jpg\" />\r\n어린이 그림공모전 고학년 최우수 수상작 /한전 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국전력(사장 김동철, 이하 한전)이 미래세대의 에너지절약 습관을 높이고 생활 속 실천을 확산하기 위해 &lsquo;에너지절약 우수학교 경진대회&rsquo;와 &lsquo;어린이 에너지절약 그림․포스터 공모전&rsquo;을 개최하고 수상 결과를 발표했다.&nbsp; &nbsp;\r\n\r\n한전은 경진대회에 앞서 전남지역 44개 초등학교에서 학생들의 눈높이에 맞춘 에너지교육을 시행하고, 배운 내용을 바탕으로 학교에서 다양한 에너지절약 활동에 참여할 수 있도록 했다. 이후 지난 6월부터 11월까지 학교별 전력 사용량 절감 실적과 절약 활동 사례를 종합적으로 평가해 지난 12월 14일&nbsp;우수학교 8곳을 선정하고 총 650만 원의 상금을 수여했다.\r\n\r\n대상은 구례중앙초등학교가 차지했다. 구례중앙초등학교는 학년별 교육과정과 연계한 절약 행동과 그린스마트스쿨 사업으로 에너지절약을 꾸준히 실천할 수 있게 한 점에서 높은 평가를 받았다. 이 밖에도 학생들이 직접 기획&middot;제작한 에너지절약 보드게임, 전교생이 함께하는 에너지 절약 골든벨 대회 등 각 학교의 특색을 살린 다양한 아이디어도 눈길을 끌었다.\r\n\r\n\r\n<img alt=\"\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307711_181151_145.jpg\" />\r\n어린이 그림공모전 저학년 최우수 수상작 /한전 제공\r\n\r\n\r\n\r\n또한 한전은 주택용 에너지캐시백 가입고객 200만호 달성을 기념해&nbsp;전국 초등학생들을 대상으로 &lsquo;에너지절약 그림&middot;포스터 공모전&rsquo;을 개최했다.\r\n\r\n공모전은 11월 9일부터 12월 6일까지 &lsquo;가정 내 에너지 절약 방법&rsquo;과 &lsquo;한전 주택용 에너지캐시백 제도&rsquo;를 주제로 저학년과 고학년 부문으로 나눠 진행했으며, 총 234점의 작품이 접수됐다. 출품작의 주제 적합성과 독창성 등을 심사해 12월 28일&nbsp;부문별 최우수상 1점을 포함한 수상작 16점을 선정했으며, 총 320만 원 상당의 상품권을 지급할 예정이다."
+    },
+    {
+      "id": "75d7702b-0204-4c53-a45f-dd24c7cb1b84",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "땡스카본, 캄보디아 메탄 배출 저감 국제감축사업 추진",
+      "titleOriginal": null,
+      "summary": "\r\n<img alt=\"자체 AI 기반 디지털 MRV(측정·보고·검증) 기술 ‘헤임달(Haimdall)’ / 땡스카본 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307712_181149_90.png\" />\r\n자체 AI 기반 디지털 MRV(측정&middot;보고&middot;검증) 기술 &lsquo;헤임달(",
+      "topics": [
+        "ESG·탄소중립",
+        "정책·규제"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-12-30T12:10:58.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307712",
+      "collectedAt": "2026-12-31T01:44:10.503Z",
+      "bodySnippet": "\r\n<img alt=\"자체 AI 기반 디지털 MRV(측정·보고·검증) 기술 ‘헤임달(Haimdall)’ / 땡스카본 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307712_181149_90.png\" />\r\n자체 AI 기반 디지털 MRV(측정&middot;보고&middot;검증) 기술 &lsquo;헤임달(Haimdall)&rsquo; / 땡스카본 제공\r\n\r\n\r\n\r\n[투데이에너지 김병민 기자]&nbsp;AI 기후테크 기업 땡스카본(주)(대표 김해원)은 대한무역투자진흥공사(KOTRA, 코트라)와 &lsquo;벼농사 메탄 배출 감축을 위한 캄보디아 바탐방 관개 인프라 현대화 사업&rsquo; 투자지원 협약을 체결했다고 30일 밝혔다.\r\n\r\n이번 사업은 캄보디아 바탐방주 벼 재배지에 벼농사 논물관리 기법(Alternate Wetting and Drying, AWD)을 적용해 메탄 배출을 줄이는 대규모 국제감축사업이다. 논물관리 기법은 논에 물을 계속 채워두는 대신 일정한 주기로 물을 말렸다가 다시 대어, 논이 계속 물에 잠겨 있을 때 발생하는 메탄과 관개용수를 동시에 줄이는 농법이다.&nbsp;\r\n\r\n이번 사업은 관개시설 개선과 농민 교육을 함께 추진해 농민들이 현장에서 안정적으로 논물관리를 실천할 수 있도록 지원한다.\r\n\r\n땡스카본의 이번 사업은 향후 10년간 약 129만 톤 감축이 예상되는 대규모 프로젝트로, 투명한 감축 실적 확보와 개도국 농업 생산성&middot;식량안보 강화를 함께 추진한다. 또한 이번 협약은 산업통상부의 &lsquo;2026년 온실가스 국제감축사업&rsquo; 투자지원 대상 선정에 따른 것으로, 정부가 강조해 온 국제감축사업의 대형화와 실질적 성과 창출을 민간 AI 기후테크 기업인 땡스카본과 전담기관 코트라가 함께 구현한다는 점에서 의미가 크다.&nbsp;\r\n\r\n이번 협약으로 코트라는 산업부 온실가스 국제감축사업 수탁기관으로서 감축설비 구매&middot;설치 등 투자를 지원하고, 사업 진행 기간에 이행 점검과 국제감축실적(ITMO) 이전 관리를 맡는다. 땡스카본은 사업 개발과 운영을 총괄하고, 자체 AI 기반 디지털 MRV(측정&middot;보고&middot;검증) 기술 &lsquo;헤임달(Haimdall)&rsquo;로 논물관리 이행 상황과 감축 성과를 투명하고 체계적으로 관리한다. 위성영상과 AI 분석, 현장 데이터를 연계해 대규모 농경지의 물관리 현황을 파악하고, 온실가스 감축량의 측정&middot;보고&middot;검증에 필요한 자료를 축적한다. 또한 관련 승인과 검증 절차를 거쳐 감축 성과를 파리협정 제6.2조에 따른 국제감축실적으로 연결하고, 현지의 지속가능한 농업과 한국의 국가 온실가스 감축목표 달성에 동시에 기여한다는 계획이다.&nbsp;\r\n\r\n사업계획에 따른 예상 온실가스 감축량은 연평균 12만 8901톤, 10년간 총 128만 9013톤(CO₂ 환산량)이다. 실제 감축량은 사업 이행 결과에 대한 모니터링과 제3자 검증을 거쳐 확정된다. 인프라 개선은 캉호트(Kanghot) 관개시스템의 MC3 주수로 우선 투자구간을 중심으로 진행된다. 수로의 누수와 침식을 줄이고 용수 공급의 안정성을 높여 AWD 적용에 필요한 물관리 여건을 마련할 계획이다.&nbsp;\r\n\r\n김해원 땡스카본 대표는 &ldquo;이번 코트라와의 협약은 파리협정 제6.2조에 따른 국제감축실적(ITMO) 이전을 본격화하는 첫 이정표이자, 관개 인프라 개선으로 벼농사 메탄 감축을 확대하는 계기&rdquo;라며 &ldquo;땡스카본의 AI 위성 MRV 플랫폼 헤임달 기술을 기반으로 감축 성과를 투명하고 체계적으로 관리해 국내외 온실가스 감축 목표에 기여하겠다&rdquo;고 말했다.\r\n\r\n파리협정 제6.2조에 따른 국제감축실적(ITMO) 사업은 정부 측의 협약과 승인 절차가 선행돼야 민간 부문과의 탄소배출권 계약도 본격화될 수 있는 구조다. 이번 코트라와의 투자지원 협약으로 공공 지원 기반이 마련되면서, 향후 민간 자금 및 배출권 수요 연계를 본격 추진할 수 있는 실행 여건을 갖추게 됐다.&nbsp;\r\n\r\n한편, 글로벌 탄소시장에서는 메탄 등 &lsquo;슈퍼폴루턴트(Super-pollutants)&rsquo; 감축의 시급성이 크게 부각되고 있다. 메탄은 20년 기준 이산화탄소(CO₂)보다 80배 이상 강력한 온난화 유발 효과를 지니지만 대기 중 체류 기간이 상대적으로 짧아, 향후 10~20년 내 지구온난화 속도를 즉각적으로 늦추고 기후 티핑포인트(tipping point)를 방어하는 가장 효과적인 수단으로 평가받는다. 이에 글로벌 기업과 금융기관들도 장기적인 CO₂ 감축&middot;제거만으로는 단기 기후 리스크를 통제하기 어렵다는 점을 인식하고 슈퍼폴루턴트 감축 크레딧 구매를 늘리고 있다.&nbsp;\r\n\r\n올해 아마존이 68만 5000톤, 구글이 100만 톤 규모의 벼농사 메탄 감축 크레딧 구매 계약을 잇달아 체결했으며, 지난 3월에는 구글&middot;아마존 등 글로벌 기업 7곳이 &lsquo;슈퍼폴루턴트 액션 이니셔티브(Superpollutant Action Initiative)&rsquo;를 출범하고 2030년까지 1억 달러 투입을 목표로 하고 있다."
+    },
+    {
+      "id": "7b74c94d-794f-4053-a3f7-428a468c8bc9",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[인사] 한국전기안전공사",
+      "titleOriginal": null,
+      "summary": "한국전기안전공사가 2027년 1월 1일부로 1(가)급 8명, 1(나)급 19명, 2급 24명 등 총 51명 규모의 승진 및 전보 인사를 단행했다. AI디지털처장, 법령기준처장 등 주요 보직 인사를 통해 전기안전 관리 및 전력 인프라 운영 체계를 정비했다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:57:19.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307710",
+      "collectedAt": "2026-12-31T01:44:33.701Z",
+      "bodySnippet": "[투데이에너지]&nbsp;\r\n\r\n■&nbsp;1(가)급 승진이동 (3명)\r\n\r\n▲ 인사노무처장 박중윤&nbsp;▲ AI디지털처장 정용욱&nbsp;▲ 감사실장 조성현\r\n\r\n\r\n■&nbsp;1(가)급 이동 (5명)\r\n\r\n▲ 홍보실장 서영환&nbsp;▲ 경영지원처장 박지영&nbsp;▲ 법령기준처장 박찬영&nbsp;\r\n\r\n▲ 전기안전인재개발원장 황광수&nbsp;▲ 서울본부장 강현경\r\n\r\n\r\n■&nbsp;1(나)급 승진이동 (5명)\r\n\r\n▲ 서울남부지사장 이현재&nbsp;▲ 울산지사장 김성호&nbsp;▲ 전남광주남부지사장 김국\r\n\r\n▲ 충남중부지사장 정의량&nbsp;▲ 서산태안지사장 박형준\r\n\r\n\r\n■&nbsp;1(나)급 이동 (14명)\r\n\r\n▲ 재난안전처 재난관리부장 김대일&nbsp;▲ 기술혁신성장처장 허재완\r\n\r\n▲ 감사실 종합감사부장 김영일&nbsp;▲ 부산울산본부장 이도걸&nbsp;▲ 경기북부본부장 전재감&nbsp;\r\n\r\n▲ 서울서부지사장 이상철&nbsp;▲ 인천서부지사장 박영근&nbsp;▲ 전남광주서부지사장 이명주\r\n\r\n▲ 용인지사장 이유열&nbsp;▲ 경남남부지사장 안병찬&nbsp;▲ 안산시흥지사장 정만희&nbsp;\r\n\r\n▲ 경기서부지사장 마상일&nbsp;▲ 경기중부지사장 오창욱&nbsp;▲ 원주횡성지사장 김종서\r\n\r\n\r\n■&nbsp;2급 승진이동 (10명)\r\n\r\n▲ 법령기준처 법령정책부장 김기수&nbsp;▲ 법령기준처 기준운영부장 김희균\r\n\r\n▲ 전력망검사처 전력검사기획부장 허용석&nbsp;▲ 전력망검사처 발전사용전검사부장 이동엽\r\n\r\n▲ 부산울산본부 검사부장 송덕수&nbsp;▲ 대구경북본부 사업운영부장 송승민&nbsp;\r\n\r\n▲ 경기본부 사업운영부장 최종민&nbsp;▲ 경기북부본부 검사부장 정효수&nbsp;\r\n\r\n▲ 충북본부 사업운영부장 조현주&nbsp;▲ 전북본부 검사부장 정영운\r\n\r\n\r\n■&nbsp;2급 이동 (14명)\r\n\r\n▲ 기획조정처 전략기획부 미래혁신추진팀장 김영균&nbsp;▲ 인사노무처 노사협력부장 김경훈\r\n\r\n▲ 재생에너지처 재생에너지정책부장 진종수&nbsp;▲ 전기안전인재개발원 교수부장 이병철&nbsp;\r\n\r\n▲ 대구경북본부 검사부장 김동연&nbsp;▲ 대구경북본부 기술부장 김해원&nbsp;\r\n\r\n▲ 대구경북본부 점검부장 박재일&nbsp;▲ 경주지사장 김시중&nbsp;\r\n\r\n▲ 전남광주본부 사업운영부장 이정섭&nbsp;▲ 전남광주본부 검사부장 김영권&nbsp;\r\n\r\n▲ 경기북부본부 기술부장 이승준&nbsp;▲ 충북본부 검사부장 김충배&nbsp;\r\n\r\n▲ 제천단양지사장 남궁진&nbsp;▲ 경남북부지사장 안경성&nbsp;\r\n\r\n(2027년 1월 1일부)"
+    },
+    {
+      "id": "161897bb-492c-4838-bafe-4f5c821c57c9",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "이정복 서부발전 사장, 겨울철 전력공급·근로자 안전 직접 챙겨",
+      "titleOriginal": null,
+      "summary": "이정복 한국서부발전 사장이 지난 29일 충남 태안발전본부를 방문해 발전설비 정비 현장, 에너지저장장치(ESS), 발전소 제어실 등을 점검했다. 이번 점검에서 겨울철 안정적인 전력공급을 위한 비상 대응 태세 유지와 함께 협력업체 근로자를 포함한 현장의 철저한 안전관리를 당부했다.",
+      "topics": [
+        "에너지원",
+        "전력 인프라"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:49:04.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307707",
+      "collectedAt": "2026-12-31T01:44:43.594Z",
+      "bodySnippet": "\r\n<img alt=\"이정복 한국서부발전 사장(왼쪽 두 번째)이 지난 29일 충남 태안발전본부를 찾아 발전설비 정비 현장 등을 점검했다. /한국서부발전 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307707_181145_4413.jpg\" />\r\n이정복 한국서부발전 사장(왼쪽 두 번째)이 지난 29일 충남 태안발전본부를 찾아 발전설비 정비 현장 등을 점검했다. /한국서부발전 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자] 한국서부발전은 이정복 사장이 지난 29일 충남 태안발전본부를 찾아 발전설비 정비 현장과 에너지저장장치(ESS), 발전소 제어실을 차례로 점검했다고 30일 밝혔다.\r\n\r\n이정복 서부발전 사장은 정비 현장에서 안전조치 이행 상황을 살피고 현장 점검표의 운영 기준을 명확히 정해 가설구조물의 안전을 꾸준히 확인하도록 주문했다.\r\n\r\n이어 에너지저장장치의 소방&middot;방재 설비 관리 상태를 점검하고 화재 예방과 비상 상황에 대비한 철저한 대응 태세를 강조했다.\r\n\r\n또 발전소 제어실을 찾아 발전운전원의 노고를 격려했다. 겨울철 전력수급 대책기간 발전설비를 안정적으로 운영하고 연말연시, 휴일에도 설비 감시와 비상 대응에 공백이 생기지 않도록 근무체계를 유지해달라고 당부했다.\r\n\r\n이정복 서부발전 사장은 &ldquo;협력업체 근로자부터 잠시 현장을 찾는 작업자까지 단 한 사람도 안전의 경계 밖에 있어서는 안 된다&rdquo;라며&nbsp;&ldquo;작업자의 안전수준이 곧 우리 회사의 안전수준이라는 자세로 점검 후속 조치와 겨울철 설비 안전관리를 강화해 산업재해 예방과 안정적인 전력공급에 힘쓸 것&rdquo;이라고 전했다."
+    },
+    {
+      "id": "51c216cd-c6c6-4dc7-9846-f3346e4f944f",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "중국, 태양광·배터리 공급과잉 손본다…수출·생산 규제 강화",
+      "titleOriginal": null,
+      "summary": "중국이 태양광과 배터리 산업의 공급과잉을 해소하기 위해 배터리 수출 부가가치세 환급을 전면 폐지하고 폴리실리콘 에너지 소비 상한 등 새로운 국가표준을 시행한다. 이번 규제로 폴리실리콘 생산능력이 기존 약 350만 톤에서 200만 톤 미만으로 줄어들 수 있다는 전망이 나오는 등 글로벌 공급망에 큰 파장이 예상된다.",
+      "topics": [
+        "시장·가격 동향",
+        "에너지원"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T11:30:46.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307701",
+      "collectedAt": "2026-12-31T01:44:52.230Z",
+      "bodySnippet": "\r\n<img alt=\"중국 간쑤성 태양광 발전단지./중국전건 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307701_181138_552.jpg\" />\r\n중국 간쑤성 태양광 발전단지./중국전건 제공\r\n\r\n\r\n\r\n[투데이에너지 김원빈 기자] 중국이 태양광과 배터리 산업의 공급과잉 해소를 위해 규제를 강화한다. 새해부터 배터리 수출 부가가치세 환급을 폐지하고 태양광 제품의 에너지 소비 및 효율 기준을 높인다.\r\n\r\n중국 공업정보화부는 지난 12월 26일 연례 업무회의에서 2027년 주요 과제로 태양광&middot;리튬배터리 산업의 생산능력 규제와 무질서한 경쟁 방지를 제시했다.\r\n\r\n우선 1월 1일부터 배터리 수출 부가세 환급이 전면 폐지된다. 중국은 올해 4월 태양광 제품의 수출 환급을 폐지했으며, 배터리도 기존 9%에서 6%로 낮춘 환급률을 없애기로 했다.\r\n\r\n태양광 산업에는 같은 날 국가표준 3종이 시행된다. 폴리실리콘 제조 과정의 에너지 소비 상한과 모듈&middot;인버터의 최소 효율 기준을 강화하는 내용이다. 증권업계는 이에 따라 기준을 충족하는 중국 폴리실리콘 생산능력이 기존 약 350만톤에서 200만톤 미만으로 줄어들 수 있다고 전망했다.\r\n\r\n배터리 산업의 증설도 이어지고 있다. 2026년 1~7월 계약된 증설 프로젝트의 계획 생산능력은 연간 2608.5GWh로 중국의 2025년 전체 생산량인 1755.6GWh를 웃돌았다.\r\n\r\n중국이 세계 태양광 모듈 생산과 배터리 제조능력의 80% 이상을 차지하는 만큼 이번 조치는 글로벌 공급망에도 영향을 미칠 전망이다. 다만 구체적인 생산 감축 목표와 실행 방안은 아직 공개되지 않아 실제 공급과잉 해소 여부는 지켜봐야 한다."
+    },
+    {
+      "id": "3c48b1ee-dfc7-42a4-9f99-7ec556952fcf",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[입찰 정보] 12월 30일자",
+      "titleOriginal": null,
+      "summary": "수소에너지 고등학교 기숙사 냉난방기 설치, 액화 이산화탄소 및 LPG 공급 단가계약, 바이오발전시설 전기설비 점검 등 2027년 1월 초 마감되는 공공 및 교육기관의 주요 에너지 관련 입찰 정보가 공고되었습니다. 한국토지주택공사(LH)의 아파트 전기공사 및 분전반 납품 입찰도 다수 포함되어 있습니다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T11:25:08.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307705",
+      "collectedAt": "2026-12-31T01:45:10.650Z",
+      "bodySnippet": "[투데이에너지]\r\n\r\n◆수소에너지고 기숙사 A동 증축 냉난방기 구매 설치(계속비)\r\n\r\n발주처: 전북특별자치도교육청 전북특별자치도완주교육지원청\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆2027년 광주(정) 액화 이산화탄소 구매\r\n\r\n발주처: 한국수자원공사 광주수도지사\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆2027년 보건환경연구원 시험연구용 가스류 구매 단가계약\r\n\r\n발주처: 경상남도 보건환경연구원\r\n\r\n마감일:2027-01-06 11:00\r\n\r\n◆2027년도 근로복지공단 인재개발원 액화석유가스(LPG) 공급 단가계약\r\n\r\n발주처: 근로복지공단 인재개발원\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆2027년 나라사랑교육문화원 운영 가스(LPG) 단가계약 재공고\r\n\r\n발주처: 충청북도 청남대관리사업소\r\n\r\n마감일:2027-01-06 10:00\r\n\r\n◆지장물(상하수도, 도시가스, 전기, 통신)폐쇄, 폐공, 폐전 등 용역 업체 선정\r\n\r\n발주처: 수안동 반도보라맨션 소규모 재건축정비사업조합\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆그린바이오 융복합센터 감독권한대행 등 건설사업관리용역-1차\r\n\r\n발주처: 충남대학교\r\n\r\n마감일:2027-01-27 10:00\r\n\r\n◆2027년 중앙지사 난지바이오발전시설 전기설비 보호계전기 점검 용역\r\n\r\n발주처: 한국지역난방공사 서울중앙지사\r\n\r\n마감일:2027-01-11 10:00\r\n\r\n◆광양중동중 급식실 환기설비 개선 전기공사\r\n\r\n발주처: 전남광주통합특별시교육청 전남광주통합특별시광양교육지원청\r\n\r\n마감일:2027-01-06 10:00\r\n\r\n◆2027년 중앙지사 난지바이오발전시설 전기설비 보호계전기 점검 용역\r\n\r\n발주처: 한국지역난방공사 서울중앙지사\r\n\r\n마감일:2027-01-11 10:00\r\n\r\n◆2027년 전북지방우정청 전기안전관리대행 용역(5권역)\r\n\r\n발주처: 과학기술정보통신부 우정사업본부 전북지방우정청\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆충청남도 보령시\r\n\r\n발주처: 2026-12-30 16:00\r\n\r\n마감일:2027년 전북지방우정청 전기안전관리대행 용역(4권역)\r\n\r\n◆과학기술정보통신부 우정사업본부 전북지방우정청\r\n\r\n발주처: 2027-01-07 10:00\r\n\r\n마감일:광명시 보건소 그린리모델링사업(전기)\r\n\r\n◆경기도 광명시\r\n\r\n발주처: 2027-01-07 10:00\r\n\r\n마감일:자연과학1관 학생라운지 조성 전기공사\r\n\r\n◆부경대학교\r\n\r\n발주처: 2027-01-06 10:00\r\n\r\n마감일:이은학교 교사 증축 전기공사 감리용역 수의계약 안내공고\r\n\r\n◆충청북도교육청 충청북도청주교육지원청\r\n\r\n발주처: 2027-01-06 10:00\r\n\r\n마감일:완도중도(모듈러) 민간참여 전기공사 책임감리용역\r\n\r\n◆한국토지주택공사\r\n\r\n발주처: 2027-01-28 10:00\r\n\r\n마감일:전기소방정보통신공사 설계 용역업체 선정 입찰 공고\r\n\r\n◆심곡본동562의7번지일원가로주택정비사업조합\r\n\r\n발주처: 2027-01-08 14:00\r\n\r\n마감일:홍천 실내야구장 난방기 설치 전기공사\r\n\r\n◆강원특별자치도 홍천군\r\n\r\n발주처: 2027-01-06 14:00\r\n\r\n마감일:2027년 전북지방우정청 전기안전관리대행 용역(3권역)\r\n\r\n◆부천대장 A-7BL 및 A-8BL 아파트 전기공사 1공구 LED경관조명기구 제작 및 설치\r\n\r\n발주처: 한국토지주택공사\r\n\r\n마감일:2027-01-08 12:00\r\n\r\n◆(혁신제품)대전대동2 1BL 아파트 전기공사 수배전반 및 전동기제어반 제작 및 설치\r\n\r\n발주처: 한국토지주택공사\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆(재공고)(시범구매)평택고덕국제화계획지구 Ab-37BL 아파트 전기공사 16공구-분전반\r\n\r\n발주처: 한국토지주택공사\r\n\r\n마감일:2027-01-06 10:00\r\n\r\n◆(기술개발제품 시범구매)행정중심복합도시 5-1생활권 도시기반 전기공사 분전반 제작&nbsp;납품&nbsp;\r\n\r\n발주처: 한국토지주택공사\r\n\r\n마감일:2027-01-07 10:00\r\n\r\n◆현산중 본관동 내진보강 및 북평초 병설유 출입문 보수 전기공사\r\n\r\n발주처: 전남광주통합특별시교육청 전남광주통합특별시해남교육지원청\r\n\r\n마감일:2027-01-06 10:10\r\n\r\n◆공동실험실습관 노후창호 교체 및 정호화본부 환경관리원실 기계설비공사\r\n\r\n발주처: 전남대학교\r\n\r\n마감일:2027-01-06 10:00"
+    },
+    {
+      "id": "d4efce9a-277c-4d84-9b69-d60faed8547e",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한국환경공단, 국제감축사업 참여 안내 정보 제공",
+      "titleOriginal": null,
+      "summary": "한국환경공단이 기후에너지환경부와 함께 국내 기업의 온실가스 국제감축사업 참여를 지원하기 위해 12개 협력대상국의 제도와 절차를 담은 '파리협정 제6조 협력대상국 가이드'를 발간했다. 가이드북에는 파리협정 제6조 핵심 개념과 함께 국가별 담당기관, 관련 법령, 사업 승인 절차 등이 포함되어 있으며, 양 기관 누리집에서 무료로 내려받을 수 있다.",
+      "topics": [
+        "정책·규제",
+        "ESG·탄소중립"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T11:22:39.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307704",
+      "collectedAt": "2026-12-31T01:45:15.853Z",
+      "bodySnippet": "\r\n<img alt=\"기후에너지환경부･한국환경공단이 발간한 파리협정 제6조 협력대상국 가이드 / 한국환경공단 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307704_181140_2119.jpg\" />\r\n기후에너지환경부･한국환경공단이 발간한 파리협정 제6조 협력대상국 가이드 / 한국환경공단 제공\r\n\r\n\r\n\r\n[투데이에너지 김병민 기자]&nbsp;기후에너지환경부 산하 한국환경공단은 국내 기업의 국제감축사업 참여를 돕기 위해 12개 협력대상국의 파리협정 제6조 이행 현황과 실무 절차를 담은 &lsquo;파리협정 제6조 협력대상국 가이드&rsquo;를 기후에너지환경부와 함께 발간했다고 밝혔다.\r\n\r\n파리협정 제6조는 감축실적 국제이전 등 국가 간 자발적 협력을 통해 각국이 온실가스 감축목표를 달성할 수 있도록 규정한 조항이다. 최근 국제감축사업에 참여하는 국내 기업이 늘고 있지만, 사업 대상국마다 담당 기관과 승인 절차, 허용 방법론 등이 달라 기업이 필요한 정보를 한곳에서 확인하기 어려웠다.\r\n\r\n가이드북에는 파리협정 제6조, 국제이전 감축실적(ITMO), 상응조정 등 핵심 개념과 함께 국가별 제6조 담당기관, 관련 법령, 사업 승인 절차 등을 담아 사업을 준비하는 기업이 이를 통해 12개국의 제도와 절차를 한눈에 확인할 수 있다. 이번 가이드북은 국제기구와 각국 정부 자료를 바탕으로 작성되었으며, 파리협정 제6조 세부 이행규칙과 각국 제도는 어느 때나 바뀔 수 있어 실제 사업을 추진할 때는 최신 자료를 함께 확인해야 한다.\r\n\r\n가이드북 전문(PDF)은 기후에너지환경부 누리집(mcee.go.kr)과 한국환경공단 누리집(www.keco.or.kr)에서 내려받을 수 있다.\r\n\r\n한편, 한국환경공단은 기후에너지환경부의 국제감축사업 위탁&middot;전담기관으로서 지원사업 공모와 선정, 관리를 수행하고 있다.\r\n\r\n올해 하반기에는 지원사업 대상국 정부와 협의해 각국의 제도 운영 현황과 사업 추진 여건을 살피고, 그 결과를 &lsquo;온실가스 국제감축사업 심화포럼&rsquo;에서 공유하는 등 기업 지원을 이어오고 있다.\r\n\r\n차광명 한국환경공단 경영기획이사는 &ldquo;국제감축사업을 추진하는 기업이 협력대상국의 제도와 절차를 미리 확인할 수 있도록 이번 가이드북을 마련했다&rdquo;며 &ldquo;앞으로도 국제감축사업이 원활하게 추진되도록 필요한 지원을 이어가겠다&rdquo;고 말했다."
+    },
+    {
+      "id": "54b93e4a-9ee7-4047-a9eb-e0a4d5a33694",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "서라벌도시가스, 회사·임직원 취약계층 나눔 '한뜻'",
+      "titleOriginal": null,
+      "summary": "서라벌도시가스는 연말을 맞아 회사 기금과 임직원 성금을 더한 총 3,322만 원을 경주·영천 지역 복지기관 등에 기탁했다. 이번 성금은 지역 내 에너지 취약계층의 난방비 지원과 저소득 가정 생계 지원 등에 사용될 예정이다.",
+      "topics": [
+        "ESG·탄소중립",
+        "정책·규제"
+      ],
+      "primaryTopic": "ESG·탄소중립",
+      "publishedAt": "2026-12-30T10:56:08.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307694",
+      "collectedAt": "2026-12-31T01:45:27.895Z",
+      "bodySnippet": "\r\n<img alt=\"서라벌도시가스 임직원들이 지난 24일 대한적십자사 경북지사 남부봉사관에 취약계층 겨울나기 난방용품 지원금 500만 원을 전달하고, 관계자들과 기념촬영을 하고 있다./ 서라벌도시가스 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307694_181126_2727.jpg\" />\r\n서라벌도시가스 임직원들이 지난 24일 대한적십자사 경북지사 남부봉사관에 취약계층 겨울나기 난방용품 지원금 500만 원을 전달하고, 관계자들과 기념촬영을 하고 있다./ 서라벌도시가스 제공\r\n\r\n\r\n\r\n[투데이에너지 신일영 기자]&nbsp;서라벌도시가스가 회사 기금에 임직원 성금을 더해 지역 취약계층을 위한 나눔을 실천했다.\r\n\r\n서라벌도시가스(대표이사 김준석)가 연말을 맞아 지역사회 소외된 이웃들을 돕고 상생 가치를 실현하기 위해 총 3322만원의 성금을 기탁하며 따뜻한 나눔 행보를 이어갔다.\r\n\r\n이번 성금은 회사 사회공헌 기금에 임직원들이 지역 이웃에게 직접 온정을 전하고자 한마음으로 모금한 성금이 더해져 그 의미를 한층 높였다. 성금은 경주&middot;영천 지역의 법정 모금기관과 복지기관, 행정복지센터 등 5곳에 전달됐다.\r\n\r\n기탁된 성금은 경주와 영천 지역 내 에너지 취약계층의 난방비 지원과 저소득 가정 생계 지원, 지역 복지 증진 사업 등 도움이 필요한 곳에 쓰일 예정이다.\r\n\r\n서라벌도시가스 관계자는 &ldquo;고물가와 추운 날씨로 어려움을 겪고 있는 지역 이웃들에게 조금이나마 힘이 되길 바라는 마음으로 임직원이 뜻을 모았다&rdquo;며 &ldquo;앞으로도 안전한 도시가스 공급은 물론, 지역사회와 함께 성장하고 호흡하는 지속적인 사회공헌활동을 통해 ESG 경영을 적극 실천해 나갈 것&rdquo;이라고 말했다."
+    },
+    {
+      "id": "5dc37532-4ba2-4bd8-b91f-d4d3931e9dae",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한국환경공단, 유럽 CBAM 모니터링 계획 영문 양식 개발",
+      "titleOriginal": null,
+      "summary": "한국환경공단은 유럽연합(EU) 탄소국경조정제도(CBAM) 확정기간(2026년 1월~)을 대비해 국내 최초로 모니터링 계획 영문 양식과 작성 예시를 개발했다. 이번 양식 제공을 통해 기업들은 필수 작성 서류 준비에 소요되는 시간과 비용을 절감하고, 검증 요건 미충족에 따른 부적합 리스크를 완화할 수 있을 것으로 기대된다.",
+      "topics": [
+        "정책·규제"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T10:46:07.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307699",
+      "collectedAt": "2026-12-31T01:45:38.656Z",
+      "bodySnippet": "\r\n<img alt=\"한국환경공단 본사 전경 / 한국환경공단 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307699_181130_4417.jpg\" />\r\n한국환경공단 본사 전경 / 한국환경공단 제공\r\n\r\n\r\n\r\n[투데이에너지 김병민 기자]&nbsp;유럽연합(EU) 탄소국경조정제도(CBAM)에 대한 국내 기업의 대응 역량 강화가 산업계 주요 이슈로 부각된 가운데 한국환경공단이 필수 작성 서류의 기준을 제시해 기업의 부담을 완화하는 데 기여하고 있다.\r\n\r\n기후에너지환경부 산하 한국환경공단은 CBAM의 필수 작성 서류인 모니터링 계획(Monitoring Plan) 영문 양식을 국내 최초로 개발해 작성 예시와 함께 기업에 제공한다고 밝혔다.\r\n\r\n유럽연합(EU) 탄소국경조정제도 확정기간(2026년 1월~)부터 실제 배출량 적용 시설은 영문으로 모니터링 계획을 수립&middot;이행해야 하며, 해당 계획은 배출량 검증의 기준 문서로 활용되고 요건 미충족 시 &lsquo;부적합&rsquo;으로 판단된다. 그러나 유럽연합(EU)은 모니터링 계획의 최소 요구 항목 22개만 규정하고 표준 영문 서식은 제공하지 않아, 기업이 관련 규정을 직접 해석하고 양식을 작성하는 등 실무상 어려움을 겪어 왔다.&nbsp;\r\n\r\n한국환경공단은 2026년 6월부터 11월까지 모니터링 계획 영문 양식 컨설팅 결과를 활용해 초안을 마련하고, 11월부터 2개월간 검증기관 및 컨설팅 전문가 등 내&middot;외부 전문가의 의견을 수렴하여 모니터링 계획 영문 양식을 완성했다.\r\n\r\n이번 양식은 기업별 시설 여건에 맞게 활용할 수 있도록 유럽연합(EU) 이행규정의 최소 요구 항목 순서에 따라 구성하고, 항목별 작성 서식과 예시를 제공한다. 또한 중복 항목을 통합해 작성 부담을 줄이고, 규정상 권고&middot;의무사항도 반영했다.\r\n\r\n한국환경공단은 헬프데스크를 통해 기업별 여건에 맞는 보고서 및 증빙서류 작성을 적극 지원할 예정이다. 이번에 제공되는 양식은 기업 담당자의 모니터링 계획 작성 능력을 높이고, 작성의 소요 시간과 비용을 절감할 것으로 기대된다.\r\n\r\n모니터링 계획 작성 양식과 작성 예시는 한국환경공단 누리집(www.keco.or.kr)에서 내려받을 수 있으며, 관련 문의는 탄소국경조정제도 상담창구(전화 1551-3213 + 내선 1)로 하면 된다.\r\n\r\n윤용희 한국환경공단 기후환경이사는 &ldquo;유럽연합(EU)이 영문 양식을 제공하지 않아 업계의 부담이 컸던 만큼, 공단의 배출권거래제 운영 경험을 살려 기업들이 실제로 사용할 수 있는 양식을 국내 최초로 개발했다.&rdquo;라며 &ldquo;앞으로도 현장 및 검증의견을 반영해 양식을 보완하고, 기업이 탄소국경조정제도에 원활히 대응할 수 있도록 지원을 이어가겠다&rdquo;고 밝혔다."
+    },
+    {
+      "id": "831820b0-1dd8-47c0-a12e-bd0276c6962f",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "원자력硏 임윤묵 박사, 한국방사선산업학회장 선출",
+      "titleOriginal": null,
+      "summary": "한국원자력연구원 첨단방사선연구소 임윤묵 박사가 제11대 한국방사선산업학회장으로 선출되어 오는 1월부터 2년간 임기를 시작한다. 2006년 설립된 한국방사선산업학회는 방사선 기술의 연구개발 및 실용화를 추진하는 전문 학술 단체로, 임 차기 회장은 산·학·연·관의 긴밀한 협력을 통해 방사선 기술의 산업화와 시장 창출을 강화하겠다는 포부를 밝혔다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T10:37:34.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307696",
+      "collectedAt": "2026-12-31T01:45:44.466Z",
+      "bodySnippet": "\r\n<img alt=\"한국원자력연구원 임윤묵 박사 /한국원자력연구원 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307696_181129_3622.jpg\" />\r\n한국원자력연구원 임윤묵 박사 /한국원자력연구원 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국원자력연구원은 첨단방사선연구소 임윤묵 박사가 제11대 한국방사선산업학회장으로 선출되어 오는 1월부터 2년간 학회를 대표한다고 밝혔다.\r\n\r\n한국방사선산업학회는 방사선 산업 진흥을 위한 연구개발 및 실용화 관련 전문 학술 단체로, 2006년 설립된 이후 국내 방사선 산업 및 기술 발전에 기여하고 있다.\r\n\r\n임윤묵 차기 학회장은 방사선 기술을 활용한 의료용 하이드로겔, 흡수성 치주조직 재생유도재 등 고부가가치 바이오 소재를 개발해 온 방사선 융합 소재 분야 전문가로, 현재 한국원자력연구원 첨단방사선연구소 소장을 맡고 있다.\r\n\r\n특히 한국방사선산업학회 총무이사와 부회장을 역임하는 등 국내 방사선 기술의 산업화와 산&middot;학&middot;연 교류 활성화에 앞장서 왔다.\r\n\r\n임윤묵 박사는 &ldquo;방사선 기술은 바이오&middot;첨단소재 등 미래 산업을 이끌 핵심 기반 기술&rdquo;이라며&nbsp;&ldquo;산&middot;학&middot;연&middot;관의 긴밀한 협력을 강화해 연구 성과가 산업화와 시장 창출로 이어지도록 역할을 다하겠다&rdquo;라고 밝혔다."
+    },
+    {
+      "id": "982d8b81-f26e-41ac-9191-156d488df65b",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "햇빛소득마을 3차 공모서 301곳 선정…올해 누적 829곳",
+      "titleOriginal": null,
+      "summary": "행정안전부가 재생에너지 특별지원사업인 '햇빛소득마을' 3차 공모에서 301개 마을을 추가로 선정하여 올해 누적 829개 마을을 확보했습니다. 이번 선정으로 당초 목표인 700곳을 초과 달성했으며, 정부는 2027년 상반기 본격적인 사업 추진을 위해 인허가와 금융 조달 등 현장 애로사항을 지원할 계획입니다.",
+      "topics": [
+        "정책·규제",
+        "에너지원"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T10:31:29.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307691",
+      "collectedAt": "2026-12-31T01:45:48.299Z",
+      "bodySnippet": "\r\n<img alt=\"재생에너지 특별지원사업 햇빛소득마을 현장점검 / 낙동강유역환경청 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307691_181123_1557.jpg\" />\r\n재생에너지 특별지원사업 햇빛소득마을 현장점검 / 낙동강유역환경청 제공\r\n\r\n\r\n\r\n[투데이에너지 김원빈 기자] 행정안전부가 햇빛소득마을 3차 공모를 통해 301개 마을을 추가 선정했다. 올해 세 차례 공모에서 총 829개 마을이 선정되며 당초 목표인 700개를 넘어섰다.\r\n\r\n행안부는 3차 공모에 신청한 461개 마을을 심사한 결과 301개 마을을 선정했다고 밝혔다. 이 가운데 7개 마을은 협동조합 구성과 부지 확보, 자금 계획 등 사업 요건을 갖춰 즉시 추진이 가능한 것으로 평가됐다.\r\n\r\n나머지 294개 마을은 부지 임대와 자금 조달, 계통연계 등 일부 보완이 필요한 조건부 선정 대상으로 분류됐다. 정해진 기간 내 보완 사항을 이행하지 못하면 선정이 철회된다. 준비가 부족한 155개 마을에는 차기 공모 신청이 권고됐다.\r\n\r\n권역별로는 전남광주가 94곳으로 가장 많았으며 경북 45곳, 경기 37곳, 충북 32곳, 경남 32곳 등이 뒤를 이었다.\r\n\r\n올해 누적 선정 마을은 전남광주 221곳, 경북 109곳, 전북 105곳, 충북 103곳 순이다. 특히 지난 11월 경남 김해 초전마을이 전국 최초로 햇빛소득마을 발전시설을 준공하면서 사업 성과도 가시화되고 있다.\r\n\r\n행안부는 발전시설 준공과 운영까지 통상 6~12개월이 걸리는 점을 고려해 2027년 상반기부터 사업 추진이 본격화될 것으로 전망했다. 부지햇빛소득마을 3차 공모서 301곳 선정&hellip;올해 누적 829곳 확보와 인허가, 금융 조달, 계통연계 등 현장 애로사항도 지원할 계획이다.\r\n\r\n아울러 2027년에도 공모를 이어가며 세부 일정과 신청 대상, 선정 방식은 내년 1분기 공고할 예정이다."
+    },
+    {
+      "id": "b8ecd0ba-9de7-44e3-b854-2d1a8d3e2401",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "모닥불에너지, 에너지창업경연대회 '스파크업'서 장려상 수상",
+      "titleOriginal": null,
+      "summary": "히트펌프 에너지서비스 기업 모닥불에너지가 '스파크업 : 모두의 에너지' 경연대회에서 장려상을 수상했다. 전국 300여 개 팀 중 38대 1의 경쟁률을 뚫었으며, 설치비의 50~70%를 보조금으로 충당하고 나머지를 10년 동안 분할 납부하는 히트펌프 구독 서비스를 소개했다.",
+      "topics": [
+        "전력 인프라",
+        "정책·규제"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T10:31:29.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307682",
+      "collectedAt": "2026-12-31T01:45:55.453Z",
+      "bodySnippet": "\r\n<img alt=\"모닥불에너지가 스파크업 : 모두의 에너지에서 장려상을 수상했다. / 모닥불에너지 제공 \" src=\"https://cdn.todayenergy.kr/news/photo/202612/307682_181113_011.jpg\" />\r\n모닥불에너지가 스파크업 : 모두의 에너지에서 장려상을 수상했다. / 모닥불에너지 제공&nbsp;\r\n\r\n\r\n\r\n&nbsp;\r\n\r\n[투데이에너지 임정훈 기자] 히트펌프 에너지서비스 기업 모닥불에너지(대표이사 이창섭)가 에너지창업경연대회 &#39;스파크업 : 모두의 에너지&#39;에서 장려상을 수상했다고 30일 밝혔다.&nbsp;\r\n\r\n스파크업은 기후부가 주최하고 한국전력공사 등이 주관해 미래 에너지 유니콘 기업을 찾기 위한 목적으로 개최된 창업 경연대회다. 전국&nbsp;300여 개 팀이 참가한 가운데, 모닥불에너지는 38대 1 경쟁률을 뚫고 장려상(한국에너지공단 이사장상)을 수상했다. 히트펌프 스타트업으로는 유일하다.&nbsp;\r\n\r\n모닥불에너지는 이번 대회에서 히트펌프 10년 구독 서비스를 소개했다. 정부 지원 사업과 연계할 경우, 전체 설치비의 50~70%를 보조금으로 충당하고&nbsp;나머지 자부담금을 최장 10년 동안 원리금균등상환 방식의 구독료로 분할 납부할 수 있다.&nbsp;\r\n\r\n이창섭 모닥불에너지 대표는 &ldquo;올해 &#39;기후부 AX 아이디어 경진대회&#39;&nbsp;한국전력공사 사장상을 수상한 데 이어 스파크업에서도 입상해 기쁘다&rdquo;며 &ldquo;이번 수상을 계기로 내년에 사업 규모 10배 성장이라는 목표를 달성하여 국가대표 히트펌프 스타트업으로 도약하겠다&rdquo;고 말했다.\r\n\r\n모닥불에너지는 정부지원사업과 연계해 히트펌프의 진입 부담을 해소할 수 있도록 구독 서비스를 확대할 예정이다.&nbsp;"
+    },
+    {
+      "id": "7e8274b6-2beb-4c71-9588-1a89834aa41d",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "[인사] 한국전기연구원",
+      "titleOriginal": null,
+      "summary": "한국전기연구원은 2027년 1월 1일부로 대전력평가본부장, 적합성운영본부장, 전력ICT연구센터장, 분산전력시스템연구센터장 등 주요 본부장, 센터장, 실장급 인사를 단행했다. 이번 인사를 통해 전력 인프라와 배터리 시스템 등 핵심 연구 및 시험 평가 부문의 조직 체계를 정비했다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T10:27:41.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307693",
+      "collectedAt": "2026-12-31T01:45:58.508Z",
+      "bodySnippet": "[투데이에너지 ]&nbsp;\r\n\r\n■ 본부장&middot;센터장&middot;실장급&nbsp;\r\n\r\n▲ 대전력평가본부장 이정기\r\n\r\n▲ 적합성운영본부장 최익순\r\n\r\n▲ 전력ICT연구센터장 오휘명\r\n\r\n▲ 분산전력시스템연구센터장 김경훈\r\n\r\n▲ 차세대전지연구센터장 이유진\r\n\r\n▲ 기술창업실장 오경연\r\n\r\n▲ 기업지원실장 백명기\r\n\r\n▲ 고전압시험실장 강철\r\n\r\n▲ 단락시험실장 김지환\r\n\r\n▲ 배터리시스템시험실장 김성국\r\n\r\n(2027년 1월 1일부)"
+    },
+    {
+      "id": "4a67d00b-12b9-4962-89da-98ba2e36f8fc",
+      "source": "투데이에너지",
+      "sourceId": "todayenergy",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "한수원 ʻ2026년 신입사원 입사식ʼ 개최",
+      "titleOriginal": null,
+      "summary": "한국수력원자력은 지난 29일 경주 본사에서 신입사원 248명이 참석한 가운데 '2026년 신입사원 입사식'을 개최했다. 신입사원들은 입사식에서 안전 실천을 다짐했으며, 향후 인재개발원에서 12주간의 기본 소양 및 원자력 직무 교육을 이수한 뒤 주요 현장에 배치될 예정이다.",
+      "topics": [
+        "에너지원"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T10:23:03.000Z",
+      "originalUrl": "https://www.todayenergy.kr/news/articleView.html?idxno=307692",
+      "collectedAt": "2026-12-31T01:46:03.042Z",
+      "bodySnippet": "\r\n<img alt=\"한수원이 지난 29일 경주 본사에서 '2026년 신입사원 입사식'을 개최했다. /한수원 제공\" src=\"https://cdn.todayenergy.kr/news/photo/202612/307692_181124_2140.jpg\" />\r\n한수원이 지난 29일 경주 본사에서 &#39;2026년 신입사원 입사식&#39;을 개최했다. /한수원 제공\r\n\r\n\r\n\r\n[투데이에너지 이종수 기자]&nbsp;한국수력원자력(사장 김회천, 이하 한수원)이 지난 29일 경주 본사에서 임직원과 신입사원, 신입사원의 가족 등 600여 명이 참석한 가운데 ʻ2026년&nbsp;신입사원 입사식ʼ을 개최했다.\r\n\r\nʻ안전을 심고, 혁신을 키워, 미래를 여는 한수원인(人)의 첫다짐ʼ이라는 슬로건으로 열린 이번 행사는 신입사원들이 한수원의 새로운 가족으로 첫발을 내딛는 순간을 축하하고, 그동안 곁에서 응원해 온 가족들과 기쁨을 나누기 위해 마련됐다.\r\n\r\n이날 행사에서는 가족들이 신입사원들의 새로운 출발을 함께 축하하고, 선배 직원들은 영상 메시지를 통해 한수원의 미래를 이끌어 갈 후배들에게 따뜻한 격려와 기대를 전했다. 이어 신입사원들은 ʻ안전 실천 다짐ʼ을 엄숙히 선서하며 안전을 최우선 가치로 삼겠다는 의지를 다졌다.\r\n\r\n김회천 한수원 사장은 축사를 통해 &ldquo;성실과 열정, 그리고 뚜렷한 목표의식을 바탕으로 끊임없이 성장해 나가길 바란다&rdquo;고 당부하며&nbsp;&ldquo;소중한 인재들이 마음껏 역량을 펼치고 훌륭한 인재로 성장할 수 있도록 적극 지원하겠다&rdquo;라고 말했다.\r\n\r\n이어 주요 경영진과 노동조합 간부들은 신입사원 전원에게 직접 휘장을 수여하며 한수원의 새로운 가족이 된 것을 축하했다.\r\n\r\n이번에 입사한 신입사원 총 248명은 입사식을 마친 후 인재개발원으로 이동해 12주 동안 기본 소양과 원자력 직무 교육 등 신입사원 입문 과정을 이수하고 주요 현장에 배치될 예정이다."
+    },
+    {
+      "id": "7ea8ce26-52c1-4a58-8775-091bc891677e",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "이정복 서부발전 사장, 겨울철 전력공급과 현장안전 직접 챙겨",
+      "titleOriginal": null,
+      "summary": "이정복 한국서부발전 사장이 연말연시 산업재해 예방과 겨울철 안정적인 전력공급을 위해 29일 태안발전본부를 방문하여 발전설비 운영 상황과 현장 안전관리 실태를 점검했다. 이 자리에서 발전설비 정비 현장의 안전조치 이행 상황을 살피고, 가설구조물 안전성을 지속적으로 확인할 것을 주문했다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T14:24:22.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71986",
+      "collectedAt": "2026-12-31T01:46:12.421Z",
+      "bodySnippet": "이정복 한국서부발전(주) 사장이 연말연시 산업재해 예방과 겨울철 안정적인 전력공급을 위해 지난 29일 태안발전본부(충남 태안군 소재)를 방문해 발전설비 운영 상황과 현장 안전관리 실태를 점검했다. 이날 이 사장은 발전설비 정비 현장을 찾아 안전조치 이행 상황을 살펴본 뒤 현장 점검표 운영 기준을 명확히 정해 가설구조물 안전성을 지속적으로 확인할 것을 주문했다."
+    },
+    {
+      "id": "cde56615-7b08-4f2f-9621-b17a3119f31d",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "미래세대 에너지절약 교육…한전, 내년부터 전국으로 확대",
+      "titleOriginal": null,
+      "summary": "한국전력공사는 전기의 소중함을 일깨우고 생활 속 에너지절약 실천 문화를 확산하기 위해 내년부터 미래세대 에너지 교육을국전으로 확대한다고 밝혔다. 이를 위해 한전은 에너지절약 우수학교 경진대회와 어린이 에너지절약 그림·포스터 공모전의 수상 결과를 발표하며 관련 활동을 본격화했다.",
+      "topics": [
+        "전력 인프라"
+      ],
+      "primaryTopic": "전력 인프라",
+      "publishedAt": "2026-12-30T14:20:45.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71985",
+      "collectedAt": "2026-12-31T01:46:17.772Z",
+      "bodySnippet": "한전이 어린 시절부터 전기 소중함을 일깨우고 생활 속 에너지절약 실천 문화를 확산하기 위해 내년부터 미래세대 에너지 교육을 전국으로 확대한다. 한국전력공사(사장 김동철)는 미래세대 에너지절약 실천 문화 확산을 위해 에너지절약 우수학교 경진대회와 어린이 에너지절약 그림·포스터 공모전을 개최하고 수상 결과를 30일 발표했다."
+    },
+    {
+      "id": "66694ed0-51fe-42c6-8ef0-88ae6d4f7c81",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "오피넷 유가정보 무상 제공…석유공사, 혁신형 소기업으로 확대",
+      "titleOriginal": null,
+      "summary": "한국석유공사가 오피넷 유가정보 무상 제공 대상을 기존 벤처기업에서 소기업까지 확대하기로 했다. 이를 위해 석유공사는 인포카(주) 및 카택스(주) 등 제휴사와 오피넷 서비스 관련 상생협력협약을 체결했다.",
+      "topics": [
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "시장·가격 동향",
+      "publishedAt": "2026-12-30T14:15:55.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71984",
+      "collectedAt": "2026-12-31T01:46:25.920Z",
+      "bodySnippet": "오피넷 유가정보 무상 제공 대상이 벤처기업에서 소기업으로 확대된다. 한국석유공사(사장 손주석)는 유가정보 제공 사이트인 오피넷(Opinet) 제휴사인 인포카(주)·카택스(주) 등과 오피넷 서비스 관련 상생협력협약을 체결했다고 30일 밝혔다."
+    },
+    {
+      "id": "ae399429-791b-4366-a44a-90b1f0a2a2b8",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "석유가격 안정 앞장선 주유소…산업부, 대통령·국무총리 표창 수여",
+      "titleOriginal": null,
+      "summary": "산업통상부는 중동 정세 불안 장기화 속에서 석유가격 안정과 국민 유류비 부담 완화에 기여한 주유소 대표들의 노고를 격려하기 위해 처음으로 감사 행사를 개최했다. 서울 삼정호텔에서 열린 이번 행사에서는 착한 주유소 유공자들에게 대통령 및 국무총리 표창이 수여되었다.",
+      "topics": [
+        "정책·규제",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": "정책·규제",
+      "publishedAt": "2026-12-30T14:06:41.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71982",
+      "collectedAt": "2026-12-31T01:46:41.323Z",
+      "bodySnippet": "중동 정세 불안이 장기화한 가운데 석유가격 안정과 국민 유류비 부담 완화에 앞장선 주유소 대표 노고를 격려하는 자리가 처음으로 마련됐다. 산업통상부(장관 김정관)는 30일 삼정호텔(서울 강남구 소재)에서 착하디착한주유소 유공자를 초청한 가운데 감사 행사를"
+    },
+    {
+      "id": "fefd6410-3762-4196-b4d7-e37fc2490b31",
+      "source": "에너지타임즈",
+      "sourceId": "energytimes",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "착실히 에너지전환 추진…서부발전, 청정E 개발단지 전환 본격화",
+      "titleOriginal": null,
+      "summary": "한국서부발전은 태안화력 폐지에 따른 유휴부지를 활용해 2.1GW 규모의 재생에너지가 들어서는 청정에너지 개발단지 전환 사업을 본격 추진한다. 연간 400억 원에 달하는 이익은 지역사회와 공유되며, 이를 위해 태안지역 상생형 청정에너지 개발단지 전환 토론회가 개최되었다.",
+      "topics": [
+        "에너지원",
+        "정책·규제"
+      ],
+      "primaryTopic": "에너지원",
+      "publishedAt": "2026-12-30T13:52:50.000Z",
+      "originalUrl": "http://www.energytimes.kr/news/articleView.html?idxno=71980",
+      "collectedAt": "2026-12-31T01:46:56.032Z",
+      "bodySnippet": "에너지전환을 착실히 추진한 서부발전이 태안발전단지를 청정에너지 산업 거점으로 전환하는 기반을 마련하고 본격적인 사업을 추진한다. 이곳에 2.1GW에 이르는 재생에너지가 들어설 예정이며, 연간 400억 원에 달하는 이익은 지역사회와 공유된다. 한국서부발전(주)(사장 이정복)은 태안화력 폐지에 따른 유휴부지와 기존 발전 인프라 활용 방안을 공유하는 한편 청정에너지 사업과 연계한 지역경제 새로운 성장동력을 확보하기 위해 지난 29일 본사(충남 태안군 소재)에서 태안지역 상생형 청정에너지 개발단지 전환 토론회를 개최했다."
+    },
+    {
+      "id": "efbabf6c-493e-4d85-8ab7-56276e85e716",
+      "source": "에너지경제신문",
+      "sourceId": "ekn",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "SGC에너지, SGC그린파워 지분 일부 매각 종결…AI 사업 박차",
+      "titleOriginal": null,
+      "summary": "SGC에너지가 자회사 SGC그린파워 지분 47.4%를 노앤파트너스에 매각해 2000억원의 유동성을 확보하고 경영권을 유지했다. 이를 바탕으로 2028년 1분기 가동을 목표로 하는 60MW 규모의 1차 AI 데이터센터(AIDC) 사업 등 총 300MW 규모의 신사업 추진에 속도를 낸다.",
+      "topics": [
+        "전력 인프라",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T17:20:00.000Z",
+      "originalUrl": "https://www.ekn.kr/web/view.php?key=20261230020449682",
+      "collectedAt": "2026-12-31T01:47:20.992Z",
+      "bodySnippet": "노앤파트너스에 47.4% 매각…경영권은 유지\n‘2028년 1분기 가동 목표’ 1차 AIDC 사업 기반 강화 ▲SGC에너지 CI. 사진=SGC에너지 SGC에너지가 자회사 SGC그린파워 지분 일부를 매각해 유동성을 확보하며 인공지능(AI) 데이터센터 신사업 추진에 속도를 낸다. SGC에너지는 자회사 SGC그린파워의 지분 중 47.4%를 매각한 데 따른 대금 2000억원을 수금하며 거래를 완료했다고 30일 밝혔다. SGC에너지는 SGC그린파워 지분 95% 중 일부를 사모펀드 노앤파트너스를 대상에 매각하기로 지난 15일 결정했다. 거래 종결 후에도 SGC에너지는 지분 47.6%로 경영권을 유지한다. 이번 매각으로 추가 재원을 확보한 SGC에너지는 AI 데이터센터 사업 기반을 다져나갈 계획이다. SGC에너지가 현재 진행 중인 60메가와트(MW) 규모의 1차 AI 데이터센터 사업은 지난 10월 착공해 공정률 25%를 넘어섰고, 2028년 1분기 상업 가동을 한다는 목표다. 1차 사업을 성공시킨 뒤에는 이미 확보한 부지에서 2차 사업을 수행할 예정이다. 2차 사업의 구체적인 청사진을 빠르면 내년 초 낸다는 방침이다. SGC에너지는 지난 2월 총 300MW 규모의 AI 데이터센터 사업을 해나가겠다는 청사진을 발표한 바 있다. 이를 위해 4월 SGC AI인프라와 SGC 데이터파워 등 AI 데이터센터 신규법인을 설립하기 위해 350억원을 출자하기로 했다. 이달 초에는 AI 데이터센터 전담 태스크포스(TF)를 정규 조직인 팀으로 전환하며 사업 실행력을 키웠다. 이우성 SGC에너지 대표이사(부회장)는 “미래 성장축으로 AIDC사업을 육성하고 있는 만큼, 급변하는 산업 생태계에 기민하게 대응하며 AI 인프라 시장을 주도하는 글로벌 AIDC 리딩 기업으로 자리매김하겠다\"고 전했다. <"
+    },
+    {
+      "id": "953ec42d-6566-458e-a17c-a9f6aff624e2",
+      "source": "에너지경제신문",
+      "sourceId": "ekn",
+      "sourceOrigin": "domestic",
+      "originalLang": "ko",
+      "isTranslated": false,
+      "title": "“올해는 공급난, 내년엔 공급 과잉”…2027년 에너지 시장 대격변 [이슈+]",
+      "titleOriginal": null,
+      "summary": "올해 이란 전쟁 등으로 공급난을 겪었던 글로벌 에너지 시장이 내년에는 원유와 LNG의 공급 과잉으로 전환될 것이라는 전망이 나왔다. IEA는 내년 글로벌 석유 공급량이 수요를 하루 평균 250만배럴 웃돌 것으로 예상했으며, 골드만삭스 등 주요 IB들은 내년 말 브렌트유 가격이 배럴당 70달러 후반대로 하락할 것으로 내다봤다. 반면 천연가스 가격 급등으로 올해 글로벌 석탄 수요는 사상 최고치를 경신하며 탈석탄 기조가 시험대에 올랐다.",
+      "topics": [
+        "에너지원",
+        "시장·가격 동향"
+      ],
+      "primaryTopic": null,
+      "publishedAt": "2026-12-30T15:11:00.000Z",
+      "originalUrl": "https://www.ekn.kr/web/view.php?key=20261230021139467",
+      "collectedAt": "2026-12-31T01:47:27.487Z",
+      "bodySnippet": "내년 국제유가 70달러대 하락 전망\n위상 흔들린 OPEC…점유율 쟁탈전 예고\n\nLNG도 과잉공급 가능성…멀어지는 탈석탄\nAI발 전력 수요 급증에 에너지 전환 시험대 올해 전 세계를 강타한 에너지 공급난이 내년에는 공급 과잉으로 급변할 수 있다는 전망이 나오면서 글로벌 에너지 시장의 판도 변화에 관심이 쏠린다. 이란 전쟁으로 차질을 빚었던 중동산 원유와 천연가스 공급이 점차 회복되는 가운데 다른 지역에서도 생산능력이 확대되고 있어서다. 인공지능(AI) 열풍에 따른 전력 수요 급증과 에너지 안보의 중요성 확대가 각국의 에너지 전환 정책에 어떤 영향을 미칠지도 관심사다. ◇ 공급 부족에서 공급 과잉으로…국제유가 70달러대 전망 지난 2월 28일 발발한 이란 전쟁으로 호르무즈 해협을 통과하던 하루 약 2000만배럴 규모의 석유 공급에 차질이 빚어지면서 국제유가 벤치마크인 브렌트유 가격은 올해 한때 배럴당 126달러까지 치솟았다. 그러나 미주 지역을 중심으로 원유 생산량이 늘어난 데다 호르무즈 해협을 통한 석유 운송도 예상보다 빠르게 회복되면서 원유 수급을 둘러싼 우려는 상당 부분 완화됐다. 호르무즈 해협을 우회하는 송유관 등을 통해 중동산 원유 수출이 늘어나고 있는 점도 유가 하락에 힘을 싣고 있다. 국제에너지기구(IEA)는 이달 발표한 석유시장 보고서에서 내년 글로벌 석유 공급량이 수요를 하루 평균 250만배럴 웃돌 것으로 전망했다. 네덜란드계 금융그룹 ING는 내년 공급 과잉 규모가 하루 300만배럴을 넘어설 것으로 예상했다. 이에 글로벌 투자은행(IB)들은 내년 국제유가 하락에 무게를 두고 있다. 골드만삭스는 내년 말 브렌트유 가격이 배럴당 70달러 후반대로 하락할 것으로 전망했다. 모건스탠리는 내년 4분기 브렌트유 가격을 배럴당 75달러로 예상했다. ING는 내년 브렌트유 가격이 연평균 배럴당 77달러를 기록하고 연말에는 70달러 안팎까지 떨어질 것으로 내다봤다. 29일(현지시간) 내년 2월 인도분 브렌트유 선물은 전장 대비 0.87% 내린 배럴당 89.37달러에 거래를 마쳤다. ◇ 생존 기로에 놓인 OPEC…최대 변수는 중국 미국의 베네수엘라 군사작전과 이란 전쟁으로 위상이 크게 흔들린 석유수출국기구(OPEC)가 글로벌 원유 시장에 대한 장악력을 되찾을 수 있을지도 관심사다. 이란 전쟁 여파로 중동 산유국들의 원유 생산량과 수출량에 차질이 빚어진 가운데 주요 회원국인 아랍에미리트(UAE)가 돌연 탈퇴하면서 그동안 표면적으로 유지해온 OPEC의 결속력마저 무너졌다. 로이터통신은 내년 글로벌 원유 공급 과잉이 예상되는 가운데 OPEC 내부의 갈등까지 깊어지면서 산유국 간 시장점유율 쟁탈전이 한층 치열해질 것으로 내다봤다. 앞서 2020년에도 OPEC의 맹주인 사우디아라비아와 러시아 간 감산 협상이 결렬되면서 양국이 증산 경쟁에 돌입한 바 있다. 여기에 코로나19 팬데믹에 따른 원유 수요 급감까지 겹치면서 당시 서부텍사스산원유(WTI) 선물 가격은 사상 처음으로 마이너스를 기록했다. 이런 상황에서 세계 최대 원유 수입국인 중국의 비축유 전략이 내년 글로벌 원유 수급을 좌우할 핵심 변수로 떠오르고 있다. 중국은 올해 이란 전쟁에 따른 공급 차질이 극에 달했을 당시 비축유를 방출했지만 연초부터 10월까지는 오히려 원유 비축량을 늘린 것으로 추산됐다. 이 기간 중국이 확보한 원유 물량은 자국 정유사들의 실제 원유 처리량보다 하루 평균 27만배럴 많았다. 관건은 중국이 내년 글로벌 원유 시장에 쏟아질 초과 공급 물량을 얼마나 흡수하느냐다. 로이터는 중국이 잉여 원유를 대거 사들일 가능성이 크지만 이를 위해서는 국제유가가 충분히 낮아져야 한다고 분석했다. 액화천연가스(LNG) 시장에서도 공급 과잉 우려가 다시 고개를 들고 있다. 블룸버그통신에 따르면 2021년 이후 전 세계적으로 투자 승인이 이뤄진 신규 LNG 수출 프로젝트 규모는 약 3200억달러에 달한다. 이들 프로젝트가 잇따라 가동에 들어가면서 글로벌 LNG 시장이 공급 부족에서 공급 과잉으로 급변할 수 있다는 관측이 나온다. 에너지시장 분석업체 케이플러, ICIS, 아거스, 리스타드에너지 등에 따르면 내년 글로벌 LNG 공급량은 올해보다 1500만~6600만t 증가한 4억4200만~4억6000만t에 달할 것으로 전망된다. 다만 아시아와 유럽 간 LNG 확보 경쟁이 심화하면서 내년에도 수급이 빠듯할 것이란 반론도 나온다. 케이플러는 내년 글로벌 LNG 수요가 올해보다 4000만t 증가한 4억5000만t에 달할 것으로 전망했다. 수요 증가분의 절반은 아시아가 차지할 것으로 예상됐다. 유럽 역시 올겨울이 끝날 무렵 가스 저장률이 17~31%까지 떨어질 것으로 예상돼 대규모 재고 확충에 나서야 하는 상황이다. 우드맥킨지의 나초 가르시아 라하라 애널리스트는 신규 LNG 액화설비 대부분이 내년 하반기에야 본격 가동되면서 내년 겨울을 앞둔 유럽의 가스 저장률이 71% 수준에 그칠 것으로 전망했다. 이는 최근 5년 평균보다 18%포인트(p) 낮은 수준이다. ▲중국의 한 석탄발전소(사진=AFP/연합) ◇ 이란 전쟁에 부활한 석탄…脫석탄은 언제 글로벌 석탄 소비가 정점을 찍고 감소세로 돌아서는 이른바 '피크 콜'이 도래할 것이란 전망은 수차례 제기됐지만 아직 현실화하지 않았다. 오히려 올해는 이란 전쟁에 따른 천연가스 가격 급등으로 석탄의 중요성이 다시 부각됐다. IEA가 지난 17일 발표한 '석탄 2026' 보고서에 따르면 당초 소폭 감소할 것으로 예상됐던 올해 글로벌 석탄 수요는 전년 대비 0.3% 증가한 89억t으로 사상 최고치를 경신할 전망이다. 특히 인도에서 올해 석탄 소비량이 7% 늘어날 것으로 예상된 가운데 한국과 일본, 독일에서도 LNG 수입을 줄이기 위해 석탄화력발전을 확대했다고 IEA는 설명했다. 내년에는 석탄 가격 상승과 각국의 재고 확충 움직임에 힘입어 글로벌 석탄 생산량도 반등할 것으로 예상됐다. 로이터는 세계 3대 석탄 생산·소비국인 중국과 인도, 인도네시아가 다른 에너지원보다 저렴한 비용으로 에너지 안보를 확보할 수 있는 석탄을 포기할 가능성이 크지 않다고 짚었다. 실제로 이들 3개국을 중심으로 석탄화력발전소 건설"
     }
   ]
 }
